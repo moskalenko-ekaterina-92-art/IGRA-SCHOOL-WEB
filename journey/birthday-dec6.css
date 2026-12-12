@@ -1,0 +1,108 @@
+.birthday-lesson-dec6 .birthday-word-picture{height:100%;width:100%;margin:0}
+.birthday-lesson-dec6 .birthday-word-picture .meaning-art{height:100%;width:100%;min-height:0}
+.birthday-lesson-dec6 .birthday-word-picture img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;border-radius:28px}
+.birthday-lesson-dec6 .adv-word-stage{left:30px;width:660px}
+.birthday-lesson-dec6 .adv-word-label{left:735px;right:25px}
+.birthday-lesson-dec6 .cr-writing-label .birthday-word-picture{height:150px}
+.birthday-lesson-dec6 .scene-gallery{top:350px;bottom:64px;gap:18px}
+.birthday-lesson-dec6 .scene-card .birthday-word-picture{height:100%;min-height:0}
+.birthday-lesson-dec6 .scene-host{width:130px;flex:0 0 130px}
+.bd-teaching{position:absolute;left:25px;right:25px;top:115px;bottom:80px;color:#2e5035;background:#fff9dfed;border:4px solid #f4d979;border-radius:34px;padding:22px;box-shadow:0 8px #aa923b55}
+.bd-teaching h2{font-size:29px;line-height:1.15;margin:0 0 12px;color:#be3d7b;text-align:center}
+.bd-teaching p{font-size:21px;line-height:1.4;margin:10px 0}
+.bd-teaching button{border:2px solid #e7ce72;border-radius:18px;background:#e6f99c;color:#315331;font-size:17px;font-weight:800;padding:8px 16px;cursor:pointer}
+.bd-teaching strong[lang=zh]{display:block;font-size:34px;line-height:1.25}
+.bd-pinyin,.bd-russian{display:block;font-size:18px;line-height:1.35;margin:3px 0;color:#42653e}
+.bd-russian{font-size:17px;color:#72673c}
+.bd-teaching .bd-intro{text-align:center;max-width:1100px;margin:0 auto 15px}
+.bd-zodiac-copy{width:310px;margin:65px 0 0 5px}
+.bd-zodiac-copy h2{text-align:left;font-size:35px}
+.bd-zodiac-copy p{font-size:22px}
+.bd-zodiac-copy .bd-note{font-size:18px;color:#987025}
+.bd-zodiac-wheel{position:absolute;left:370px;right:15px;top:7px;bottom:7px;background:radial-gradient(ellipse,#ffe6a0 0 30%,#e8f4a3 31% 55%,#dab652 56% 57%,transparent 58%)}
+.bd-zodiac-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;width:225px}
+.bd-zodiac-center b{display:block;font-size:90px;color:#c44587;line-height:1}
+.bd-zodiac-center span{display:block;font-size:25px;font-weight:800}
+.bd-zodiac-center small{display:block;font-size:15px;margin-top:10px}
+.bd-zodiac-wheel .bd-zodiac-sign{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:103px;height:108px;padding:2px;background:#fff9e9e8;border:2px solid #dfbe63;box-shadow:0 4px #9a822344;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:70px 28px;gap:0;align-items:center}
+.bd-zodiac-sign .zodiac-animal{grid-column:1/3;width:72px;height:70px;margin:auto}
+.bd-zodiac-sign small{position:absolute;left:4px;top:4px;color:#a77c26;font-size:13px}
+.bd-zodiac-sign strong[lang=zh]{font-size:25px}.bd-zodiac-sign>span{font-size:16px}
+.bd-number-examples{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.bd-number-examples article{background:linear-gradient(#fffce9,#ffe5a2);border:3px solid #e9c56a;border-radius:24px;padding:12px;text-align:center}
+.bd-number-value{font-size:58px;color:#be3d7b;font-weight:900;line-height:1}
+.bd-number-examples .bd-russian{display:none}
+.bd-number-breakdown{display:flex;justify-content:center;gap:9px;font-size:19px;margin:10px 0}
+.bd-base-ten{min-height:64px;display:flex;gap:4px;flex-wrap:wrap;justify-content:center;align-content:center;max-width:300px;margin:auto}
+.bd-base-ten b{background:#80bc43;color:white;border-radius:7px;padding:7px 5px;font-size:18px}.bd-base-ten i{font-style:normal;border-radius:50%;background:#f6be4b;font-size:15px;width:22px;height:22px;line-height:22px}
+.bd-greeting{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center}
+.bd-greeting-art{height:430px}.bd-greeting-copy strong[lang=zh]{font-size:43px;margin-top:30px}
+.bd-greeting-copy .bd-pinyin{font-size:22px}.bd-greeting-copy h2{text-align:left}
+.bd-place-examples{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.bd-place-examples article{padding:10px;background:#fff9e6;border:3px solid #ead18b;border-radius:22px}
+.bd-place-picture{height:205px;margin-bottom:8px}.bd-far-view{position:relative;width:100%;height:100%;overflow:hidden;border-radius:20px}.bd-far-view>img{width:100%;height:100%;object-fit:contain}.bd-distant-friends{position:absolute;left:69%;top:25%;display:flex;background:#e9efb1cc;border-radius:15px}.bd-distant-friends svg{width:30px;height:42px}.bd-far-view>b{position:absolute;left:65%;top:6%;color:#fff;background:#bd3d80;border-radius:10px;padding:4px 12px;font-size:16px}
+.bd-search-models{display:grid;grid-template-columns:1fr 1fr;gap:16px}.bd-search-models article{display:flex;align-items:center;gap:15px;background:#fff9e6;border:3px solid #ead18b;border-radius:22px;padding:12px}.bd-search-models img{width:90px;height:122px;object-fit:contain}.bd-search-models strong[lang=zh]{font-size:28px}.bd-search-models .bd-pinyin{font-size:16px}
+.bd-celebration{display:grid;grid-template-columns:1.25fr 1fr;height:100%;gap:24px;align-items:center}.bd-celebration>img{width:100%;height:100%;object-fit:contain;border-radius:25px}.bd-celebration strong[lang=zh]{font-size:38px;margin-top:24px}
+.birthday-lesson-dec6 .lg-game:has(.bd-game-cue) .fest-play{inset:20px 0 55px}
+.birthday-lesson-dec6 .lg-game:has(.bd-game-cue) .fest-host{display:none}
+.birthday-lesson-dec6 .lg-game:has(.bd-game-cue) .fest-action-area{inset:0}
+.birthday-lesson-dec6 .lg-game:has(.bd-game-cue) .lg-round-prompt{left:0;right:0;top:0;min-height:50px;padding:5px 15px;font-size:18px}
+.birthday-lesson-dec6 .lg-game:has(.bd-game-cue) .lg-round-prompt>b{display:none}
+.birthday-lesson-dec6 .lg-game:has(.bd-game-cue) .lg-text{display:none}
+.birthday-lesson-dec6 .lg-game:has(.bd-game-cue) .fest-result-banner{left:30%;right:30%;top:0;min-height:45px;padding:6px;font-size:20px}
+.bd-game-cue{position:absolute;left:20px;right:20px;top:0;height:60px;padding:5px 25px;border:3px solid #f4d273;border-radius:24px;background:#fff9dfee;display:flex;align-items:center;justify-content:center;gap:20px;z-index:4}
+.bd-game-cue small{font-size:15px;letter-spacing:1px;color:#bd3f7e;font-weight:800}.bd-game-cue strong{font-size:40px}.bd-game-cue>span{font-size:25px}.bd-game-cue>b{font-size:18px;margin-left:auto}
+.bd-hide-garden{position:absolute;top:66px;left:0;right:0;bottom:0;background:url('/IGRA-SCHOOL-WEB/lesson09/zodiac-hide-garden-v1.png.webp') center/cover;border:4px solid #d9c456;border-radius:30px;overflow:visible}
+.bd-hide-place{position:absolute;left:var(--x);top:var(--y);width:160px;height:110px;transform:translate(-50%,-50%)}
+.fest-play button.bd-hide-target{position:absolute;inset:0;width:100%;height:100%;border:0;background:none;box-shadow:none;padding:0;overflow:visible}
+.bd-hide-target:focus-visible{outline:4px solid #ed5898;border-radius:35px}
+.bd-hide-place .bd-hidden-animal{position:absolute;left:27px;bottom:5px;width:105px;height:105px;transform:translateY(var(--peek));z-index:1}
+.bd-hidden-animal .zodiac-animal{width:100%;height:100%}
+.bd-hide-place .bd-hide-bush{position:absolute;left:0;bottom:0;width:160px;height:78px;max-width:none;max-height:none;object-fit:fill;z-index:2}
+.bd-hide-place:has(.revealing){z-index:8}.bd-hidden-animal.found{animation:bd-animal-emerge 1.2s ease-in-out forwards}
+@keyframes bd-animal-emerge{0%{transform:translateY(0)}35%{transform:translateY(-65px) scale(1.25);opacity:1}65%{transform:translateY(-65px) scale(1.25);opacity:1}100%{transform:translate(75px,-90px) scale(.4);opacity:0}}
+.bd-animal-options{position:absolute;inset:85px 75px 10px;display:flex;gap:35px;justify-content:center;align-items:stretch}
+.fest-play .bd-animal-options button{width:290px;padding:10px 18px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(#fffbe9,#ebf5ae);border:4px solid #edd477;border-radius:35px}
+.bd-animal-portrait{height:205px;width:215px;display:block}.bd-animal-portrait svg{height:100%;width:100%}.bd-animal-options small{font-size:20px;margin-top:6px}
+.bd-painter-scene{position:absolute;left:110px;top:58px;width:440px;height:330px}.bd-painter-scene>img{height:100%;width:100%;object-fit:contain}.bd-painted-animal{position:absolute;left:47%;top:23%;width:43%;height:36%;display:flex;align-items:center;justify-content:center}.bd-painted-animal svg{width:100%;height:100%;filter:grayscale(1)}
+.bd-painter-options{position:absolute;left:650px;right:55px;top:95px;bottom:15px;display:flex;flex-direction:column;justify-content:center;gap:15px}.bd-painter-options button{display:flex;justify-content:center;align-items:center;gap:25px;padding:12px}.bd-painter-options strong{font-size:42px}.bd-painter-options span{font-size:23px}
+@media(prefers-reduced-motion:reduce){.bd-hidden-animal.found{animation-duration:.8s}}
+
+.birthday-lesson-dec6 .lg-game:has(.bd-game-cue) .lg-round-prompt,.birthday-lesson-dec6 .lg-game:has(.bd-game-cue) .lg-title{display:none}
+.bd-game-cue .bd-listen{position:static;padding:7px 22px;font-size:20px;border-radius:22px;background:#dcf58a;color:#315331;border:2px solid #dfc35e;box-shadow:0 3px #b2c354}
+.birthday-lesson-dec6 .fest-play .bd-animal-portrait .zodiac-animal{width:215px!important;height:205px!important}
+.birthday-lesson-dec6 .fest-play .bd-painted-animal .zodiac-animal{width:120px!important;height:120px!important}
+
+/* December 10: the positions on the zodiac circle stay unchanged. */
+.bd-zodiac{background:linear-gradient(135deg,#8b2633eb,#b43b38e8 55%,#6c5638ed);border:5px ridge #efc45c;box-shadow:0 9px #5d372761,inset 0 0 40px #f8d17455}
+.bd-zodiac-copy{margin:15px 0 0;width:310px;box-sizing:border-box;padding:24px 22px;background:linear-gradient(100deg,#ffe8b2,#fff9e1 50%,#ffe8b2);border:3px solid #e5b752;border-radius:28px;box-shadow:0 8px 0 #50252066}
+.bd-zodiac-eyebrow{display:block;font-size:15px;font-weight:900;letter-spacing:1px;color:#96372f;margin-bottom:12px}.bd-zodiac-copy h2{color:#96372f;font-size:33px}.bd-zodiac-copy p{font-size:20px;line-height:1.45}.bd-zodiac-copy .bd-note{font-size:18px;color:#875128}
+.bd-zodiac-wheel{background:radial-gradient(ellipse,#f9e8b9 0 43%,#79b965 48%,transparent 65%)}.bd-zodiac-frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.bd-zodiac-center{width:205px;padding:24px 8px;border:4px double #e6bd5c;border-radius:50%;background:radial-gradient(ellipse,#fdf5d5,#f1d58c);box-shadow:0 7px 0 #733f2944}.bd-zodiac-center b{color:#a53632;font-size:75px}.bd-zodiac-center span{color:#77522c}.bd-zodiac-center small{font-size:14px;color:#755b35}
+.bd-zodiac-wheel .bd-zodiac-sign{background:linear-gradient(#fffbe7,#f7d98e);border:3px ridge #d69a36;box-shadow:0 4px #682f2877}.bd-zodiac-sign:focus-visible{outline:4px solid white}.bd-zodiac-sign:hover{filter:brightness(1.08)}
+.bd-hide-place{width:180px;height:112px}.bd-hide-place .bd-hide-bush{width:180px;height:90px;object-fit:contain;bottom:0}
+.bd-peeking-part{position:absolute;z-index:3;display:block;pointer-events:none}.bd-animal-part{width:100%;height:100%;overflow:hidden}
+.peek-tail .bd-peeking-part{left:-4px;bottom:15px;width:48px;height:74px;transform:rotate(-9deg)}
+.peek-ears .bd-peeking-part{left:33px;top:-4px;width:116px;height:47px}
+.peek-horns .bd-peeking-part{left:29px;top:0;width:126px;height:42px}
+.peek-paws .bd-peeking-part{left:45px;bottom:-5px;width:100px;height:29px}
+.peek-coil .bd-peeking-part{left:35px;bottom:-5px;width:116px;height:33px}
+.peek-comb .bd-peeking-part{left:66px;top:2px;width:53px;height:37px}
+.bd-hide-place .bd-hidden-animal{left:37px;bottom:10px;width:112px;height:112px}.bd-hide-place:has(.revealing) .bd-hidden-animal{z-index:4}
+.bd-painted-animal.is-colored svg{filter:none;animation:bd-paint-reveal 1.25s ease-out}.bd-painted-animal.is-colored:after{content:'✦';position:absolute;right:-8px;top:-8px;color:#e1a328;font-size:33px;animation:bd-paint-spark 1.4s ease-out}
+@keyframes bd-paint-reveal{from{filter:grayscale(1)}to{filter:grayscale(0)}}
+@keyframes bd-paint-spark{0%{opacity:0;transform:scale(.5)}40%{opacity:1;transform:scale(1.2)}100%{opacity:0;transform:translateY(-15px)}}
+.bd-dialogue-models{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.bd-dialogue-models article{position:relative;padding:13px 17px;border:3px solid #e6bf64;border-radius:25px;background:#fff7dd}.bd-dialogue-models h3{font-size:21px;margin:0 0 8px;text-align:center}.bd-model-person{height:75px;text-align:center}.bd-model-person svg{height:100%;width:100%}.bd-model-question,.bd-model-answer{padding:9px 12px;border-radius:18px;background:#e6f3b4;margin:8px 0}.bd-model-answer{background:#ffe3a4}.bd-dialogue-models strong[lang=zh]{font-size:27px}.bd-dialogue-models .bd-pinyin{font-size:17px}.bd-dialogue-models .bd-russian{font-size:17px}.bd-dialogue-models button{font-size:16px;padding:5px 13px;margin-top:4px}
+.bd-dialogue-conversation{position:absolute;left:0;right:0;top:74px;bottom:168px;background:linear-gradient(#fffae5ed,#edf7c4ed);border:3px solid #e4c468;border-radius:30px;overflow:hidden}.bd-dialogue-conversation h3{margin:8px 20px;font-size:21px;color:#a33d60}.bd-dialogue-person{position:absolute;bottom:7px;width:145px;height:160px;text-align:center}.bd-dialogue-person>img,.bd-dialogue-person>.zodiac-animal{width:100%!important;height:133px!important;object-fit:contain}.bd-dialogue-person>span{display:block;font-size:14px;font-weight:750}.bd-dialogue-left{left:8px}.bd-dialogue-right{left:166px}
+.bd-dialogue-question{position:absolute;left:335px;right:14px;top:38px;padding:12px 17px;background:#fffbee;border:3px solid #dfbe61;border-radius:22px}.bd-dialogue-question strong{display:block;font-size:30px;line-height:1.25}.bd-dialogue-question>span{display:block;font-size:20px;color:#6c8235}.bd-dialogue-question>small{display:block;font-size:18px;color:#766342}.fest-play button.bd-dialogue-listen{position:absolute;right:10px;bottom:9px;padding:7px 12px;font-size:17px;border-radius:16px}.bd-dialogue-question:has(.bd-dialogue-listen){padding-bottom:46px}
+.bd-dialogue-prop{position:absolute;left:64px;top:34px;width:195px;height:82px;text-align:center;display:flex;align-items:center;justify-content:center;gap:8px}.bd-dialogue-prop>img,.bd-dialogue-prop>.zodiac-animal{width:76px!important;height:76px!important;object-fit:contain}.bd-dialogue-prop.far>svg{width:48px!important;height:48px!important}.bd-dialogue-prop span{font-size:15px;font-weight:700;max-width:105px}.bd-friends-pair{display:flex}.bd-friends-pair svg{width:38px!important;height:52px!important}
+.bd-dialogue-last{position:absolute;left:335px;right:14px;bottom:7px;padding:7px 15px;border:2px solid #acc871;border-radius:16px;background:#e7f7b5;line-height:1.15}.bd-dialogue-last>small:first-child{font-size:13px;color:#5c773b}.bd-dialogue-last strong{font-size:23px;display:block}.bd-dialogue-last span{font-size:16px;margin-right:12px}.bd-dialogue-last small:last-child{font-size:16px}
+.bd-dialogue-replies{position:absolute;left:0;right:0;bottom:0;height:155px;display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.bd-dialogue-replies article{min-width:0;display:flex;flex-direction:column;gap:4px}.fest-play .bd-dialogue-replies article>button:first-child{flex:1;width:100%;padding:9px;border:3px solid #e8c369;border-radius:22px;background:linear-gradient(#fffbed,#ffecb9);color:#315238;box-shadow:0 4px #bc9848}.bd-dialogue-replies strong{display:block;font-size:25px;line-height:1.2}.bd-dialogue-replies span{display:block;font-size:18px;font-weight:650;margin:4px 0}.bd-dialogue-replies small{display:block;font-size:17px;font-weight:500}.bd-dialogue-replies .bd-reply-audio{padding:4px;font-size:15px;border:0;background:#eef9b7;border-radius:14px;color:#345437}.bd-dialogue-replies>p{grid-column:1/-1;text-align:center;font-size:30px;color:#3f632c}.bd-dialogue-conversation.finished .bd-dialogue-last{background:#dcf69e}
+@media(prefers-reduced-motion:reduce){.bd-painted-animal.is-colored svg{animation:none}.bd-painted-animal.is-colored:after{display:none}}
+
+/* Keep the teaching cards and controls in separate areas. */
+#objects:has(.bd-zodiac) .adv-controls{left:auto;right:35px;width:330px}
+.bd-dialogue-models article{padding:10px 14px}.bd-dialogue-models h3{font-size:20px;margin-bottom:4px}.bd-model-person{height:50px}.bd-model-question,.bd-model-answer{padding:6px 10px;margin:6px 0}.bd-dialogue-models strong[lang=zh]{font-size:25px}.bd-dialogue-models .bd-pinyin,.bd-dialogue-models .bd-russian{font-size:16px;line-height:1.2}.bd-dialogue-models button{padding:4px 12px;font-size:15px;margin-top:3px}
+.bd-dialogue-person{bottom:8px;width:100px;height:120px}.bd-dialogue-person>img,.bd-dialogue-person>.zodiac-animal{height:94px!important}.bd-dialogue-person>span{font-size:13px;line-height:1.1}.bd-dialogue-left{left:9px}.bd-dialogue-right{left:123px}.bd-dialogue-conversation h3{font-size:19px;margin:6px 18px}
+.bd-dialogue-prop{left:235px;top:36px;width:150px;height:115px;flex-direction:column;gap:0}.bd-dialogue-prop>img,.bd-dialogue-prop>.zodiac-animal{width:65px!important;height:65px!important}.bd-dialogue-prop span{font-size:14px;line-height:1.1;max-width:150px}.bd-friends-pair svg{height:57px!important;width:45px!important}
+.bd-dialogue-question,.bd-dialogue-question:has(.bd-dialogue-listen){left:405px;top:30px;bottom:10px;padding:10px 210px 10px 14px;display:flex;flex-direction:column;justify-content:center}.bd-dialogue-question strong{font-size:28px}.bd-dialogue-question>span{font-size:18px;line-height:1.25}.bd-dialogue-question>small{font-size:17px}.fest-play button.bd-dialogue-listen{top:34px;bottom:auto;right:10px;width:190px;white-space:normal;font-size:17px}

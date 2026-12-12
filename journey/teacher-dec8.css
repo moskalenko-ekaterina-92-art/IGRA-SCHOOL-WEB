@@ -1,0 +1,17 @@
+/* Keep the whole character legible below its reading and meaning. */
+.has-word-support .stroke-hunt-world{grid-template-columns:260px 1fr;gap:24px;padding:0 30px}
+.has-word-support.fest-strokes .stroke-hunt-character{width:280px;height:280px;max-height:100%;aspect-ratio:1}
+.has-word-support .stroke-hunt-name{padding:14px}
+.has-word-support .stroke-hunt-name strong{margin:10px 0}
+.has-word-support .stroke-hunt-name p{margin:8px 0 0}
+
+/* Woodland owl homes: the opening, owl and sign all fit on the floor. */
+.story-arcade[data-arcade-world="lantern"] .ex-mole-board{left:305px!important;top:276px!important;width:915px!important;height:318px!important;grid-template-rows:repeat(2,152px)!important;gap:14px 24px!important}
+.story-arcade[data-arcade-world="lantern"] .ex-mole-hole{height:152px!important;overflow:hidden;border-radius:18px}
+.story-arcade[data-arcade-world="lantern"] .ex-hole-shadow{width:270px!important;height:90px!important;bottom:0!important;border:0!important;border-radius:0!important;background:url('/IGRA-SCHOOL-WEB/lesson11/owl-burrow-dec8.png.webp') center bottom/contain no-repeat!important;box-shadow:none!important}
+.story-arcade[data-arcade-world="lantern"] .ex-hole-rim{display:none}
+.story-arcade[data-arcade-world="lantern"] .ex-mole{width:210px!important;height:148px!important;margin-left:-105px!important;bottom:4px!important}
+.story-arcade[data-arcade-world="lantern"] .ex-mole img,.story-arcade[data-arcade-world="lantern"] .ex-mole svg{left:38px!important;top:0!important;width:134px!important;height:101px!important;object-fit:contain!important}
+.story-arcade[data-arcade-world="lantern"] .ex-mole-label{left:0!important;right:0!important;bottom:0!important;height:52px!important;min-height:0!important;box-sizing:border-box;padding:3px 7px!important;border:3px solid #d9ad43!important;border-radius:17px!important;background:linear-gradient(#fffbe8,#fff1bd)!important;box-shadow:0 4px 0 #a77b39!important}
+.story-arcade[data-arcade-world="lantern"] .ex-mole-label b{font-size:26px!important;line-height:1.1!important}
+.story-arcade[data-arcade-world="lantern"] .ex-mole-label small{font-size:12px!important;line-height:1.1!important}

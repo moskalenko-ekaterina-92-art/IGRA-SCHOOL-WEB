@@ -1,0 +1,83 @@
+{
+  "created": "2026-12-05",
+  "purpose": "IGRA language club: possession contrasts, clear inside views, language conversation and shared reading",
+  "items": [
+    {
+      "id": "has-pencil",
+      "path": "assets/lesson07/club-lucy-has-pencil-v3.png",
+      "prompt": "Use case: identity-preserve. Asset type: teaching character cutout for IGRA. Keep EXACT same Lucy cat identity as reference: small white fluffy kitten with black-tipped tail, very large emerald eyes, raspberry-pink eye mask, pink superhero bodysuit and cape, yellow gloves and yellow boots, two gold cape clasps. Change pose only. She smiles proudly and holds ONE large clearly recognizable sharpened wooden yellow PENCIL firmly in her raised yellow-gloved paw beside her chest. Fingers visibly wrap around pencil. Pencil much larger than normal, about the length of her head, graphite tip and pink eraser clearly seen. Other hand points at the pencil. The ownership 'she HAS a pencil' should be unmistakable. The pencil is held in her hand, NOT floating nearby, NOT on ground or shelf. Full body, full ears, feet, cape and whole pencil all visible with ample transparent margins. Same richly rendered soft 3D cartoon polished style as reference, saturated warm colors. Genuine transparent alpha background, no scenery, no text, no symbols, no boxes, no labels, no other objects.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "reference_paths": [
+        "D:/IGRA-private-review-dec1/assets/motion-cat-0.webp"
+      ],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-443815a8-c792-40c0-b8cf-893504548919.png"
+    },
+    {
+      "id": "no-pencil",
+      "path": "assets/lesson07/club-lucy-no-pencil-v3.png",
+      "prompt": "Use case: identity-preserve. Asset type: teaching character cutout for IGRA showing NO pencil. Keep EXACT same Lucy cat as reference: small white fluffy kitten, black-tipped tail, very large emerald eyes, raspberry-pink eye mask, pink superhero bodysuit and cape, yellow gloves and yellow boots, two gold cape clasps. Full body facing viewer. Lucy spreads BOTH hands at chest height with BOTH OPEN EMPTY PALMS facing viewer, gentle questioning expression, eyebrows slightly raised. In front at her feet lies one LARGE EMPTY OPEN PENCIL CASE with lid opened wide, cream inner lining, all inside plainly visible, beautiful emerald-green exterior with gold trim. The empty case is large enough that absence of objects is obvious. No pencil ANYWHERE, no pen, no writing tool, no hidden item, no bag. The concept is 'she has no pencil'. Whole character and whole open pencil case fully visible with generous transparent margins, neither overlapping her face/hands. Rich polished soft 3D cartoon style, saturated colors. Genuine transparent alpha background, no room or floor rectangle, no text, no crossed-out graphic, no symbols or labels.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "reference_paths": [
+        "D:/IGRA-private-review-dec1/assets/motion-cat-0.webp"
+      ],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-89425402-c704-46fe-aee7-3ce346814c5c.png"
+    },
+    {
+      "id": "backpack",
+      "path": "assets/lesson07/club-backpack-inside-v3.png",
+      "prompt": "Use case: precise-object-edit. Asset type: square close-up teaching illustration looking INSIDE the reference lime green school backpack. Preserve the reference bag's vivid lime-green fabric, rounded shape and chunky gold zipper details. NOW unzip the main compartment completely and spread its lid wide backward. View from high overhead, looking directly down into a very broad open main compartment. The whole inside occupies most of the image and is brightly lit pale cream. At the very bottom INSIDE this open cavity rests ONE PAIR of round GOLD-RIMMED EYEGLASSES matching reference two, fully visible and prominent. Empty lining around glasses makes it absolutely clear there is no phone and no other item anywhere inside. Glasses must visibly rest INSIDE the bag, not float over it, not hang on a closed backpack. Show complete backpack outer rim, straps and open lid with safe margins on a simple warm golden wooden tabletop, little soft depth shadow. Big clear educational composition, close focus, richer bright polished 3D cartoon game art matching IGRA. No hands, no characters, no smartphone, no text, no UI, no frame. Avoid closed bag silhouette and tiny glasses; obvious open interior is the main focal area.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": false,
+      "reference_paths": [
+        "D:/IGRA-private-review-dec1/assets/lesson07/express-green-bag.png",
+        "D:/IGRA-private-review-dec1/assets/lesson07/glasses.webp"
+      ],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-e27416a3-b4be-45e2-b1a9-cbcb772e0de7.png"
+    },
+    {
+      "id": "pocket",
+      "path": "assets/lesson07/club-pocket-inside-v3.png",
+      "prompt": "Use case: precise-object-edit. Asset type: close-up teaching illustration for IGRA to show a phone INSIDE a pocket. Use reference ONLY for exact clothing: rich emerald-teal jacket fabric, gold edging, gold frog closures. Create a CLOSE-UP crop of one patch pocket on this same jacket, but keep entire pocket visible with margins and enough surrounding garment to identify it. NO face, NO head, NO hands. Top opening of pocket is pulled wide open toward camera, view angled downward INTO the pocket. Cream-gold inside lining visible. ONE modern smartphone with a turquoise case sits securely inside the pocket; its large dark glass screen, round camera detail, full top and most of phone body visible, bottom portion clearly tucked BELOW the rim. The phone is not on top of fabric and not floating beside the pocket. The opening reveals depth and makes 'phone inside' obvious. Slightly enlarged realistic pocket interior, rounded corners, exquisite tactile emerald fabric and thick warm gold trim. Rich polished dimensional 3D cartoon educational illustration, bright soft golden light, very clear uncluttered composition. Square canvas. Entire image is close-up emerald garment and pocket; no environment, no labels, no text, no UI, no arrows, no watermark, no logos. Match reference colors; do not use brown/gold jacket.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": false,
+      "reference_paths": [
+        "D:/IGRA-private-review-dec1/assets/lesson07/club-dad-pocket-v1.png"
+      ],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-b6cae8e0-10e6-42c7-b901-dd171c46a8eb.png"
+    },
+    {
+      "id": "conversation",
+      "path": "assets/lesson07/club-language-conversation-v3.png",
+      "prompt": "Use case: illustration-story / identity-preserve. Asset type: clear vocabulary teaching image for the concept LANGUAGE, IGRA children's Chinese language club. Create a lively conversation between THREE familiar animal characters in the beautiful sunlit library style of reference 4: Lucy white kitten in pink superhero mask, pink bodysuit/cape and yellow gloves as reference 1; white rabbit in yellow superhero mask, yellow outfit/cape as reference 2; white father cat with round gold glasses and emerald jacket gold trim as reference 3. They sit around a low polished golden wooden round table with two OPEN colourful books. Make a real conversation visually unmistakable: Lucy is speaking with mouth open and animated paw gesture toward friends, rabbit leans in attentively smiling, dad responds with an open palm gesture and engaged smile. They look at EACH OTHER, not toward viewer. Books are supporting props. Large expressive faces, warm communicative body language. Soft pink and green bookshelves, flower lamps, leafy window, emerald/gold accents. Rich saturated polished 3D storybook rendering, plush fur, glossy materials, golden warm light matching references. Landscape 3:2 composition, all three characters and table fully readable, main characters large. No text anywhere, no Chinese characters, no letters, no flags, no speech bubbles, no UI or labels. NOT an isolated portrait, NOT a still life of a book. Meaning is people communicating through language.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": false,
+      "reference_paths": [
+        "D:/IGRA-private-review-dec1/assets/motion-cat-0.webp",
+        "D:/IGRA-private-review-dec1/assets/motion-rabbit-0.webp",
+        "D:/IGRA-private-review-dec1/assets/lesson07/club-dad-pocket-v1.png",
+        "D:/IGRA-private-review-dec1/assets/lesson07/L7B.webp"
+      ],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-8e23b822-d099-48c1-b24a-758a1cfef03d.png"
+    },
+    {
+      "id": "read-together",
+      "path": "assets/lesson07/club-friends-read-together-v3.png",
+      "prompt": "Use case: identity-preserve / illustration-story. Asset type: wide transparent character group for IGRA meaning BOTH friends study together. Keep EXACT identities of the two references: Lucy white fluffy kitten with large emerald eyes, raspberry-pink superhero eye mask, pink bodysuit/cape, yellow gloves and yellow boots; white bunny with long pink inner ears, large turquoise eyes, yellow superhero eye mask, yellow costume and cape. Show ONLY these TWO friends side by side, sitting on a low carved golden wooden library bench, leaning in toward ONE single very large OPEN BLUE BOOK resting across their laps BETWEEN them. Both visibly hold the SAME book, each with a hand on their side; both look down at its open cream pages with happy interested smiles. Lucy points at a page while rabbit follows her finger. Strongly communicate that BOTH are learning from this one shared book together. The book has a rich royal-blue cover, gold edges and a small simple gold star emblem on its back; blank cream pages, no visible writing. Polished luxurious bright 3D storybook art matching reference, plush fur, saturated colors, warm golden light. Entire ears, feet, bench, blue book and open pages comfortably inside canvas. Compact horizontal composition about 3:2. Genuine transparent alpha background around entire group, no scenery, no floor rectangle, no labels, letters, Chinese characters, flags or speech bubbles, no other books.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "reference_paths": [
+        "D:/IGRA-private-review-dec1/assets/motion-cat-0.webp",
+        "D:/IGRA-private-review-dec1/assets/motion-rabbit-0.webp"
+      ],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-8becf18d-e137-4fb0-b161-bdcdd19b0184.png"
+    }
+  ]
+}

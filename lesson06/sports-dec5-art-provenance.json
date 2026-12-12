@@ -1,0 +1,38 @@
+{
+  "created": "2026-12-05",
+  "purpose": "IGRA lesson6 hockey/baseball active teams and joyful tournament finale",
+  "items": [
+    {
+      "id": "hockey",
+      "path": "assets/lesson06/sports-hockey-team-v2.png",
+      "prompt": "Use case: illustration-story. Asset type: square teaching illustration for IGRA children's Chinese vocabulary lesson. Single cohesive ice-hockey game scene, NOT collage. Beautiful bright polished 3D cartoon animal school teams actively playing hockey on a smooth blue ice rink in a whimsical flowering park, with golden sunlight, pink flowers and leafy trees beyond rink boards. Main large panda in vivid blue hockey jersey, padded helmet and ice skates, bent in skating stance, uses one hockey stick with blade on ice to push a small BLACK PUCK toward goal. Opponent white rabbit in raspberry hockey jersey, helmet and skates reaches out with own stick. In background clearly visible hockey goal with net and smiling raccoon goalkeeper in pads and helmet, fourth teammate skating. Hockey sticks, puck, skates and goal all unmistakable and completely visible. Camera slightly low, dynamic friendly match, faces expressive and happy. Comparable quality to a richly detailed animated children's movie, plush fur, dimensional materials, saturated lush greens and pink flowers, warm golden details. Characters are school-age cute animals, no humans. Full bodies of main players and full stick shapes inside image with safe margins. No text, numbers, logos, watermarks, picture frames or card borders. Crisp readable composition, only one puck, NO balls or other sports equipment. Square canvas.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": false,
+      "reference_paths": [],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-05bf91ac-0f5e-4e15-a93e-2983e3a467ec.png"
+    },
+    {
+      "id": "baseball",
+      "path": "assets/lesson06/sports-baseball-team-v2.png",
+      "prompt": "Use case: illustration-story. Asset type: square teaching illustration for IGRA children's Chinese vocabulary lesson. Single cohesive BASEBALL game scene, NOT collage. Beautiful bright polished 3D cartoon animal school teams actively playing baseball on a baseball diamond in a whimsical flowering park, with golden sunlight, pink flowers and leafy trees around stadium. Main foreground white rabbit batter in raspberry-pink baseball shirt and protective batting helmet, both paws gripping ONE wooden baseball bat, preparing to hit. In middle distance panda pitcher in blue baseball uniform and cap on pitcher's mound, arm just released ONE small white baseball with red stitching flying toward batter. Behind batter, raccoon catcher squats with leather catcher mitt and protective mask. Baseball diamond sandy infield, white home plate and bright green outfield unmistakable. Friendly exciting match, happy focused expressions. Camera three-quarter side so batter, pitcher, flying ball and catcher visibly distinct; not in a line obscuring each other. Plush fur, glossy dimensional 3D storybook animation quality, saturated grass and pink flowers, warm gold highlights matching a vivid children's game world. Full visible main characters and bat with generous margins, no cropping ears or equipment. No text, numbers, logos, watermarks, frames, UI or card borders. No tennis rackets, no round inflated sports balls. Square canvas.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": false,
+      "reference_paths": [],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-31ecef43-2405-4d4c-913a-b197dc7aadbe.png"
+    },
+    {
+      "id": "finale",
+      "path": "assets/lesson06/sports-festival-celebration-v2.png",
+      "prompt": "Use case: identity-preserve / illustration-story. Asset type: wide transparent-background celebration character group for the ending of IGRA sports festival. Use the supplied red-panda coach reference as exact character identity and costume: orange-red fluffy fur, white cheeks and eyebrow markings, large brown eyes, ringed tail, bright lime-green tracksuit with white side stripes and golden whistle. Change his pose into joyful victory celebration. Coach and four school-age animal friends form ONE compact festive group: white rabbit in pink sports uniform, panda in blue sports uniform, tiny yellow chick in orange outfit, squirrel girl in yellow sports uniform. ALL characters have unmistakably joyful wide smiles, sparkling happy eyes, raised hands or clapping; NO worried, sad, tearful or neutral faces. Coach and panda together proudly raise a large beautiful golden trophy cup at chest-to-head height at centre; cup visible complete, glowing sun emblem, emerald base. Friends wear small gold medals and celebrate together around the cup. Tiny colourful confetti floating around group, a few pink flowers at their feet on a small bright green grassy podium. Rich polished 3D cartoon storybook animation style matching reference, dimensional soft fur, saturated warm colours, golden sunlight, vibrant emerald and pink accents. Whole bodies including feet, ears, tail and trophy fully inside canvas with safe margins. Wide landscape composition approximately 3:2, tightly composed as one joyful team, not separate scattered figures. Real transparent alpha background outside figures/podium/confetti, no room or stadium background, no white rectangle, no text, letters, numbers, speech bubbles, watermark, or UI. Keep coach unmistakably same as reference.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "reference_paths": [
+        "D:/IGRA-private-review-dec1/assets/lesson06/coach.webp"
+      ],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-b776c0d9-5156-4e11-851e-c7728456042f.png"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+/* Lesson 5: interactive objects are placed inside a single coherent workshop. */
+.fest-lost-property .fest-action-area{left:175px;right:8px}
+.lost-property{position:relative;height:100%;min-height:260px;color:#315538}
+.property-progress{display:flex;justify-content:space-between;align-items:center;height:27px;padding:0 10px;margin-bottom:7px;font-size:15px;letter-spacing:1px;color:#8d355f}
+.property-progress>span{background:#fff6cf;padding:5px 12px;border-radius:12px}
+.property-cabinet{position:relative;width:480px;height:320px;margin-left:45px;float:left}
+.property-cabinet-art{position:absolute;width:100%;height:100%;object-fit:contain}
+.property-shelves{position:absolute;inset:19% 6% 28%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:12px 22px}
+.fest-play .property-object{padding:4px;border:0;background:transparent;box-shadow:none;min-width:0;min-height:0;border-radius:15px}
+.property-object>img{width:100%;height:100%;max-height:95px;object-fit:contain;filter:drop-shadow(0 5px 3px #895b3955)}
+.property-object:hover:not(:disabled),.property-object:focus-visible{background:#fff7a866;outline:3px solid #e88aac}
+.property-object.collected{visibility:hidden}
+.property-claim{position:absolute;right:0;top:43px;width:28%;bottom:12px;background:#fff9df;border:4px solid #e6c36d;border-radius:30px;padding:12px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;box-shadow:0 6px #a974343a}
+.property-claim>img{width:100%;height:135px;object-fit:contain}.property-claim small{font-size:13px;font-weight:900;color:#ad4b7e}.property-claim p{font-size:17px;line-height:1.25}.property-empty{font-size:84px;color:#bba363}
+.property-witness{height:72px;display:flex;align-items:center;justify-content:center;gap:20px;padding:5px 14px;background:#fff7d9;border-radius:23px}
+.property-witness>img{width:90px;height:73px;object-fit:contain}.property-witness small,.property-witness b,.property-witness span{display:block}.property-witness b{font-size:23px}.property-witness small,.property-witness span{font-size:15px}
+.property-owners{display:flex;align-items:stretch;justify-content:center;gap:16px;margin-top:12px}
+.fest-play .property-owner{flex:1;min-width:0;max-width:250px;padding:6px 8px 10px;background:linear-gradient(#fffbe7,#f6e8ba);border:3px solid #e4c36b;box-shadow:0 5px #b98b3d66;position:relative}
+.property-person{height:145px;display:flex;justify-content:center;align-items:end;position:relative;background:url('/IGRA-SCHOOL-WEB/mechanics-art/hero-footing-v1.png.webp') center bottom/100% 35px no-repeat;padding-bottom:12px;box-sizing:border-box}
+.property-person>img{max-width:70%;width:auto;height:130px;object-fit:contain}.property-person:has(>img:nth-child(2))>img{max-width:50%}
+.property-owner strong{font-size:17px;display:block}.property-owner small{display:block;color:#709523;font-size:14px}.property-owner.received{border-color:#a6cd45}
+.returned-item{position:absolute;right:2px;bottom:9px;width:70px;height:65px;border-radius:12px;background:#fffbe5;box-shadow:0 0 0 3px #b7dc60}.returned-item img{width:100%;height:100%;object-fit:contain}
+.property-tag-scene{display:flex;gap:25px;height:calc(100% - 36px);align-items:center}
+.property-tag-object{width:24%;height:100%;max-height:250px;display:flex;align-items:center;justify-content:center;flex-direction:column;background:url('/IGRA-SCHOOL-WEB/mechanics-art/hero-footing-v1.png.webp') center 88%/100% 45px no-repeat}
+.property-tag-object>img{width:100%;height:190px;object-fit:contain}.property-tag-object b{font-size:17px;background:#fff7d4;border-radius:12px;padding:7px;text-align:center}
+.property-label-work{flex:1;min-width:0}.property-tag{position:relative;padding:14px 16px 17px;background:#fff8d8;border:4px solid #c8a449;border-radius:12px 25px 25px 12px;box-shadow:0 6px #966a373d;text-align:center}
+.property-tag>small{font-weight:900;color:#a34a7c;font-size:14px}.property-slots{display:flex;gap:8px;justify-content:center;margin-top:10px}.property-slots>span{min-width:95px;min-height:65px;flex:1;background:#fffdf0;border:2px dashed #c9ab5e;border-radius:12px;display:flex;flex-direction:column;justify-content:center;padding:8px 5px}
+.property-slots i{font-size:18px;font-style:normal;color:#9b8857}.property-slots .cr-pin,.property-tokens .cr-pin{font-size:17px;display:block}.property-slots .cr-han{font-size:33px!important}
+.property-tokens{display:flex;gap:9px;justify-content:center;margin-top:20px}.fest-play .property-tokens button{min-width:85px;padding:9px 10px}.property-tokens button:disabled{opacity:.35}.property-tag.sealed{border-color:#90bd3b}.property-stamp{position:absolute;right:-7px;top:-13px;background:#c7ee67;border:3px solid #fff8c9;border-radius:50%;font-size:25px;width:35px;height:35px}
+.property-case-steps{display:flex;gap:12px;justify-content:center;font-size:14px;margin:0 0 14px}.property-case-steps>b{padding:8px 12px;background:#fff5d7;border-radius:16px;opacity:.72}.property-case-steps .active{background:#dbf594;opacity:1}
+.property-interview{display:flex;align-items:stretch;gap:20px;min-height:240px}.property-interview-item{width:22%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff7d9;border:3px solid #e5c674;border-radius:24px;padding:8px}.property-interview-item>img{width:100%;height:160px;object-fit:contain}.property-interview-item small{font-size:16px;text-align:center;margin:8px 0}
+.property-interview-action{flex:1;min-width:0;text-align:center}.property-interview-action>p{font-size:20px;margin:4px 0 10px;padding:8px;background:#fff9df;border-radius:14px}
+.property-questions{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fest-play .property-questions button{padding:9px 8px;min-height:79px}.fest-play .property-questions .cr-han{font-size:24px}.property-questions .cr-pin{display:block;font-size:15px;margin-top:4px}
+.property-reply{display:flex;align-items:center;justify-content:center;gap:12px;height:65px;background:#fff7d6;border-radius:18px}.property-reply>img{height:60px;width:50px;object-fit:contain}.property-reply small{font-size:13px;max-width:110px}.property-reply .fest-audio{padding:7px 10px;font-size:16px}
+.property-interview .property-person{height:120px}.property-interview .property-person>img{height:110px}.property-interview .property-owners{margin-top:10px}.property-interview .property-owner strong{font-size:15px}
+.fest-lost-property:has(.property-success) .property-progress{color:#5b7b29}
+.fest-lost-property + .fest-result-banner{left:215px;right:15px;top:45px;bottom:auto;min-height:0;max-width:none;padding:9px 16px;font-size:15px}
+@media(prefers-reduced-motion:reduce){.lost-property *{animation:none!important;transition:none!important}}

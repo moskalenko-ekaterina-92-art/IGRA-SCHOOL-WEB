@@ -1,0 +1,33 @@
+.intro-lesson #background{filter:none;transform:none}
+.intro-lesson #pollen{opacity:.55}
+.intro-bubble{position:absolute;top:150px;width:570px;padding:25px 30px;background:linear-gradient(130deg,#fffef0f7,#fff5c6f7);border:3px solid #fff7bd;border-bottom:7px solid #dcb252;border-radius:35px;box-shadow:0 0 22px #fff39270,0 12px 28px #416d2340;text-align:center;color:#315331}
+.intro-bubble:after{content:'';position:absolute;left:-27px;top:42%;border-width:19px 28px 19px 0;border-style:solid;border-color:transparent #fff9d8 transparent transparent}
+.intro-right{left:615px}.intro-left{left:40px;width:455px;top:185px}.intro-left:after{left:auto;right:-26px;border-width:19px 0 19px 28px;border-color:transparent transparent transparent #fff9d8}
+.intro-speaker{display:block;color:#cc4485;font-size:21px;margin-bottom:14px}.intro-bubble h2{font-size:35px;line-height:1.15;margin:10px 0 18px}.intro-bubble p{font-size:25px;line-height:1.35;margin:13px 0 0}.intro-word{display:flex;flex-direction:column;align-items:center;gap:7px}.intro-word .cr-han{font-size:86px;line-height:1.1}.intro-word .cr-pin{font-size:33px;line-height:1.2}.intro-word .cr-ru{font-size:24px;line-height:1.2;max-width:100%}.intro-word .listen-word{margin-top:10px}.intro-left .intro-word .cr-han{font-size:100px}
+.intro-next{position:absolute;right:65px;bottom:28px;max-width:620px;z-index:10}.intro-next button{font-size:24px;min-height:62px;padding:14px 26px;white-space:normal}.intro-counter{position:absolute;left:26px;bottom:24px;background:#fffbe6ed;border:2px solid #e2cb6d;border-radius:19px;padding:12px 18px;font-size:16px}.intro-counter strong{margin-left:10px;font-size:23px}
+.intro-meaning{position:absolute;left:42px;top:195px;width:670px;height:400px}.intro-actor{object-fit:contain;filter:drop-shadow(0 13px 9px #445d2840);height:100%;max-width:100%}.intro-person-one{position:absolute;left:10px;bottom:0;width:280px;height:365px}.intro-person-two{position:absolute;right:0;bottom:0;width:280px;height:330px}.intro-connection{position:absolute;left:285px;top:130px;font-size:75px;color:#fffaaa;text-shadow:0 0 12px #66872c}.intro-scene-caption{position:absolute;bottom:-35px;left:10px;right:0;text-align:center;font-size:23px;font-weight:800;padding:12px;background:#fffbe7f2;border-radius:18px}.intro-teacher{position:absolute;left:0;bottom:0;width:285px;height:380px}.intro-pupils{position:absolute;right:0;bottom:0;width:380px;height:280px;display:flex}.intro-pupils img{width:50%}.intro-classmates{display:flex;justify-content:center;height:365px}.intro-classmates img{width:280px}.intro-shared-book{position:absolute;left:270px;bottom:0;width:125px;height:130px;object-fit:contain;filter:drop-shadow(0 8px 5px #0003)}.intro-vocab{left:755px;width:480px;top:170px;padding:22px}.intro-vocab p{font-size:21px}.intro-one{position:absolute;left:0;top:20px;width:230px;text-align:center}.intro-one img{height:270px}.intro-many{position:absolute;right:0;top:20px;width:350px;text-align:center}.intro-many img{height:270px;width:49%}.intro-one span,.intro-many span{display:block;font:800 45px var(--igra-font-han);background:#fffce3;border-radius:20px}.intro-one small,.intro-many small{display:block;font-size:24px;background:#fffce3;padding-bottom:8px}
+.intro-result-actor{position:absolute;left:100px;top:160px;height:455px;width:420px}.intro-gate-chick{position:absolute;left:830px;top:270px;width:160px;height:280px}.intro-gate-bars{position:absolute;left:755px;top:224px;width:320px;height:345px;object-fit:contain;z-index:2}.intro-gate-friends{position:absolute;left:480px;top:390px;display:flex;width:350px;height:260px;z-index:3}.intro-gate-friends img{width:50%}.intro-gate-talk{top:170px;width:425px}.intro-gate-talk p{font-size:24px}
+.intro-lesson[data-kind="c-write"] .cr-writing-label:after{content:'Знак для Цыпы';display:block;color:#cf4b82;font-size:17px;margin-top:8px}
+/* Fill the arch opening: the old narrow gate looked like a second tiny doorway. */
+.intro-gate-bars{left:650px;top:142px;width:550px;height:365px}
+.intro-gate-chick{left:848px;top:279px;width:158px;height:198px}
+/* The review bar has the same place in every lesson, without covering the title. */
+.review-available .location-title{left:130px!important;transform:none!important;width:456px!important}
+.review-available.studio .location-title{left:150px!important}
+.review-available.compact:not(.studio) .location-title{width:350px!important}
+.review-available #islands-home{width:124px}
+.review-available header nav button{width:54px;height:54px;font-size:25px}
+.review-available header nav{gap:7px}
+/* The teacher figure must not share a selector with the whole scene container. */
+.intro-meaning.intro-teacher{left:170px;top:180px;width:560px;height:425px}
+.intro-teacher-actor{position:absolute;left:0;bottom:0;width:285px;height:425px}
+.intro-teacher .intro-pupils{right:0;width:310px;height:335px;bottom:0}
+.intro-teacher .intro-pupils img{width:50%;max-width:none}
+.intro-teacher .intro-scene-caption{bottom:-32px;font-size:24px;line-height:1.15}
+.intro-meaning:not(.intro-teacher){left:100px;top:180px;width:625px;height:420px}
+.intro-person-one{width:290px;height:410px}.intro-person-two{width:290px;height:385px}
+.intro-classmates{height:405px}.intro-classmates img{width:300px}
+.intro-one{width:215px}.intro-many{width:335px}.intro-one img,.intro-many img{height:310px}
+.intro-one span,.intro-many span{font-family:var(--igra-font-hanzi,'Microsoft YaHei',sans-serif);font-size:46px;font-weight:900;line-height:1.2;padding:7px 0 0}
+.intro-one small,.intro-many small{font-size:26px;font-weight:850;line-height:1.2;padding:4px 0 10px;border-radius:0 0 18px 18px}
+.intro-group .intro-connection{left:240px;top:150px;font-size:64px}

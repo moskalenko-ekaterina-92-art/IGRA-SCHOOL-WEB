@@ -1,0 +1,62 @@
+{
+  "created": "2026-12-03",
+  "purpose": "IGRA lesson 8 shop: consistent goods and squirrel delivery introduction",
+  "items": [
+    {
+      "id": "folder",
+      "path": "assets/lesson08/shop-folder-v2.png",
+      "prompt": "Use case: stylized-concept. Asset type: single educational game inventory cutout for IGRA. Generate a bright polished 3D cartoon PAPER DOCUMENT FOLDER, a slightly open turquoise folder with a tab, with several clean white paper sheets clearly visible inside. Match the provided style reference computer: glossy emerald turquoise, rich warm gold edging, small raspberry-pink flower ornament. It must clearly look like a folder for loose papers, not a book, binder or bag. Large simple readable silhouette, three-quarter view, centered whole object with generous margin on every side. Warm soft highlights and detailed attractive materials, child friendly fantasy shop. Transparent background, genuine alpha, no surrounding scene, no ground, no background glow, no text, no labels, no symbols or watermark. Input image is style reference only.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "source_hint": "Generated images are saved to C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38 as C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38\\exec-6b26e09a-e0cd-4441-a215-4d5ae1d22e40.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "notebook",
+      "path": "assets/lesson08/shop-notebook-v2.png",
+      "prompt": "Use case: stylized-concept. Asset type: single educational game inventory cutout for IGRA. Generate a bright polished 3D cartoon SMALL SPIRAL NOTEBOOK for personal notes. Closed raspberry-pink textured cover, obvious shiny gold spiral binding along its left edge, visible cream paper stack on the right, one small turquoise flower medallion on the cover. This is a compact spiral notepad, distinctly different from a school exercisebook or loose-paper folder. Match glossy jewel-tone rich warm gold fantasy stationery style of reference. Three-quarter view, centered, whole object with generous margin on all sides, large simple readable silhouette. Warm soft highlights, child-friendly attractive tactile materials. True transparent background with alpha; no surrounding scene, no ground, no background glow, no text, no labels, no watermarks. Input image is style reference only.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "source_hint": "Generated images are saved to C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38 as C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38\\exec-68c14f35-580b-4c27-b5c3-baf8e44a6993.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "mouse",
+      "path": "assets/lesson08/shop-mouse-v2.png",
+      "prompt": "Use case: stylized-concept. Asset type: educational game inventory cutout. Generate ONE complete computer mouse, unmistakably a COMPUTER PERIPHERAL, not an animal. Smooth glossy turquoise shell, two distinct click buttons, raspberry scroll wheel between buttons, narrow rich gold trim and one small gold floral decoration on its side. A short black cable curves from its front ending in a visible tiny USB plug. Match the provided IGRA computer's cheerful dimensional toy-like high-quality 3D fantasy style. View slightly from above and three-quarter angle to clearly show buttons and scroll wheel. Entire mouse, cable and connector centered within image with generous margins. True transparent background, no scene, no ground, no glow, no text, no watermark. Reference image defines matching materials and palette only.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "source_hint": "Generated images are saved to C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38 as C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38\\exec-31354f00-23ec-41f4-bcd1-23b5043994de.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "telephone",
+      "path": "assets/lesson08/shop-telephone-v2.png",
+      "prompt": "Use case: stylized-concept. Asset type: single educational game object cutout teaching HOME LANDLINE TELEPHONE versus mobile phone. Generate one complete unmistakable corded desktop home telephone: wide emerald-turquoise rounded base, large gold-framed keypad with 12 simple blank raised buttons, separate long classic curved handset resting horizontally on two cradles on top, clearly visible curled raspberry cord connecting handset to base. Small pink flower accent and rich warm gold trim. Match the reference IGRA glossy dimensional fantasy computer design. Three-quarter view slightly from above, large readable silhouette, centered full phone including coiled cord and entire base within generous margins. Cheerful warm lighting. Transparent background with real alpha, no room, no ground, no text, no letters, no numbers, no logos, no watermarks. It must never resemble a smartphone or tablet.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "source_hint": "Generated images are saved to C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38 as C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38\\exec-623cbf59-7bb2-46d9-a066-c57b92a5760d.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "pen",
+      "path": "assets/lesson08/shop-pen-v2.png",
+      "prompt": "Use case: stylized-concept. Asset type: one educational inventory cutout teaching an everyday writing PEN. Generate one complete uncapped ballpoint pen with smooth glossy turquoise barrel, gold metal pocket clip, raspberry-pink rubber grip, and unmistakable small conical metal writing tip ending in a tiny ballpoint. Gold decorative bands and a small flower motif match IGRA fantasy stationery style. It is clearly a school writing pen, NOT a brush or pencil. Diagonal orientation lower left writing tip to upper right rounded top. Full object centered with generous empty margin, readable large silhouette, polished toy-like 3D illustration, soft highlights, warm cheerful lighting. Genuine transparent background, no scenery, no ground, no text, labels or watermark. Reference computer supplies material and palette style only.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "source_hint": "Generated images are saved to C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38 as C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38\\exec-770385e4-7d1c-439a-b690-2def8a7afb4f.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "squirrel-delivery",
+      "path": "assets/lesson08/shop-squirrel-delivery-v2.png",
+      "prompt": "Use case: identity-preserve. Asset type: a single full-body character and delivery-box cutout for the IGRA shop introduction. Repose the SAME friendly orange squirrel Лучик from reference image 1, preserve his recognizable face, fluffy tail, big brown eyes, green scarf, yellow jacket with pink buttons, beige shorts and pink sneakers. He is happily UNPACKING a large open turquoise-and-gold delivery box beside him: one hand gently lifts a raspberry spiral notebook from the box, his other hand rests on the box edge; a folder and the corner of a tablet peek out inside. He looks warmly toward the viewer, inviting children to discover new goods. Feet planted securely on the same invisible level as the box, no platform, no book to stand on. Entire tail, ears, shoes and box visible with generous transparent margins. Rich dimensional cheerful soft-fur 3D storybook style as in input squirrel and shop reference. No additional characters. No text, logos, scenery, shelf, floor or background. Genuine transparent alpha. Keep scale coherent between squirrel, box and goods.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "source_hint": "Generated images are saved to C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38 as C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38\\exec-d9337aa0-c19d-4e31-9232-a3f0362e9b62.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "final_edit_prompt": "Edit only the framing of this transparent character cutout. Preserve the same squirrel, his face, clothes, delivery box, pose and objects exactly. Expand the transparent canvas so the entire furry tail on the left and tufted ears at the top are comfortably inside the image. Scale the squirrel-and-box group down to occupy about 78% of canvas height and width. A clear 10% fully transparent empty border must surround ALL sides including left and top. Show the complete tail and ear tips. Do not introduce new objects, backgrounds, floors, shadows or glow. Keep genuine transparent alpha and the same polished 3D style.",
+      "final_source_hint": "Generated images are saved to C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38 as C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38\\exec-69aff240-f584-477f-be09-fdc62a55421e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    }
+  ]
+}

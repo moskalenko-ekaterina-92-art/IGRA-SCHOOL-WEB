@@ -1,0 +1,17 @@
+.sports-rally{position:absolute;inset:0;pointer-events:none}
+.sports-rally button{pointer-events:auto}
+.rally-field{position:absolute;left:280px;top:255px;width:910px;height:310px;border-radius:90px;background:linear-gradient(#70b747a6,#57a83ce6);border:5px solid #fff6b9;box-shadow:0 9px 0 #4e8c42;overflow:visible}
+.rally-net{position:absolute;left:49%;top:65px;width:14px;height:220px;background:repeating-linear-gradient(0deg,#fff9d7 0 4px,transparent 4px 18px);border:4px solid #fbe5a0;transform:skewY(-12deg)}
+.rally-player{position:absolute;bottom:7px;width:200px;height:230px;object-fit:contain}
+.rally-player.player-left{left:5px}.rally-player.player-right{right:5px}
+.rally-shuttle{position:absolute;left:100px;top:-35px;width:235px;height:235px;z-index:2}
+.rally-shuttle.from-right{left:610px}
+.rally-shuttle>img{width:100%;height:100%;object-fit:contain}
+.rally-shuttle>span{position:absolute;left:32px;right:32px;top:65px;text-align:center;display:flex;flex-direction:column;gap:4px}
+.rally-shuttle .cr-han{font-size:37px;line-height:1.1}.rally-shuttle .cr-pin{font-size:21px;line-height:1.1}
+.rally-score{position:absolute;left:22px;top:285px;border-radius:25px;background:#fff8df;padding:20px;font-size:25px;font-weight:900}
+.rally-instruction,.rally-feedback{position:absolute;left:300px;top:555px;width:860px;text-align:center;font-size:25px;font-weight:900;background:#fffbe6;border-radius:22px;margin:0;padding:10px}
+.rally-answers{position:absolute;left:305px;top:615px;width:850px;display:flex;gap:16px;justify-content:center}
+.rally-answers button{font-size:23px;flex:1;min-height:72px;padding:12px}
+.rally-controls{position:absolute;left:300px;top:620px;width:860px;display:flex;justify-content:center;gap:20px}
+.rally-listen{position:absolute;left:65px;top:390px}

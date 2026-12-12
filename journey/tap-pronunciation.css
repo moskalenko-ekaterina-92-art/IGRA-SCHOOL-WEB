@@ -1,0 +1,5 @@
+/* No added boxes or icons: existing Chinese keeps its size and layout. */
+.tap-chinese{cursor:pointer;pointer-events:auto}
+.tap-chinese:focus-visible{outline:3px solid #b6dc4d;outline-offset:3px;border-radius:4px}
+.tap-chinese.playing{text-shadow:0 0 12px #d5ee74}
+[disabled] .tap-chinese,[aria-disabled="true"] .tap-chinese{cursor:inherit}

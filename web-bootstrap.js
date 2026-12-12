@@ -1,0 +1,1 @@
+globalThis.igraWebSyncEnabled=true;if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('/IGRA-SCHOOL-WEB/sw.js',{scope:'/IGRA-SCHOOL-WEB/'}).catch(()=>{}));

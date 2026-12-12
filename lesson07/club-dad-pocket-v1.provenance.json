@@ -1,0 +1,6 @@
+{
+  "tool": "image_gen.imagegen (built-in)",
+  "prompt": "Create one transparent full-body character cutout for a richly colored 3D illustrated children's Chinese-learning game. Reference image is Lucy, a white cat child; use it ONLY for the world’s rendering style and family resemblance. New character: Lucy's adult father, a friendly white-furred male cat, clearly a grown-up, warm brown eyes, round gold spectacles, teal-green long jacket with gold trim, cream trousers, brown shoes. Standing upright facing the viewer, slightly turned, smiling gently. Two clearly visible large front patch pockets on his jacket; his hands hover beside the pockets as if checking them. Leave pockets empty with no phone visible: the app will animate a phone appearing on click. Keep both pockets unoccluded, especially the pocket on the viewer's right. Soft detailed fur, polished rounded 3D storybook proportions, bright warm lighting, matches the glossy cheerful reference. Entire head, ears, tail, hands, feet in frame, 8% transparent margin around all edges. No extra people, no text, no background, no floor, no shadow rectangle.",
+  "asset": "assets/lesson07/club-dad-pocket-v1.png",
+  "reference": "assets/motion-cat-0.webp"
+}

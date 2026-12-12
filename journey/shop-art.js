@@ -1,0 +1,7 @@
+export const shopImages={usb:'/IGRA-SCHOOL-WEB/lesson08/usb-v4.webp',smartwatch:'/IGRA-SCHOOL-WEB/lesson08/smartwatch-v4.webp',computer:'/IGRA-SCHOOL-WEB/lesson08/shop-computer-v1.png.webp',tablet:'/IGRA-SCHOOL-WEB/lesson08/shop-tablet-v1.png.webp',headphones:'/IGRA-SCHOOL-WEB/lesson08/shop-headphones-v1.png.webp',exercisebook:'/IGRA-SCHOOL-WEB/lesson08/shop-exercisebook-v1.png.webp',folder:'/IGRA-SCHOOL-WEB/lesson08/shop-folder-v2.png.webp',notebook:'/IGRA-SCHOOL-WEB/lesson08/shop-notebook-v2.png.webp',mouseDevice:'/IGRA-SCHOOL-WEB/lesson08/shop-mouse-v2.png.webp',telephone:'/IGRA-SCHOOL-WEB/lesson08/shop-telephone-v2.png.webp',pen:'/IGRA-SCHOOL-WEB/lesson08/shop-pen-v2.png.webp'};
+export function shopArt(id,esc=x=>x){
+ if(shopImages[id])return `<img class="sq-object shop-product" src="${shopImages[id]}" alt="${esc({usb:'Флешка',smartwatch:'Умные часы',computer:'Компьютер',tablet:'Планшет',headphones:'Наушники',exercisebook:'Тетрадь',folder:'Папка для бумаг',notebook:'Блокнот',mouseDevice:'Компьютерная мышь',telephone:'Домашний телефон',pen:'Ручка',paper:'Бумага',disc:'Диск',picture:'Картина',photo:'Фотография',phone:'Мобильный телефон',glasses:'Очки'}[id])}" draggable="false">`;
+ if(id==='shop-empty')return '<div class="sq-object shop-empty-shelf" role="img" aria-label="Пустая полка"><span>Нет в наличии</span></div>';
+ return '';
+}
+for(const id of ['paper','disc','picture','photo','phone','glasses','folder'])shopImages[id]='/IGRA-SCHOOL-WEB/lesson08/shop-'+id+'-v3.png.webp';

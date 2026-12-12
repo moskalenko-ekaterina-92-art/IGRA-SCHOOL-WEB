@@ -1,0 +1,36 @@
+/* Lesson 10: both rows of hatches sit inside the illustrated wooden stage. */
+.story-arcade[data-arcade-world="music"] .ex-hole-shadow{height:45px;border:7px ridge #f4c362;background:radial-gradient(ellipse at 50% 70%,#523524 0,#211d18 65%,#99632d 100%);box-shadow:inset 0 8px 9px #150e0b,0 3px 0 #865122,0 6px 7px #773b2150}
+.story-arcade[data-arcade-world="music"] .ex-hole-rim{border-color:#efb956;box-shadow:0 3px 0 #a96728}
+.story-arcade[data-arcade-world="music"] .ex-mole-label{border:3px ridge #e4ad48;background:linear-gradient(#fffcdf,#ffe5a1);box-shadow:0 3px 0 #aa7035}
+.story-arcade[data-arcade-world="music"] .ex-mole-label{height:76px;padding:3px}
+.story-arcade[data-arcade-world="music"] .ex-mole-label .cr-han{font-size:28px;line-height:1.1}
+.story-arcade[data-arcade-world="music"] .ex-mole-label .cr-pin{font-size:16px;line-height:1.1}
+.story-arcade[data-arcade-world="music"] .ex-mole-label .cr-ru{font-size:12px;line-height:1.1}
+.lg-game:has(.c10-conversation) .lg-title{display:none}
+.lg-game:has(.c10-conversation){inset:212px 30px 22px!important;width:auto!important;height:auto!important}
+.c10-conversation{position:absolute;left:0;right:0;top:12px;bottom:65px;display:grid;grid-template-columns:460px 1fr;gap:28px;padding:0 25px;color:#2c5036}
+.c10-speaker{position:relative;border:4px ridge #f5d47a;border-radius:32px;background:radial-gradient(ellipse at 50% 60%,#ffefb4ef,#fff8dcdd 65%,#f8d37daa);box-shadow:0 6px #83532133;overflow:hidden}
+.c10-speaker-name{position:absolute;left:0;right:0;top:9px;text-align:center;font-size:24px;color:#be3e79;z-index:3}
+.c10-reply{position:absolute;left:18px;right:18px;top:47px;height:110px;border:3px solid #e6bd5c;border-radius:27px;background:#fffbea;padding:8px 14px;text-align:center;z-index:2;box-shadow:0 4px #ae832c22}
+.c10-reply:after{content:"";position:absolute;bottom:-15px;left:60px;border:8px solid transparent;border-top-color:#e6bd5c}
+.c10-reply strong{display:block;font-size:25px;line-height:1.2}
+.c10-pinyin{display:block;font-size:20px;font-weight:600;line-height:1.35;margin-top:5px;color:#618146}
+.c10-reply .c10-pinyin{font-size:16px;margin-top:0}
+.c10-listen{font-size:19px!important;padding:7px 23px!important;border:2px solid #d6d66c!important;border-radius:20px!important;background:linear-gradient(#e5fc9e,#c5e46c)!important;box-shadow:0 3px #94b446!important;margin:6px auto 0!important;position:static!important}
+.c10-hear-caption{font-size:17px;display:inline-block;vertical-align:middle;margin-left:12px}
+.c10-sound-wave{display:inline-flex;height:26px;align-items:center;gap:5px;vertical-align:middle}
+.c10-sound-wave i{display:block;width:6px;height:15px;background:#bd4981;border-radius:5px}.c10-sound-wave i:nth-child(2n){height:23px}.c10-sound-wave i:nth-child(3){height:29px}
+.c10-actor{position:absolute;left:85px;bottom:13px;width:280px;height:245px;object-fit:contain;z-index:1;filter:drop-shadow(0 6px 3px #65431e35)}
+.c10-speaker-floor{position:absolute;bottom:0;left:0;right:0;height:36px;border-top:5px ridge #f9d77b;background:repeating-linear-gradient(90deg,#bc712c 0,#edbb58 14px,#e9ad4c 98px,#a96127 100px);border-radius:50% 50% 0 0}
+.c10-question-options{display:flex;flex-direction:column;gap:13px;min-width:0}
+.c10-question-options h3{font-size:25px;line-height:1.2;margin:3px 0 3px;text-align:center;background:#fff9e4f5;border:3px solid #e8c56c;border-radius:19px;padding:10px}
+.c10-question{position:relative;display:flex;align-items:stretch;flex:1;min-height:85px;border:3px solid #e4bf5f;border-radius:25px;background:linear-gradient(110deg,#fffef0,#ffecaf);box-shadow:0 5px #a8773245;overflow:hidden}
+.c10-question:before{content:"“";position:absolute;left:12px;top:4px;font-family:Georgia,serif;font-size:52px;line-height:1;color:#dcad4e;pointer-events:none}
+.c10-question .c10-choose-question{position:static!important;flex:1;min-width:0;text-align:left;border:0!important;background:transparent!important;box-shadow:none!important;border-radius:0!important;padding:13px 15px 13px 48px!important;color:#2c5036}
+.c10-choose-question strong{display:block;font-size:31px;line-height:1.22}
+.c10-question .c10-question-audio{position:static!important;flex:0 0 65px;align-self:center;height:60px;margin-right:15px;font-size:28px!important;border:2px solid #e4c86b!important;border-radius:50%!important;background:#edf8bb!important;box-shadow:0 4px #b5c768!important;padding:0!important}
+.c10-question.chosen{border-color:#94b841;box-shadow:0 5px #6d983d;background:linear-gradient(#f6ffd5,#d6f39a)}
+.c10-response{position:absolute;left:500px;right:25px;bottom:-46px;padding:7px 12px;border:3px solid #e1c362;background:#fffbe6;border-radius:20px;text-align:center;font-size:20px;font-weight:800;color:#bc3e7c;z-index:6}
+.c10-response.win{background:#e8f8bd;color:#3c6332}
+.lg-game:has(.c10-conversation).has-feedback .lg-controls{left:20px;right:auto;bottom:0}
+.lg-game:has(.c10-conversation).has-feedback .lg-controls .primary{font-size:18px;padding:10px 20px}

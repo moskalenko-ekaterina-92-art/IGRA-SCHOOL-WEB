@@ -1,0 +1,6 @@
+const CACHE='igra-school-web-v1',BASE='/IGRA-SCHOOL-WEB/';
+self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll([BASE,BASE+'portal.html',BASE+'game.html',BASE+'web-bootstrap.js',BASE+'offline/login.js',BASE+'offline/login.css',BASE+'offline/entry.js',BASE+'offline/runtime.js',BASE+'offline/runtime-main.js']))));
+self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
+self.addEventListener('fetch',event=>{const r=event.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin||!u.pathname.startsWith(BASE))return;
+const media=/\.(webp|png|jpg|mp3|wav|woff2?)$/.test(u.pathname);
+event.respondWith((async()=>{const cache=await caches.open(CACHE),cached=await cache.match(r);if(media&&cached)return cached;try{const response=await fetch(r);if(response.ok&&response.status===200&&!r.headers.has('range')){const copy=response.clone();event.waitUntil(cache.put(r,copy).catch(()=>{}));}return response;}catch(error){if(cached)return cached;throw error;}})());});

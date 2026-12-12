@@ -1,0 +1,33 @@
+import {animalArt} from './animal-gallery.js';
+import {heroArt} from './mission-scenes.js';
+import {sceneArt} from './scene-quest-art.js';
+const img=(src,alt='')=>`<img src="${src}" alt="${alt}" draggable="false">`;
+export const questArt=id=>id?.startsWith('zod-')?animalArt(id):img(({book:'/IGRA-SCHOOL-WEB/lesson05/book.webp',pencil:'/IGRA-SCHOOL-WEB/lesson05/pencil.webp',bag:'/IGRA-SCHOOL-WEB/lesson05/bag.webp',case:'/IGRA-SCHOOL-WEB/lesson05/case.webp',money:'/IGRA-SCHOOL-WEB/lesson05/money.webp',ball:'/IGRA-SCHOOL-WEB/lesson06/ball.webp',badminton:'/IGRA-SCHOOL-WEB/lesson06/badminton.webp',basketball:'/IGRA-SCHOOL-WEB/lesson06/basketball.webp',tennis:'/IGRA-SCHOOL-WEB/lesson06/tennis.webp',hockey:'/IGRA-SCHOOL-WEB/lesson06/hockey.webp',baseball:'/IGRA-SCHOOL-WEB/lesson06/baseball.webp',pingpong:'/IGRA-SCHOOL-WEB/lesson06/pingpong.webp',volleyball:'/IGRA-SCHOOL-WEB/lesson06/volleyball.webp',coach:'/IGRA-SCHOOL-WEB/lesson06/coach.webp'})[id]||'/IGRA-SCHOOL-WEB/lesson05/book.webp');
+export function renderQuest(g,v,r,{b,esc,audio,w,terms}){
+ const word=id=>`<span class="cr-han" lang="zh">${esc(terms[id].hanzi)}</span><span class="cr-pin">${esc(terms[id].pinyin)}</span>`,done=!!v.feedback?.correct;
+ const progress=`<div class="quest-progress" aria-label="Прогресс упражнения"><div>${g.rounds.map((_,i)=>`<i class="${i<v.round+(done?1:0)?'finished':''}">${i<v.round+(done?1:0)?'✓':i+1}</i>`).join('')}</div></div>`;
+ const pack=()=>`<div class="quest-packing"><div class="quest-stock"><small>БЕРИ ПО ОДНОМУ</small>${b('quest-add',questArt(r.item)+'<span>＋ Добавить один</span>',`class="quest-supply" ${w.draft.length>=10||v.feedback?'disabled':''}`)}${b('quest-remove','− Вернуть один',`${w.draft.length&&!v.feedback?'':'disabled'} class="quest-return"`)}</div><div class="quest-tray"><small>${done?'ЗАКАЗ ГОТОВ':'СОБЕРИ НУЖНОЕ КОЛИЧЕСТВО'}</small><div class="quest-ten-frame">${Array.from({length:10},(_,i)=>`<span class="${i<w.draft.length?'filled':''}">${i<w.draft.length?questArt(r.item):'<i>·</i>'}</span>`).join('')}</div><div class="quest-count-readout">${w.draft.length} <small>уже собрано</small>${done?`<b>${word(r.number)}</b>`:''}</div></div></div>`;
+ let content='',controls='';
+ if(r.variant==='pack'){content=pack();controls=b('quest-check','Передать заказ','class="primary"');}
+ if(r.variant==='equipment'){
+  content=`<div class="quest-stage-label"><b class="${w.phase===0?'active':''}">1. Выбери инвентарь</b><b class="${w.phase===1?'active':''}">2. Собери нужное количество</b></div>`;
+  if(w.phase===0)content+=`<div class="quest-equipment-choices">${r.choices.map(id=>b('quest-item',questArt(id)+'<strong>Выбрать</strong>',`data-id="${id}" class="quest-equipment-card" aria-label="Выбрать комплект ${r.choices.indexOf(id)+1}"`)).join('')}</div>`;
+  else{content+=`<div class="quest-number-request">${audio(r.number,0,'Сколько взять?')}</div>${w.heard.includes(r.number)?pack():'<div class="quest-wait">Инвентарь выбран. Послушай, сколько комплектов нужно команде.</div>'}`;if(w.heard.includes(r.number))controls=b('quest-check','Выдать команде','class="primary"');}
+ }
+ if(r.variant==='count'){
+  content=`<div class="quest-count-scene"><div class="quest-count-cue"><small>ПОСЧИТАЙ ТОЛЬКО</small>${word(r.item)}<p>Отмечай ${g.sportsCounting?'предметы':'друзей'} касанием, чтобы не считать дважды.</p></div><div class="quest-crowd">${r.crowd.map((id,i)=>b('quest-mark',questArt(id)+(w.cleaned.includes(i)?'<i>✓</i>':''),`data-index="${i}" class="quest-animal ${w.cleaned.includes(i)?'marked':''}" aria-label="Предмет ${i+1}"`)).join('')}</div></div>`;
+  controls=r.choices.map(id=>b('quest-pick',word(id),`data-id="${id}" class="quest-number-answer"`)).join('');
+ }
+ if(r.variant==='animals'){
+  content=g.sportsShowcase?`<div class="sports-showcase"><div class="sports-showcase-host">${img('/IGRA-SCHOOL-WEB/lesson06/coach.webp','Тренер Рыжик')}<span>${done?'Команда готова!':'Что нужно команде?'}</span></div><div class="sports-showcase-stands">${r.choices.map((id,i)=>b('quest-pick',`<span class="sports-showcase-item">${questArt(id)}</span><span class="sports-pedestal">${done&&id===r.expected?'✓':i+1}</span>`,`data-id="${id}" class="sports-showcase-pick ${done&&id===r.expected?'arrived':''}" aria-label="Предмет ${i+1}" ${v.feedback?'disabled':''}`)).join('')}</div></div>`:`<div class="quest-animal-arrival"><div class="quest-team-gate"><small>КОМАНДА ЖДЁТ ДРУГА</small>${done?questArt(r.expected):'<b>?</b>'}</div><div class="quest-animal-candidates">${r.choices.map((id,i)=>b('quest-pick',questArt(id),`data-id="${id}" class="quest-animal ${done&&id===r.expected?'arrived':''}" aria-label="Игрок ${i+1}"`)).join('')}</div></div>`;
+ }
+ if(r.variant==='memory'){
+  const heard=r.sequence.every((_,i)=>w.heard.includes('sequence:'+i));
+  content=`<div class="quest-relay quest-audio-relay ${g.schoolNumberRelay?'school-number-relay':''} ${g.progressiveRelay?'progressive-relay':''}" style="--relay-cards:${r.choices.length}"><div class="quest-relay-status" role="status">${heard?`Выбрано: ${w.draft.length} / ${r.sequence.length}`:'Сначала послушай всю цепочку'}</div><div class="quest-relay-track">${r.choices.map(id=>b('quest-hop',`<span class="quest-runner">${g.schoolNumberRelay?'<span class="school-number-card">'+esc(terms[id].hanzi)+'</span>':r.sportPhotos?sceneArt(id,esc):r.animals?questArt(id):heroArt(g.hero,'working')}${w.draft.at(-1)===id?'<i class="quest-baton">✓</i>':''}</span><span class="quest-runner-badge">${word(id)}</span>`,`data-id="${id}" class="quest-relay-player ${w.draft.at(-1)===id?'holding':''}" ${!heard||v.feedback?'disabled':''}`)).join('')}</div></div>`;
+  controls=b('sequence',heard?'▶ Послушать ещё раз':'▶ Послушать цепочку','class="primary"')+(heard?b('quest-reset','Начать цепочку заново'):'');
+ }
+ if(r.variant==='route'){
+  content=`<div class="quest-court-scene"><div class="quest-player-start ${done?'has-arrived':''}">${img('/IGRA-SCHOOL-WEB/hero/motion-rabbit-0.webp','Друг выбирает площадку')}<small>КУДА ОТПРАВИМ СПОРТСМЕНА?</small></div><div class="quest-courts">${r.choices.map(id=>b('quest-pick',`${id==='no'?'<div class="quest-court-photo quest-rest-bench"><img src="/IGRA-SCHOOL-WEB/lesson06/sports-bench-duck-v1.webp" alt="Утёнок сидит на скамейке запасных и ждёт своей очереди"></div>':`<div class="quest-court-photo">${sceneArt(id,esc)}</div>`}<span>${id==='no'?'Ждёт на скамейке':word(id)}</span>${done&&id===r.expected?'<i class="quest-destination-check">✓</i>':''}`,`data-id="${id}" class="quest-court ${done&&id===r.expected?'chosen':''}"`)).join('')}</div></div>`;
+ }
+ return {content:`<div class="quest-world quest-${r.variant} ${done?'quest-success':''}">${progress}${content}</div>`,controls};
+}

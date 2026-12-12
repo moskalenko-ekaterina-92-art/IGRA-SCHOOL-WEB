@@ -1,0 +1,10 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>IGRA · Проверка примеров черт</title>
+<style>body{margin:20px;background:#fff8df;color:#315b3c;font:18px system-ui}nav{display:flex;gap:12px;margin-bottom:15px}a{color:#315b3c;padding:7px;border:1px solid #c8ad62}main{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}section{background:#fffef3;border:2px solid #e3c677;border-radius:20px;padding:12px}h2{font-size:18px;margin:0 0 8px;text-align:center}article{display:flex}figure{margin:0;flex:1;text-align:center}svg{width:100%;height:150px;fill:#315b3c}.context-highlight{fill:#d7488a}</style>
+<nav></nav><main></main><script type="module">
+import {strokeCurriculum} from './stroke-curriculum.js';
+import {strokeExamples} from './stroke-examples.js';
+import {exampleGlyph} from './stroke-school-ui.js';
+const page=Number(new URL(location.href).searchParams.get('page')||1);
+document.querySelector('nav').innerHTML=Array.from({length:5},(_,i)=>`<a href="?page=${i+1}">Группа ${i+1}</a>`).join('');
+document.querySelector('main').innerHTML=strokeCurriculum.slice((page-1)*6,page*6).map(s=>`<section><h2>${s.ru} · ${s.hanzi} ${s.pinyin}</h2><article>${strokeExamples[s.id].map(e=>`<figure>${exampleGlyph(e)}<figcaption>${e.hanzi} ${e.pinyin} · ${e.highlight+1}</figcaption></figure>`).join('')}</article></section>`).join('');
+</script></html>

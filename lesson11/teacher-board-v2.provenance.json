@@ -1,0 +1,44 @@
+{
+  "asset": "teacher-board-v2.png",
+  "created_at": "2026-12-06",
+  "mode": "built-in image_gen",
+  "intent": "generate",
+  "tool": "image_gen.imagegen",
+  "use_case": "stylized-concept",
+  "source_output": "C:/Users/Kate/.codex/generated_images/01a24b30-fcfb-7131-b47f-5915036862c2/exec-4b0fb2e7-1f28-418d-b6a9-af3c270bf180.png",
+  "reference_images_inspected": [
+    "D:/IGRA-private-review-dec1/assets/lesson11/hero.png",
+    "D:/IGRA-private-review-dec1/assets/lesson11/sister.png"
+  ],
+  "reference_use": "Visual style inspection; generation prompt described references. No editing target or pixel compositing.",
+  "prompt": "Use case: stylized-concept\nAsset type: transparent landscape artwork for IGRA interactive children's Chinese lesson, exact writing will be added later by HTML.\nPrimary request: a polished, bright premium 3D cartoon ADULT hedgehog teacher standing at the LEFT of one very LARGE EMPTY green school chalkboard. He looks distinctly adult and tall: mature friendly face, normal adult head-to-body proportions, long torso and legs, wise smile, round glasses, copper-brown hedgehog spines and soft cream fur. He wears a smart turquoise tailored jacket/vest with subtle gold trim, cream shirt, gold necktie, dark trousers and brown shoes. Full body visible. He holds a slim teacher's pointer toward the left edge of the board, leaving the central board clear.\nReference style: richly detailed tactile soft fur and glossy expressive eyes, rounded warm 3D animated-movie character design, saturated turquoise and sunny gold like IGRA's hedgehog family illustrations. This teacher must visibly be an adult, never a little child dressed up.\nComposition/framing: wide 16:9 canvas. Teacher occupies approximately left 25 percent, with feet and head uncropped. The beautiful wooden chalkboard with understated gold trim occupies approximately right 70 percent of canvas, framed as a straight-on frontal rectangular surface with horizontal top and bottom edges and vertical sides. The board is large and high, taking most of the image height, with narrow attractive frame. Its inside is a broad uninterrupted deep emerald-green matte writing rectangle. Teacher, arms and pointer must not overlap central 80 percent of the empty green writing surface. Leave a little transparent margin around all objects. Small sturdy wooden board supports are permitted.\nLighting/mood: warm friendly studio light, bright colors, polished quality, subtle real surface shading.\nBackground: genuine transparent alpha outside the teacher and board; no scene, floor, room, vignette, background glow or background shadow.\nConstraints: exactly one adult hedgehog teacher and one blank green chalkboard. Absolutely NO writing, letters, Chinese characters, pinyin, numbers, symbols, drawn arrows, chalk marks, UI, logos, captions or watermarks anywhere. Keep the board empty for HTML text overlay.",
+  "transparent_background_requested": true,
+  "verified": {
+    "width": 1672,
+    "height": 941,
+    "mode": "RGBA",
+    "alpha_min": 0,
+    "alpha_max": 255,
+    "empty_board": true,
+    "adult_teacher": true
+  },
+  "board_bounds_pixels": {
+    "left": 378,
+    "top": 78,
+    "right": 1618,
+    "bottom": 762
+  },
+  "board_bounds_normalized": {
+    "left": 0.22607655502392343,
+    "top": 0.08289054197662062,
+    "width": 0.7416267942583732,
+    "height": 0.7268862911795961
+  },
+  "recommended_html_text_bounds_normalized": {
+    "left": 0.28,
+    "top": 0.13,
+    "width": 0.66,
+    "height": 0.63
+  },
+  "overlay_note": "Apply normalized bounds relative to the uncropped image element with its original 1672:941 aspect ratio. Recommended bounds avoid pointer and frame. Blank board is frontal; no perspective transform required."
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-03",
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "path": "assets/lesson08/shop-interior-v1.png",
+      "prompt": "Create a 16:9 full-bleed background illustration for IGRA schoolchildren's Chinese learning game. A gorgeous whimsical forest stationery AND electronics shop, polished rich 3D cartoon game art, luminous golden wood, saturated lime green and raspberry pink, turquoise and gold accents, flowers at frame corners matching a cheerful fantasy game. Elegant shelves on left hold books, pencil cases, exercise books, paper and folders; right display shelves hold a desktop computer, tablets, phones and headphones. Top center ornate curved signboard EMPTY (no text). Large clear empty central floor and central counter area so interactive characters and big cards can be placed above. Straight-on eye-level front view, warm sunny magical light, coherent perspective, high-detail material surfaces. No people, no animals, no interface, no typography, no letters or numbers, no watermark. Actual finished game environment not a flat vector illustration."
+    },
+    {
+      "path": "assets/lesson08/shop-computer-v1.png",
+      "prompt": "Single desktop computer set with monitor, small keyboard, and compact computer tower grouped as ONE teaching object, unmistakable desktop PC. Rich polished bright 3D cartoon IGRA fantasy game prop, emerald turquoise shell with tasteful gold edges, monitor simple blue sky gradient, realistic coherent proportions, slight front three-quarter view, entire object visible including keyboard and tower with generous margins. No mouse (separate vocabulary), no face, no text, no logos, no other objects, no backdrop, isolated on actual transparent background."
+    },
+    {
+      "path": "assets/lesson08/shop-tablet-v1.png",
+      "prompt": "Single tablet computer as an educational vocabulary game prop. Big broad rectangular landscape touchscreen with turquoise frame and subtle golden edge, blue luminous screen with simple abstract colorful app tiles and no text; visibly wider than a mobile phone, no keyboard. Rich polished bright 3D cartoon IGRA style, rounded believable proportions, slight three-quarter angle, entire tablet clearly visible with generous margins. No hands, face, letters, logos, watermark or additional objects, isolated on actual transparent background."
+    },
+    {
+      "path": "assets/lesson08/shop-headphones-v1.png",
+      "prompt": "One pair of over-ear headphones, unmistakable headband connected to TWO padded ear cups. Emerald turquoise and gold details with raspberry ear cushions, rich polished 3D cartoon IGRA fantasy game prop, beautiful soft materials and highlights, front slight three-quarter view with both cups visible, entire object with generous margins. No human, no face, no music notes, no text, no logo, no extra objects, isolated on actual transparent background."
+    },
+    {
+      "path": "assets/lesson08/shop-exercisebook-v1.png",
+      "prompt": "One single open school exercise book, unmistakable thin notebook for handwriting practice, squared paper pages with fine pale gray grid, turquoise soft cover and small gold corner details, no written letters or symbols. Rich bright polished 3D cartoon IGRA style educational game prop, near-front view slightly from above, whole object with generous margins. No pens, no books stacked, no hands, no face, no logos. Isolated on actual transparent background."
+    }
+  ]
+}

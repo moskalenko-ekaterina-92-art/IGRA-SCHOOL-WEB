@@ -1,0 +1,1 @@
+export const menuIcons={dictionary:'<path d="M4 5h7q5 0 5 4q0-4 5-4h7v22h-7q-5 0-5 4q0-4-5-4H4zM16 9v22"/>',games:'<path d="M8 10h16q5 2 5 14q-2 4-7-2H10q-7 6-7 2q0-12 5-14zM6 16h8M10 12v8M22 15h1M25 20h1"/>',results:'<circle cx="16" cy="9" r="5"/><path d="M5 29v-5q0-8 11-8t11 8v5z"/>',worlds:'<path d="M3 7l9-4 9 4 9-4v23l-9 4-9-4-9 4zM12 3v23M21 7v23"/>'};

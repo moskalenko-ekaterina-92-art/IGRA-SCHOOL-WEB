@@ -1,0 +1,87 @@
+/* Reward artwork is shared across completed lessons and the collection. */
+.forest-worm .forest-options{left:340px;top:290px;width:830px;gap:40px}
+.forest-worm .forest-item{height:250px;animation:worm-wiggle 4s ease-in-out infinite alternate}
+.forest-worm .forest-item>span{left:40%;right:12%;top:44%;height:25%}
+.forest-worm .l3-han{font-size:49px!important;font-weight:900}.forest-worm .l3-pin{font-size:22px!important;font-weight:900}
+.forest-postbird{position:absolute;left:35px;top:345px;width:225px;height:280px}.forest-postbird img{width:100%;height:100%;object-fit:contain}
+.forest-branch .forest-options{left:300px;top:270px;width:900px;gap:24px}.forest-branch .forest-item{height:265px}
+.forest-branch .forest-item>span{top:37%;height:38%;left:10%;right:10%}.forest-branch .l3-han{font-size:48px!important;line-height:1;font-weight:900}.forest-branch .l3-pin{font-size:20px!important;font-weight:900;margin-top:3px}
+.forest-bridge{position:absolute;left:520px;top:525px;width:450px;height:80px;display:flex;gap:6px;border-bottom:7px solid #8c6e46;border-radius:30%;background:#77dbe3b0;padding:10px}.forest-bridge img{width:32%;height:100%;object-fit:contain;opacity:.14}.forest-bridge img.built{opacity:1;animation:bridge-lay .6s ease-out}
+.forest-worm.has-feedback .forest-item{animation:none}.quiet .forest-worm .forest-item{animation:none}
+@keyframes worm-wiggle{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-13px) rotate(2deg)}}
+@keyframes bridge-lay{from{transform:translateY(-30px);opacity:.2}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.forest-worm .forest-item,.forest-bridge img.built{animation:none}}
+.storybook-reward{position:relative;display:block;width:190px;height:166px;margin:0 auto 8px;border:0;background:none;box-shadow:none;border-radius:0;line-height:1}
+.storybook-reward>img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 5px 10px #d7a73755)}
+.storybook-reward>small{position:absolute;bottom:0;left:30px;right:30px;padding:5px 8px;border-radius:14px;background:#fff3bd;color:#46602b;font-size:17px!important;font-weight:900}
+.cr-finished>.storybook-reward{height:120px;width:150px;font-size:inherit;background:none}
+.collected-seal>.storybook-reward{width:110px;height:110px}
+.forest-game{position:absolute;inset:0;pointer-events:none}
+.forest-game button{pointer-events:auto;cursor:pointer}
+.forest-options{position:absolute;left:300px;top:290px;width:770px;display:flex;justify-content:center;align-items:center;gap:12px}
+.forest-item{position:relative;flex:1;min-width:0;border:0;background:none;padding:0;box-shadow:none;outline:none;border-radius:35%;height:260px;color:#335a2d;transition:filter .2s}
+.forest-item>img{width:100%;height:100%;object-fit:contain;pointer-events:none}
+.forest-item>span{position:absolute;left:12%;right:12%;top:38%;height:43%;display:flex;align-items:center;justify-content:center;flex-direction:column;pointer-events:none}
+.forest-item .l4-han,.forest-item .l5-han{font-size:52px;font-weight:900;line-height:1.15}
+.forest-item .l4-pin,.forest-item .l5-pin{font-size:22px;font-weight:900;margin-top:5px}
+.forest-item:disabled{opacity:1;cursor:default}
+.forest-item:hover:not(:disabled),.forest-item.correct{filter:drop-shadow(0 0 14px #f4ff9c)}
+.forest-item:focus-visible{outline:5px solid #e15791;outline-offset:2px}
+.forest-item.retry{filter:saturate(.6)}
+.forest-controls{position:absolute;left:300px;top:648px;width:800px;display:flex;gap:15px;justify-content:center;align-items:center}
+.forest-controls>button{font-size:24px;min-height:62px;padding:12px 24px;margin:0}
+.forest-controls>small{position:absolute;top:-43px;left:0;right:0;padding:6px;border-radius:16px;background:#fff9e9f5;font-size:20px;font-weight:900;text-align:center}
+.forest-feedback{position:absolute;left:320px;top:235px;width:795px;padding:8px 18px;display:flex;align-items:center;justify-content:center;gap:14px;background:#f6ffcf;border:3px solid #b9d67d;border-radius:23px;color:#355a2d;z-index:8;font-size:20px;font-weight:800}
+.forest-feedback strong{font-size:25px;white-space:nowrap}
+.forest-feedback.retry{background:#fff1ce;border-color:#e8b454}
+.forest-fox .forest-options{left:340px;top:245px;width:735px;gap:60px}
+.forest-fox .forest-item{height:350px;flex:0 1 310px;border-radius:24px}
+.forest-fox .forest-item>span{left:10%;right:20%;top:54%;height:24%}
+.forest-fox .forest-item .l5-han{font-size:53px}
+.forest-squirrel{position:absolute;top:430px;width:180px;height:205px}
+.forest-squirrel img{width:100%;height:100%;object-fit:contain}
+.forest-squirrel.left{left:45px}.forest-squirrel.right{right:22px}
+.forest-nuts .forest-options{top:300px}
+.forest-nuts .forest-options.count-2{left:375px;width:620px;gap:65px}
+.forest-basket{position:absolute;left:630px;top:515px;width:180px;height:70px;border:7px ridge #dbab5a;border-radius:12px 12px 42% 42%;background:repeating-linear-gradient(100deg,#e5b764 0 10px,#f9dca0 11px 19px);z-index:6}
+.forest-basket>i{position:absolute;left:20px;right:20px;top:-38px;height:50px;border:8px ridge #ddb76e;border-bottom:0;border-radius:60% 60% 0 0}
+.forest-basket>div{position:absolute;inset:18px 5px 10px;border-radius:16px;background:#fff3c9;text-align:center;font-size:18px;font-weight:900;padding:6px 2px}
+.forest-basket.caught{animation:forest-catch .5s 1s ease-out both}
+.forest-fish .forest-options{left:275px;top:330px;width:800px;gap:18px}
+.forest-fish .forest-item{height:185px;animation:forest-swim 5s ease-in-out infinite;animation-delay:calc(var(--i)*-1.5s)}
+.forest-fish .forest-item:nth-child(2){top:35px}
+.forest-fish .forest-item>span{left:26%;right:22%;top:26%;height:53%}
+.forest-fish .forest-item .l4-han{font-size:52px}.forest-fish .forest-item .l4-pin{font-size:19px}
+.forest-fish.has-feedback .forest-item{animation:none}
+.forest-net{position:absolute;left:1050px;top:520px;width:135px;height:90px;border:9px ridge #e9bb65;border-radius:50%;background:repeating-linear-gradient(40deg,transparent 0 13px,#fff9debb 14px 16px),repeating-linear-gradient(-40deg,transparent 0 13px,#fff9debb 14px 16px);transform:rotate(-18deg)}
+.forest-net>i{position:absolute;left:110px;top:46px;width:14px;height:90px;border-radius:15px;background:linear-gradient(90deg,#a76b35,#e7b570,#b87931);transform:rotate(-22deg)}
+.forest-net.caught{animation:forest-catch .5s 1s ease-out both}
+.forest-panda .forest-options{position:static;display:block}
+.forest-panda .forest-item{position:absolute;left:calc(348px + var(--i)*148px);top:395px;width:140px;height:112px;border-radius:45%;background:linear-gradient(#fff2c6d9,#fffbe8ee);box-shadow:0 4px 0 #d2ab55}
+.forest-panda .forest-item>span{inset:3px 0 0;height:105px}
+.forest-panda .forest-item .l5-han{font-size:45px}.forest-panda .forest-item .l5-pin{font-size:17px;white-space:nowrap}
+.forest-game>.forest-panda{position:absolute;width:114px;height:155px;z-index:5;filter:drop-shadow(0 5px 5px #47632b44)}
+.forest-game>.forest-panda img{width:100%;height:100%;object-fit:contain}
+.forest-river-friend{position:absolute;left:1090px;top:390px;width:155px;height:185px}
+.forest-river-friend img{width:100%;height:100%;object-fit:contain}
+.forest-river-note{position:absolute;left:360px;top:545px;width:640px;padding:12px;background:#fff8dfed;border-radius:23px;font-size:23px;font-weight:900;text-align:center}
+.forest-ripples{position:absolute;width:90px;height:35px;border:7px solid #e3ffff;border-radius:50%;opacity:0;z-index:6}
+.forest-ripples.splash{animation:forest-splash 1s .6s ease-out}
+[data-forest="panda"] .forest-feedback{top:580px}
+[data-forest="panda"] .l5-dialogue{min-height:96px}
+[data-forest="panda"] .forest-controls{top:642px}
+@keyframes forest-swim{0%,100%{transform:translate(-10px,0) rotate(-2deg)}50%{transform:translate(10px,-10px) rotate(2deg)}}
+@keyframes forest-catch{50%{scale:1.12}}
+@keyframes forest-splash{0%{opacity:0;scale:.4}25%{opacity:1}100%{opacity:0;scale:2.1}}
+.quiet .forest-item,.quiet .forest-ripples{animation:none}
+@media(prefers-reduced-motion:reduce){.forest-item,.forest-ripples{animation:none!important}}
+
+.cr-finished:has(.storybook-reward){display:grid;grid-template-columns:125px 1fr;align-items:center;min-height:155px}
+.cr-finished>.storybook-reward{grid-column:1;grid-row:1 / 3;width:120px;margin:0}
+.cr-finished:has(.storybook-reward)>h2,.cr-finished:has(.storybook-reward)>p{grid-column:2}
+[data-scene="L7C"] .cr-finished:has(.storybook-reward){display:block}
+[data-scene="L7C"] .cr-finished>.storybook-reward{width:120px;height:95px;margin:auto}
+
+.forest-catch-count{position:absolute;left:35px;top:450px;width:190px;padding:15px 10px;background:#fff8dcf5;border-radius:22px;text-align:center;font-size:23px;font-weight:900}
+
+.storybook-menu{width:45px;height:45px;object-fit:contain;pointer-events:none;vertical-align:middle}

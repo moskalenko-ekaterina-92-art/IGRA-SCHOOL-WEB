@@ -1,0 +1,71 @@
+{
+  "tool": "native image_gen.imagegen",
+  "date": "2026-12-07",
+  "prompts": [
+    [
+      "china",
+      "A single beautiful educational postcard illustration of CHINA: the Great Wall winding over green hills, a recognizable red and golden traditional Chinese pavilion in foreground, cherry blossom branches, small red lanterns. Bright rich glossy 3D animated fantasy game art, warm golden light, turquoise sky, lush pink flowers. No people, no animals, no text, no labels, no flags. Clear simple main landmark, friendly rounded forms, premium children educational game, landscape 3:2. Fill the frame, no margins."
+    ],
+    [
+      "russia",
+      "A single beautiful educational postcard illustration of RUSSIA: recognizable colorful onion domes of Saint Basil cathedral in Moscow, warm red-brick plaza, white birch trees, pink flowers. Bright rich glossy 3D animated fantasy game art, warm golden light, turquoise sky. No people, no animals, no text, no labels, no flags. Clear simple main landmark, friendly rounded forms, premium children educational game, landscape 3:2. Fill the frame, no margins."
+    ],
+    [
+      "france",
+      "A single beautiful educational postcard illustration of FRANCE: a large unmistakable Eiffel Tower in a Paris garden, charming elegant buildings behind, lush pink roses and lavender, warm golden sunlight, turquoise sky. Bright rich glossy 3D animated fantasy game art. No people, no animals, no text, no labels, no flags. Clear simple main landmark, friendly rounded forms, premium children educational game, landscape 3:2. Fill the frame, no margins."
+    ],
+    [
+      "britain",
+      "A single beautiful educational postcard illustration of the UNITED KINGDOM: recognizable Elizabeth Tower Big Ben beside Palace of Westminster in London, a charming red double-decker bus and red telephone booth, rose flower beds, turquoise sky. Bright rich glossy 3D animated fantasy game art, warm golden sunlight. No people, no animals, no text, no labels, no flags. Clear simple main landmarks, friendly rounded forms, premium children educational game, landscape 3:2. Fill the frame, no margins."
+    ],
+    [
+      "from",
+      "Create one new wide educational illustration for the Chinese word 从 meaning FROM a place. Reference image 1 is the panda character identity, reference 2 is the swallow Fifi style. Show the small panda in his exact red and gold jacket, with a golden wheeled suitcase, walking away from a clearly visible Chinese pavilion at the LEFT onto a curved golden path toward the RIGHT. The origin pavilion must be the clear starting point. Close full body panda on right half, Chinese pavilion on left half, space between for a UI arrow we add later. Friendly joyful rich glossy 3D animated game art, turquoise sky and pink flowers, green grass. Keep feet and luggage completely in frame. No words, no written symbols, no arrows. Landscape 3:2."
+    ],
+    [
+      "come",
+      "Create one new wide educational illustration for Chinese 来 meaning COME toward the speaker. Use reference image 1 panda identity, reference 2 swallow Fifi identity. Fifi, the navy-and-white swallow with golden aviator goggles, turquoise vest and red scarf, stands at the RIGHT foreground at her lovely open door, waving the panda TOWARD HER. Panda in red-gold Chinese jacket approaches from LEFT with suitcase on a golden path, smiling happily at Fifi. Both full body clearly visible, Fifi looking at the arriving panda. Arrival and movement toward the host must be unmistakable. Rich glossy 3D animated fantasy game art, pink flowers, golden house frame, turquoise sky. No words or symbols. Landscape 3:2."
+    ],
+    [
+      "friends",
+      "Create one new wide joyful friendship finale illustration using exactly these five reference characters as identity references: panda in red gold jacket, brown bear in cream shirt red embroidery blue sash, orange fox in blue beret striped shirt red scarf, corgi in tweed cap/jacket red plaid scarf, navy-white swallow Fifi in aviator goggles turquoise vest red scarf. All FIVE are close together, big in the frame, laughing warmly and hugging each other, shoulders touching, showing they became excellent friends. Fifi near center with wings around two friends. A shared friendship flower wreath or heart-shaped friendship medallion between them, no text. Rich glossy 3D animated fantasy game look, warm sunny magical flower garden behind, soft focus backdrop, pink flowers and golden bokeh. Waist-up or knees-up close view, faces and ears fully visible, no cropping heads. Landscape 3:2."
+    ]
+  ],
+  "files": [
+    {
+      "name": "china",
+      "path": "/IGRA-SCHOOL-WEB/lesson12/country-china-dec7.png",
+      "source": "C:\\Users\\Kate\\.codex\\generated_images\\01a1a9c9-cb6b-7972-b022-7fa74d656d17\\exec-3ce3b65b-50b7-4306-b865-297ca027f077.png"
+    },
+    {
+      "name": "russia",
+      "path": "/IGRA-SCHOOL-WEB/lesson12/country-russia-dec7.png",
+      "source": "C:\\Users\\Kate\\.codex\\generated_images\\01a1a9c9-cb6b-7972-b022-7fa74d656d17\\exec-23b036a7-ceac-408a-aabf-16b42cb24e4f.png"
+    },
+    {
+      "name": "france",
+      "path": "/IGRA-SCHOOL-WEB/lesson12/country-france-dec7.png",
+      "source": "C:\\Users\\Kate\\.codex\\generated_images\\01a1a9c9-cb6b-7972-b022-7fa74d656d17\\exec-3474e7c8-be0c-4504-8fe6-8d91962ed05b.png"
+    },
+    {
+      "name": "britain",
+      "path": "/IGRA-SCHOOL-WEB/lesson12/country-britain-dec7.png",
+      "source": "C:\\Users\\Kate\\.codex\\generated_images\\01a1a9c9-cb6b-7972-b022-7fa74d656d17\\exec-aa717866-1059-4361-943e-f6c9fdd3b087.png"
+    },
+    {
+      "name": "from",
+      "path": "/IGRA-SCHOOL-WEB/lesson12/from-dec7.png",
+      "source": "C:\\Users\\Kate\\.codex\\generated_images\\01a1a9c9-cb6b-7972-b022-7fa74d656d17\\exec-285169f7-15bc-400f-a11e-fa1bf3f0f19b.png"
+    },
+    {
+      "name": "come",
+      "path": "/IGRA-SCHOOL-WEB/lesson12/come-dec7.png",
+      "source": "C:\\Users\\Kate\\.codex\\generated_images\\01a1a9c9-cb6b-7972-b022-7fa74d656d17\\exec-ac77318f-1a2e-4641-81ca-d23918526ae0.png"
+    },
+    {
+      "name": "friends",
+      "path": "/IGRA-SCHOOL-WEB/lesson12/friends-dec7.png",
+      "source": "C:\\Users\\Kate\\.codex\\generated_images\\01a1a9c9-cb6b-7972-b022-7fa74d656d17\\exec-04160a40-372b-4b8e-9149-0e9c4f1fdd4c.png"
+    }
+  ]
+}

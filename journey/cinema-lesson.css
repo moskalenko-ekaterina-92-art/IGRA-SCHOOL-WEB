@@ -1,0 +1,38 @@
+@import url('./shop-scenes.css');
+@import url('./club-progression.css');
+/* Bounded illustrations and readable examples for the cinema workshop. */
+.shop-product{object-fit:contain;max-width:100%;max-height:100%}
+.meaning-art>.shop-product{width:100%;height:100%;max-width:520px;max-height:340px}
+.shop-empty-shelf{display:flex;justify-content:center;align-items:center;border-bottom:10px ridge #ce9a43;background:linear-gradient(#fff7cf,#e1bc7b);border-radius:20px;color:#795a36;font-size:24px}
+.sq-cinema-cart .sq-cart-goods:has(>span:only-child){grid-template-columns:1fr}
+.sq-cinema-cart .sq-cart-goods>span:only-child>.sq-object{max-height:125px;max-width:190px;margin:auto}
+.shop-reward{position:absolute;left:170px;right:70px;top:140px;bottom:95px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.shop-reward-copy{padding:32px;background:#fff9df;border:4px solid #efcf70;border-radius:35px;box-shadow:0 8px #b4883455}.shop-reward-copy h2{font-size:36px;color:#bd427e}.shop-reward-copy p{font-size:24px;line-height:1.5}
+.shop-reward-cast{position:relative;height:350px;display:flex;align-items:end;justify-content:center;gap:20px}.shop-reward-cast>img{height:300px;max-width:45%;object-fit:contain}.shop-reward-goods{position:absolute;bottom:0;left:12%;right:3%;height:120px;padding:14px;display:flex;gap:15px;background:#f4d980;border:5px ridge #d4aa48;border-radius:15px 15px 28px 28px}.shop-reward-goods img{min-width:0;width:50%;object-fit:contain}
+.sq-lesson-cinema .sq-model-cards{gap:22px;align-items:stretch}
+.sq-lesson-cinema .sq-model-cards>article{padding:12px 20px;background:#fffcE9;border:3px solid #e8cc78;border-radius:24px;justify-content:center;gap:10px}
+.sq-lesson-cinema .sq-model-cards>article>.sq-object{height:150px;max-height:43%;width:100%;flex-shrink:1;min-height:0}
+.sq-lesson-cinema strong[lang=zh]{font-size:34px;line-height:1.25}
+.sq-lesson-cinema .sq-pinyin{display:block;font-size:22px;line-height:1.25;margin:4px 0}
+.sq-lesson-cinema .sq-translation{display:block;font-size:21px;line-height:1.25;margin:4px 0}
+.sq-lesson-cinema .sq-model-cards button{font-size:18px;min-height:38px;padding:6px 18px}
+.sq-lesson-cinema .sq-rule{font-size:17px;line-height:1.25}
+.cinema-prop{display:flex;align-items:center;justify-content:center;min-width:0;min-height:0}
+.cinema-prop>.nw-disc{width:130px;height:130px;border-width:6px}
+.cinema-prop>.nw-paper{width:105px;height:130px}
+.cinema-prop>.nw-paper.drawing i{font-size:66px}.cinema-prop>.nw-paper.drawing span{font-size:21px}
+.cinema-prop>.illustrated-photo{height:130px;width:150px;margin:0}
+.cinema-prop>.nw-folder{width:150px;height:110px}.cinema-prop>.nw-folder:before{width:65px;top:-20px;height:17px}.cinema-prop>.nw-folder b{font-size:55px;margin-top:9px}
+.cinema-prop>.nw-notebook{height:130px;width:100px}.cinema-prop>.nw-notebook b{font-size:48px;margin-top:20px}
+.cinema-prop>.nw-mouse-device{height:130px;width:90px}.cinema-prop>.nw-mouse-device:before{height:55px}.cinema-prop>.nw-mouse-device i{height:28px;width:16px;left:39%;top:15px}
+.cinema-prop>.nw-phone{height:130px;width:110px;border-radius:20px}.cinema-prop>.nw-phone i{font-size:49px}.cinema-prop>.nw-phone div{font-size:19px;letter-spacing:4px}
+.cinema-number{display:flex;align-items:center;justify-content:center;color:#b0447c;font-size:84px;font-weight:900;background:linear-gradient(#fff4bd,#f4cf69);border:5px ridge #e8c763;border-radius:22px;max-width:210px}
+.cinema-set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1fr);gap:15px;align-items:center;justify-content:center;padding:8px 18px;border-bottom:7px ridge #dfb75f;background:linear-gradient(transparent,#fae9a3);border-radius:20px}
+.cinema-set.count-2{grid-template-columns:repeat(2,minmax(0,1fr))}.cinema-set.count-12{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:4px}.cinema-set.count-0{grid-template-columns:1fr;font-size:24px;color:#917044}
+.cinema-set>div{height:100%;min-height:0;display:flex;align-items:center;justify-content:center}.cinema-set>div>img{width:100%;height:100%;object-fit:contain}
+.cinema-set .nw-paper{width:85px;height:105px}.cinema-set .nw-paper.drawing i{font-size:52px}.cinema-set .nw-paper.drawing span{font-size:18px}.cinema-set .nw-disc{width:90px;height:90px;border-width:4px}.cinema-set .nw-disc i{border-width:3px;box-shadow:0 0 0 7px #fff6}
+.sq-lesson-cinema .sq-model-cards>article>.cinema-distance{height:180px;max-height:47%}.cinema-distance .nw-distance{min-height:0;height:100%}.cinema-distance .nw-distance small{font-size:14px}
+.sq-cart-goods .cinema-prop{height:100%;width:100%}.sq-cart-goods .cinema-prop>.nw-disc{width:48px;height:48px;border-width:3px}.sq-cart-goods .cinema-prop>.nw-disc i{border-width:2px;box-shadow:0 0 0 4px #fff6}.sq-cart-goods .cinema-prop>.nw-paper{width:38px;height:47px;box-shadow:3px 3px #c4a66655}.sq-cart-goods .cinema-prop>.nw-paper.drawing i{font-size:28px}.sq-cart-goods .cinema-prop>.nw-paper.drawing span{font-size:10px}.sq-cart-goods .cinema-prop>.illustrated-photo{width:48px;height:48px;padding:3px}
+.sq-cinema-cart .sq-customer{height:105px;margin-bottom:12px}.sq-cinema-cart .sq-customer>.sq-object{height:110px;width:100px}.sq-cinema-cart .sq-request{min-height:105px;padding:7px 150px 7px 24px;position:relative;display:flex;flex-direction:column;justify-content:center}.sq-cinema-cart .sq-request>button{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:17px;min-height:40px}.sq-cinema-cart .sq-packing{height:calc(100% - 117px)}.sq-cinema-cart .sq-packing .sq-option{height:170px}.sq-cinema-cart .sq-packing .sq-option>.sq-object{height:135px}
+
+.sq-cinema-cart .sq-cart-goods{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:1fr}.sq-cinema-cart .sq-cart-goods .nw-disc{width:85px;height:85px;border-width:4px}.sq-cinema-cart .sq-cart-goods .nw-disc i{border-width:3px;box-shadow:0 0 0 8px #fff6}.sq-cinema-cart .sq-cart-goods .nw-paper{width:65px;height:82px}.sq-cinema-cart .sq-cart-goods .nw-paper.drawing i{font-size:44px}.sq-cinema-cart .sq-cart-goods .nw-paper.drawing span{font-size:15px}.sq-cinema-cart .sq-cart-goods .illustrated-photo{width:80px;height:85px;padding:5px}

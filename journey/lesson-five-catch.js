@@ -1,0 +1,9 @@
+export function catchChoices(choices,cycle){return choices.map((_,i)=>choices[(i+cycle)%choices.length]);}
+export function createCatchGame(d,{label,img,cast,sprite}){
+ let paused=false,flight=false;
+ function stop(){}
+ function markup(s){const t=d.game().task,heard=s.heard.includes(t.id);return `<div class="l5-catch-field ${paused?'paused':''}">${heard?t.choices.map((id,i)=>`<button class="l5-flying-item" data-do="l5-answer" data-answer="${id}" style="--n:${i}" aria-label="Поймать вещь с надписью"><img src="/IGRA-SCHOOL-WEB/lesson05/${t.object}.webp" alt="${{book:'Книга',case:'Пенал',bag:'Рюкзак'}[t.object]}"><span>${label(id)}</span></button>`).join(''):'<div class="l5-catch-wait">Сначала послушай подпись — затем появятся вещи.</div>'}</div><aside class="l5-catch-meter"><b>ВЕЩИ ВЕРНУЛИСЬ</b><strong>${s.returned.length} / 6</strong><div>${s.returned.map(r=>img('/IGRA-SCHOOL-WEB/lesson05/'+r.object+'.webp','Возвращённая вещь')).join('')}</div><button class="secondary" data-do="l5-catch-pause">${paused?'Продолжить полёт':'Остановить вещи'}</button><small>Пропуск не считается ошибкой.</small></aside><div class="l5-catch-fox">${sprite('fox')}</div>`;}
+ function mount(){d.stage.querySelector('.l5-catch-field')?.classList.toggle('paused',paused);}
+ async function click(a,b){if(a==='l5-catch-pause'){paused=!paused;b.textContent=paused?'Продолжить полёт':'Остановить вещи';mount();return true;}if(a==='l5-answer'&&d.game().task.type==='l5-catch'){if(flight||!d.canSend())return true;flight=true;try{try{await b.animate([{filter:'drop-shadow(0 0 3px #fff3a0)',opacity:1},{filter:'drop-shadow(0 0 25px #fff3a0)',opacity:.3}],{duration:260,fill:'forwards'}).finished;}catch{}await d.send({type:'l5-answer',answer:b.dataset.answer});}finally{flight=false;}return true;}return false;}
+ return {markup,mount,stop,click};
+}

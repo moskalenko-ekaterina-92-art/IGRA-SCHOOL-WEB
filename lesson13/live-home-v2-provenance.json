@@ -1,0 +1,71 @@
+{
+  "created_at": "2026-12-06",
+  "task": "IGRA Lesson13 vocabulary illustration for 住 (to live/reside)",
+  "final_path": "D:/IGRA-private-review-dec1/assets/lesson13/live-home-v2.png",
+  "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-059193f5-0905-4965-b23b-8bd3cb9ac46a.png",
+  "tool_mode": "built-in image_gen only",
+  "reference_images_inspected": [
+    "D:/IGRA-private-review-dec1/assets/lesson13/hero.png",
+    "D:/IGRA-private-review-dec1/assets/lesson13/bublik-house.png"
+  ],
+  "reference_use": "Inspected for Bublik identity and IGRA cottage materials; new composition generated from written identity description. No original pizza/shop content retained.",
+  "calls": [
+    {
+      "intent": "generate",
+      "prompt": "Use case: illustration-story.\nAsset type: a large children's vocabulary-card illustration teaching the Chinese verb meaning \"to live / reside\", without any lettering.\nPrimary request: one warm, welcoming cutaway of a cozy HOME with the recognizable IGRA beaver Bublik visibly living INSIDE his own home, relaxing in a plush teal armchair. The house front wall is removed like a charming dollhouse cutaway, so the domestic interior and the resident are immediately unmistakable.\nCharacter identity: Bublik is a friendly young anthropomorphic beaver with rich cinnamon-brown fluffy fur, a pale cream muzzle and tummy, very large glossy vivid green eyes, tiny round ears, a little brown hair tuft, fine white whiskers, two broad white front teeth, a soft rounded dark-brown nose and a large flat brown crosshatched beaver tail. He wears his recognizable bright lime-green sleeveless vest with pockets and a narrow silver stripe. His orange cap hangs on a nearby wall hook, and his small orange boots stand neatly by the interior door. He is happily settled into his own armchair with an open illustrated book on his lap, and wears cozy slippers. His whole face, arms, feet and tail must remain clearly visible.\nDomestic cues: cozy rug under the chair, a second pair of home slippers by the chair, a small wooden bookshelf, a glowing warm table lamp, and a framed family portrait showing small smiling beavers on the wall. Simplify these cues so Bublik remains the clear focal point. No written marks on books or portrait.\nHouse design: rounded whimsical timber-and-cream-stone cottage with a terracotta tiled roof, one warm window, honey-colored wooden floor, tasteful gold hardware. Preserve the open-front cutaway architecture; no shopfront or commercial features.\nStyle: bright richly textured polished 3D storybook IGRA illustration, rounded appealing forms, soft fur, luminous eyes, visible fabric weave and warm natural wood, rich teal/orange/lime accents, warm gentle domestic light.\nComposition: wide landscape 3:2 vignette, eye-level slightly elevated three-quarter view. The complete cottage cutaway fills about 86 percent of canvas width and 82 percent of canvas height with clean safe margins; all roof edges and the small floor platform are fully inside the frame. Bublik is large and clear, around 45 percent of total image height, seated near the open front at the visual center. Do not make him tiny or hide him behind walls or furniture.\nBackground: REAL transparent RGBA background outside the compact self-contained house vignette, with clean edges and zero-opacity empty margin. No scenery, background wash, cloudy halo, extraneous floor or outer cast shadow.\nAvoid: pizza, restaurant, shop awning, storefront, delivery package, delivery activity, outdoor resident, character standing outside looking in, observers, additional main characters, any text, letters, Chinese characters, labels, logos, flags, watermark, frame. This picture must communicate LIVING AT HOME, not simply a house building.",
+      "transparent_background": true,
+      "source_output": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-cb7c4e8f-e381-45c0-926e-69c0400d566b.png"
+    },
+    {
+      "intent": "background-extraction",
+      "prompt": "Use case: background-extraction.\nEdit the provided home cutaway illustration. Preserve the EXACT complete interior scene, Bublik beaver, facial expression, book, armchair, slippers, family photo, domestic props, architecture, lighting and colors. Make ONLY a clean transparent cutout of the complete cottage vignette.\nRemove the entire hazy brown/orange backdrop OUTSIDE the house roof, side walls and rounded wooden floor platform, replacing it with real zero-opacity alpha transparency. Keep the warm cream interior wall behind the beaver fully intact and opaque; it belongs to the house. Keep all cottage features, all roof tiles, the chimney and the wooden base complete with no clipped edges.\nGive the isolated vignette a modest transparent margin of about 6 percent on every outer side by expanding the canvas as needed; keep the house very large, about 88 percent of image width, and keep the beaver large and legible. Do not make the scene a tiny sticker. Keep a wide landscape aspect ratio close to 3:2. No cloudy halo or external shadow. The area outside the house vignette is genuinely transparent, never a white or black painted background or checkerboard. No other changes and no added text.",
+      "referenced_image_paths": [
+        "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-cb7c4e8f-e381-45c0-926e-69c0400d566b.png"
+      ],
+      "transparent_background": true,
+      "source_output": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-1cbef718-43f2-4b5a-a5aa-40d8d2864423.png"
+    },
+    {
+      "intent": "precise-object-edit / modest canvas padding",
+      "prompt": "Keep this entire cutaway home illustration exactly the same, including the large beaver in his armchair and all interior objects. The outer background is already transparent: preserve it as genuine zero-opacity alpha. Change only framing: make the complete house vignette slightly smaller, by about 8 percent, and center it on the same wide landscape transparent canvas, so the roof peak, chimney, left and right eaves and bottom wooden platform all have a clear modest transparent safety margin. Aim for the house to occupy about 87 percent of canvas width and 86 percent of canvas height. Do not make a small sticker or add excessive padding. Preserve Bublik's relative scale within the house. No alterations to the scene, no new elements, no text, no outer drop shadow or halo.",
+      "referenced_image_paths": [
+        "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-1cbef718-43f2-4b5a-a5aa-40d8d2864423.png"
+      ],
+      "transparent_background": true,
+      "source_output": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-059193f5-0905-4965-b23b-8bd3cb9ac46a.png"
+    }
+  ],
+  "validation": {
+    "visual": "Recognizable Bublik with green eyes, two front teeth, lime vest and flat crosshatched tail. He is visibly inside his home, reading in a teal armchair, surrounded by slippers, books and a family photo. No pizza, storefront, delivery activity, text or external observer. Complete cottage roof, chimney, side walls and floor platform inside frame. Character remains large.",
+    "transparency_note": "RGBA alpha is authoritative: rendered previews may reveal hidden RGB backdrop even where pixels have alpha 0. External corner and edge pixels tested.",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "bytes": 2513510,
+    "alpha8_bbox": [
+      118,
+      56,
+      1419,
+      943
+    ],
+    "transparent_pixel_fraction": 0.3783,
+    "visible_margins_fraction": [
+      0.0768,
+      0.0547,
+      0.0762,
+      0.0791
+    ],
+    "sample_alpha": {
+      "(0, 0)": 0,
+      "(800, 0)": 0,
+      "(30, 150)": 0,
+      "(1500, 150)": 0,
+      "(0, 512)": 0,
+      "(1535, 1023)": 0,
+      "(800, 1023)": 0,
+      "(800, 512)": 253
+    }
+  }
+}

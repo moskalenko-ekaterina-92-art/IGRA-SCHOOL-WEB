@@ -1,0 +1,49 @@
+{
+  "created": "2026-12-06",
+  "mode": "built-in image_gen.imagegen",
+  "purpose": "IGRA lesson 9 hidden animal game and bunny painter",
+  "items": [
+    {
+      "id": "garden",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson09/zodiac-hide-garden-v1.png",
+      "source": "C:/Users/Kate/.codex/generated_images/01a2494d-78ae-7133-abfd-62057c450e39/exec-9f8da8b6-e674-48e3-8ea3-f9df81e8ffc5.png",
+      "prompt": "Use case: illustration-story. Asset type: wide 16:9 empty interactive hidden-animal game background for IGRA. Match the reference garden's glossy high-detail saturated 3D fairy-tale illustration, vivid spring green, pink blossoms and warm gold, sunlit birthday celebration. Create a NEW Chinese-inspired enchanting garden clearing with elegant distant moon gate and small pavilion in upper background, decorative birthday gift boxes near the outer borders, natural logs, leafy branches, rich flowers along borders. IMPORTANT playable composition: central 80% of width and 75% of height is calm open gently textured grass / garden earth, viewed slightly from above, no obstacles there. Code will place twelve hidden-animal hotspots in 3 rows x 4 columns on the open area. Rich ornament belongs at extreme sides and upper background, no large leaves covering the center, no patchwork or grid drawn. NO ANIMALS, no people, no text, numbers, captions, UI, logos, symbols or watermark. Full bleed background, horizontal wide composition. Preserve clean center and cheerful storybook coherence.",
+      "referenced_images": [
+        "D:/IGRA-private-review-dec1/assets/lesson09/L9B.webp"
+      ],
+      "transparent_background": false
+    },
+    {
+      "id": "bush",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson09/zodiac-hide-bush-v1.png",
+      "source": "C:/Users/Kate/.codex/generated_images/01a2494d-78ae-7133-abfd-62057c450e39/exec-8cf48e5e-f8af-4fbe-bce0-cf25b3bc67d4.png",
+      "prompt": "Use case: illustration-story. Asset type: isolated foreground cover sprite for a hidden-animal children's game, real transparent background. Create ONE wide lush rounded green flowering bush in the same vivid glossy dimensional 3D fantasy game style as reference garden. Dense overlapping rounded spring-green leaves make the bush completely opaque in its center, upper silhouette a gently scalloped broad dome, lower edge nearly flat with a little leaf texture. A few pink and golden flowers near sides only, warm sunlight, polished attractive volume. Width about 2.1 times its height. Full whole bush fits inside frame with generous transparent margins. This is used in front of an animal's body so only its ear/head tips show above: NO gaps or holes through the middle foliage. No pot, no ground plate, no grass field, no background scene, no text, no animal, no eyes, no face, no UI, no watermark. Genuinely transparent alpha around complete bush, not a fake checkerboard.",
+      "referenced_images": [
+        "D:/IGRA-private-review-dec1/assets/lesson09/L9B.webp"
+      ],
+      "transparent_background": true
+    },
+    {
+      "id": "painter",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson09/bunny-painter-v1.png",
+      "source": "C:/Users/Kate/.codex/generated_images/01a2494d-78ae-7133-abfd-62057c450e39/exec-acbd592b-9579-4959-ae00-4faa2f482373.png",
+      "prompt": "Use case: identity-preserve. Asset type: transparent illustration for IGRA child's animal painting game. Reference is identity/style ONLY. Keep EXACT same cream-white fluffy bunny Puфик with very long pink-inner ears, large amber-brown eyes, rosy cheeks, orange short overalls with lime-green straps, gold shoes and pink party hat. New pose: HAPPY cheerful bunny artist standing on LEFT side, holding a small wooden paint palette and brush, looking toward a LARGE artist easel on RIGHT. Elegant honey-gold carved wooden easel with small pink-flower ornaments, but the rectangular light-cream canvas must be perfectly EMPTY: absolutely no drawing, no writing or painted marks. Parent app will overlay animal on this canvas. Easel canvas is front-facing without strong perspective, its flat blank rectangle around 43%–91% image width, 17%–68% image height. Bunny must NOT cover the empty canvas. Complete bunny including ears and shoes and complete easel legs fit in frame with generous transparent margins. Rich glossy dimensional 3D fairy-tale render, saturated cheerful colors, warm soft lighting, same high-quality plush fur as reference. Landscape 4:3 composition. Real transparent background, no room, no floor rectangle, no extra characters, no text, no logo, no watermark.",
+      "referenced_images": [
+        "D:/IGRA-private-review-dec1/assets/lesson09/birthday-bunny.webp"
+      ],
+      "transparent_background": true,
+      "canvas_bounds_percent": {
+        "left": 43.5,
+        "top": 19.6,
+        "right": 93.6,
+        "bottom": 62.6
+      },
+      "safe_overlay_percent": {
+        "left": 47,
+        "top": 23,
+        "right": 90,
+        "bottom": 59
+      }
+    }
+  ]
+}

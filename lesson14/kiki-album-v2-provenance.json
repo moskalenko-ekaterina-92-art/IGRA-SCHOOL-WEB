@@ -1,0 +1,56 @@
+{
+  "created_at": "2026-12-06",
+  "task": "IGRA Lesson14 ending page165 Kiki holding open family photo album",
+  "final_path": "D:/IGRA-private-review-dec1/assets/lesson14/kiki-album-v2.png",
+  "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-7e79220d-c026-4736-82e6-a4372cd423fa.png",
+  "tool_mode": "built-in image_gen edit",
+  "reference_images_inspected": [
+    {
+      "path": "D:/IGRA-private-review-dec1/assets/lesson14/hero.png",
+      "role": "identity and outfit edit target"
+    },
+    {
+      "path": "D:/IGRA-private-review-dec1/assets/lesson14/object.png",
+      "role": "decorative color/material reference only; this source is a leaf-shaped photo frame, not an album"
+    }
+  ],
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "intent": "compositing / identity-preserve",
+    "prompt": "Use case: compositing / identity-preserve.\nEdit target: image 1, Kiki the gray koala. Image 2 is ONLY a reference for decorative lime-green/turquoise/gold leaf-and-flower craftsmanship; it is a picture FRAME, not the object to paste. Make a real OPEN PHOTO ALBUM instead.\nPreserve Kiki's exact recognizable identity from image 1: soft silver-gray fur, huge rounded fluffy ears with pale pink inner ears, small silver hair tuft, glossy turquoise-green eyes with long lashes, broad dark koala nose, white muzzle and bright open cheerful smile. Preserve her vivid purple overalls with neat stitching and round gold buttons, yellow short-sleeve T-shirt, turquoise sneakers with white laces and soles, and friendly child proportions. Do not change her species, face, eye color or outfit.\n\nChange Kiki's arm pose so she proudly holds a beautiful OPEN family photo album toward the viewer with both paws supporting the lower left and lower right corners. The album is clearly a bound BOOK with two cream pages, a central spine, visible page edges and a lush green/turquoise cover with tasteful polished gold rim and small embossed leaf corner details. It is not a single picture frame. Show several small, beautiful photographic portraits mounted on BOTH pages: smiling koala grandparents, koala parents and little koala siblings, with one small family group photograph. All additional faces and figures must exist ONLY INSIDE the flat photographs on the album pages, never around Kiki or outside the album. No writing or decorative fake lettering anywhere.\nPosition the album below Kiki's chin, across her lower chest and waist, large enough that it unmistakably reads as a family photo album but leave her full smiling face, fluffy ears, purple trouser legs and both turquoise shoes fully visible. She looks toward the viewer, happy and inviting, with a relaxed balanced standing pose.\n\nBright polished richly textured IGRA 3D storybook rendering matching the reference: fine fur, fabric weave and stitches, glossy eyes, warm soft dimensional lighting, rich purple/yellow/teal/green palette and refined gold details. One single full-body Kiki with one open album. Entire character, both ears and all shoes and album corners within frame, with about 8 percent clean transparent safety margin around the complete silhouette. Do not make the character a tiny sticker. REAL transparent RGBA background with zero-opacity empty space, no floor or cast shadow, no cloudy halo, no scenery, no other standalone character, no rabbit, no labels, letters, logo or watermark.",
+    "referenced_image_paths": [
+      "D:/IGRA-private-review-dec1/assets/lesson14/hero.png",
+      "D:/IGRA-private-review-dec1/assets/lesson14/object.png"
+    ],
+    "transparent_background": true
+  },
+  "validation": {
+    "visual": "Kiki's gray koala identity, turquoise-green eyes, purple overalls, yellow shirt, turquoise shoes and gold buttons are preserved. Both paws hold an unmistakable two-page bound green/turquoise photo album with gold corners and cream pages. Small koala family photographs face viewer. Kiki is the sole standalone character; no rabbit, no text. Full ears, album edges, both shoes and whole body visible.",
+    "note": "Character fills most of the portrait canvas; use object-fit contain and layout padding.",
+    "dimensions": [
+      1122,
+      1402
+    ],
+    "mode": "RGBA",
+    "bytes": 2053185,
+    "transparent_pixel_fraction": 0.4204,
+    "alpha8_bbox": [
+      89,
+      37,
+      1032,
+      1391
+    ],
+    "visible_margin_fraction": [
+      0.0793,
+      0.0264,
+      0.0802,
+      0.0078
+    ],
+    "corner_alpha": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

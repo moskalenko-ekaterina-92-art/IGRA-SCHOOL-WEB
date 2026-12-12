@@ -1,0 +1,73 @@
+#mission-result{position:absolute;inset:104px 0 0;z-index:90;pointer-events:auto;background:#e6f4afaa;backdrop-filter:blur(8px)}
+.mission-concluding #objects,.mission-concluding #cast,.mission-concluding #context,.mission-concluding #action{pointer-events:none;visibility:hidden}
+.mission-conclusion{position:absolute;inset:14px 85px 14px;background:linear-gradient(155deg,#fffdeb,#fff2b8);border:5px solid #e2bc51;border-radius:38px;box-shadow:0 12px 25px #6d6d3950;color:#315530;overflow:hidden}
+.mission-result-heading{position:absolute;left:35px;right:35px;top:18px;text-align:center;z-index:3}
+.mission-result-heading small{font-size:13px;letter-spacing:2px;font-weight:900;color:#858a38}
+.mission-result-heading h2{font-size:31px;line-height:1.12;margin:8px 0}
+.mission-result-heading p{font-size:23px;line-height:1.25;margin:0}
+.mission-result-world{position:absolute;left:30px;right:30px;top:140px;height:320px;overflow:hidden;border-radius:32px;background:radial-gradient(ellipse at 55% 100%,#c3ec78 0 35%,#edffd0 65%)}
+.mission-result-world img{object-fit:contain;max-width:none;max-height:none}
+.mission-result-world>img{position:absolute}.mission-result-world span>img{width:100%;height:100%}
+.mission-continue{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);font-size:25px;min-width:400px;min-height:65px;z-index:4}
+.outcome-hero{width:190px;height:240px;left:55px;bottom:15px;z-index:3}
+.outcome-friend{width:190px;height:240px;right:20px;bottom:15px;z-index:3}
+.outcome-water,.outcome-pond{position:absolute;left:230px;right:100px;bottom:10px;height:150px;border-radius:50%;background:radial-gradient(ellipse,#7aeeed,#21c1da);border:8px solid #8edb82;box-shadow:inset 0 5px 12px #168dba55}
+.outcome-water{right:230px}
+.outcome-bridge{position:absolute;left:220px;bottom:35px;display:flex;width:630px;height:85px;z-index:2}
+.outcome-bridge img{width:33%;height:100%}
+.outcome-hero.crossing{left:815px;bottom:15px;animation:outcome-cross 2.6s ease-in-out both}
+@keyframes outcome-cross{0%{transform:translateX(-760px)}20%{transform:translate(-600px,-18px)}40%{transform:translate(-450px,0)}60%{transform:translate(-300px,-18px)}80%{transform:translate(-150px,0)}100%{transform:none}}
+.outcome-pond{left:240px;right:25px;height:235px;bottom:15px}
+.outcome-fish{position:absolute;width:175px;height:100px;left:340px;bottom:75px;animation:outcome-swim 4s ease-in-out infinite alternate}
+.outcome-fish.fish-1{left:570px;bottom:150px;animation-delay:-2s}.outcome-fish.fish-2{left:720px;bottom:65px;animation-delay:-1s}
+@keyframes outcome-swim{to{transform:translate(45px,-20px)}}
+.outcome-island{width:650px;height:200px;left:200px;bottom:-55px}
+.outcome-hero.on-island{left:340px;bottom:75px;animation:outcome-arrive 1.8s ease-out both}
+.outcome-treasure{left:480px;bottom:85px;width:145px;height:145px;animation:outcome-take 2s ease-out both}
+@keyframes outcome-take{from{transform:translate(160px,-20px)}to{transform:none}}
+.outcome-flower{width:310px;height:290px;left:500px;bottom:4px;transform-origin:center bottom;animation:outcome-bloom 2s ease-out both}
+@keyframes outcome-bloom{from{transform:rotate(18deg) scale(.4);filter:saturate(.2)}to{transform:none;filter:none}}
+.outcome-mailbox{width:260px;height:270px;right:90px;bottom:10px}
+.outcome-letter{position:absolute;left:550px;bottom:40px;width:115px;height:115px;animation:outcome-deliver 1.8s ease-in-out both}
+.outcome-letter.letter-1{left:640px;bottom:40px;animation-delay:.3s}.outcome-letter.letter-2{left:730px;bottom:40px;animation-delay:.6s}
+@keyframes outcome-deliver{from{transform:translate(-300px,-80px) rotate(-12deg);opacity:0}to{transform:none;opacity:1}}
+.outcome-hero.courier{left:220px;animation:outcome-arrive 1.5s ease-out both}
+.outcome-volley{width:190px;height:190px;left:660px;top:18px;animation:outcome-volley 1.5s ease-in-out both}
+@keyframes outcome-volley{0%{transform:translate(-500px,60px)}50%{transform:translate(-250px,-40px)}100%{transform:none}}
+.outcome-mirror{width:260px;height:280px;right:65px;bottom:10px}
+.outcome-butterfly{position:absolute;left:380px;top:20px;width:100px;height:100px;animation:outcome-swim 3s ease-in-out infinite alternate}
+.outcome-butterfly.butterfly-1{left:540px;top:100px;animation-delay:-1s}.outcome-butterfly.butterfly-2{left:690px;top:20px;animation-delay:-2s}
+.outcome-nest{position:absolute;left:360px;bottom:15px;width:340px;height:90px;background:repeating-linear-gradient(20deg,#d9a543 0 8px,#f8dc7e 8px 16px);border-radius:50%;border:8px solid #b98734}
+.outcome-hero.fed{left:420px;bottom:40px}
+.outcome-worm{position:absolute;left:335px;bottom:30px;width:110px;height:65px;animation:outcome-deliver 1.6s ease-out both}
+.outcome-worm.worm-1{left:560px;animation-delay:.25s}.outcome-worm.worm-2{left:650px;animation-delay:.5s}
+.outcome-table{position:absolute;left:300px;right:25px;bottom:25px;height:70px;background:linear-gradient(#fce99e,#daa44c);border-radius:50%;box-shadow:0 12px #b7832e}
+.outcome-found{position:absolute;left:340px;right:50px;bottom:55px;display:flex;align-items:end;justify-content:center;gap:18px}
+.outcome-found span{display:block;width:160px;height:160px;animation:outcome-deliver 1.2s ease-out both;animation-delay:calc(var(--i)*.25s)}
+.outcome-found.paired{flex-wrap:wrap;left:400px;right:100px;gap:6px}.outcome-found.paired span{width:40%;height:115px}
+.outcome-goal{width:250px;height:220px;left:440px;bottom:10px;opacity:.6}
+.outcome-hero.arriving{left:170px;animation:outcome-arrive 2s ease-out both}
+@keyframes outcome-arrive{from{transform:translateX(-180px)}to{transform:none}}
+.outcome-hero.celebrating{animation:outcome-happy .8s ease-in-out 2}
+@keyframes outcome-happy{50%{transform:translateY(-20px) rotate(-3deg)}}
+@media(prefers-reduced-motion:reduce){.mission-result-world *{animation:none!important}}
+.quiet .mission-result-world *{animation:none!important}
+
+.mission-scene-boarding .mission-result-world,.mission-scene-train-travel .mission-result-world,.mission-scene-train-arrival .mission-result-world{background:url('/IGRA-SCHOOL-WEB/lesson07/express-clouds.png.webp') center 75%/cover}
+.outcome-express{position:absolute;left:30px;bottom:15px;width:900px;height:285px;animation:express-route-arrival 3s ease-out both}.outcome-express .express-engine{position:absolute;width:100%;height:100%;object-fit:contain;z-index:2;left:0;bottom:0}
+.express-riders{position:absolute;left:8%;right:43%;height:53%;bottom:40%;display:flex;justify-content:space-around;overflow:hidden}.express-riders img{width:32%;height:135%;object-fit:contain;object-position:top}
+.outcome-express.boarding .express-riders{animation:express-board 2s ease-in-out both}.outcome-express.train-arrival{left:230px;width:720px}.express-welcome{position:absolute;left:5px;bottom:0;height:230px;width:300px;object-fit:contain;animation:express-wave 3s ease-out both}
+.express-dad-reading{left:200px;bottom:0;width:330px;height:310px}.express-listener{left:570px;bottom:0;width:260px;height:290px}.express-bookmark{left:355px;bottom:110px;height:75px;width:65px;animation:express-bookmark-return 2s ease-out both}
+.express-baggage-oli{left:130px;bottom:0;height:300px;width:270px}.express-baggage-dad{left:600px;bottom:0;height:300px;width:280px}.express-returned{position:absolute;left:400px;bottom:25px;width:160px;height:180px;display:flex}.express-returned img{width:50%;height:100%;object-fit:contain;animation:express-bookmark-return 2s ease-out both}
+.express-book-label{position:absolute;top:167px;width:150px;text-align:center;font-size:32px;font-weight:900;background:#fff7db;border-radius:9px;padding:3px}.express-book-label.oli{left:265px}.express-book-label.lena{left:645px}.express-book-label small{display:block;font-size:18px}
+@keyframes express-route-arrival{from{transform:translateX(-650px)}to{transform:none}}@keyframes express-board{from{transform:translateY(130px);opacity:0}to{transform:none;opacity:1}}@keyframes express-wave{0%,65%{transform:translateY(250px)}100%{transform:none}}@keyframes express-bookmark-return{from{transform:translate(80px,-100px);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.outcome-express,.express-riders,.express-welcome,.express-bookmark,.express-returned img{animation:none}}
+
+.mission-scene-sibling-reunion .mission-result-world{background:url('/IGRA-SCHOOL-WEB/lesson11/L11B.png.webp') center/cover}.mission-scene-harbor-arrival .mission-result-world{background:url('/IGRA-SCHOOL-WEB/lesson12/L12A.png.webp') center/cover}.mission-scene-pizza-delivery .mission-result-world{background:url('/IGRA-SCHOOL-WEB/lesson13/L13B.png.webp') center/cover}.mission-scene-album-restored .mission-result-world{background:url('/IGRA-SCHOOL-WEB/lesson14/L14B.png.webp') center/cover}.mission-scene-neighbors-meet .mission-result-world{background:url('/IGRA-SCHOOL-WEB/lesson15/L15B.png.webp') center/cover}
+.late-arriving{left:460px;animation:late-arrive 2.4s ease-in-out both}.late-delivered{position:absolute;right:180px;bottom:40px;width:150px;height:125px;z-index:4;animation:late-pass 2.5s ease-in-out both}
+.late-delivery-door{position:absolute;right:60px;bottom:0;width:190px;height:285px;border:12px solid #e9b649;border-radius:95px 95px 0 0;background:#ffeab6;color:#426728;text-align:center;font-size:48px;padding-top:15px;font-weight:900}
+.late-restored-photo{position:absolute;right:70px;top:25px;width:570px;height:275px;padding:10px;border:12px solid #e9bb4d;border-radius:30px;background:#fff9e7;animation:late-photo .9s ease-out both}.late-restored-photo img{width:100%;height:100%;object-fit:contain}.late-neighbor{position:absolute;bottom:0;width:200px;height:280px}.late-neighbor.grandpa{right:40px}.late-neighbor.grandma{right:210px}.mission-scene-neighbors-meet .late-arriving{left:250px}
+@keyframes late-arrive{from{transform:translateX(-430px)}to{transform:none}}@keyframes late-pass{0%,45%{transform:translateX(-300px);opacity:0}to{transform:none;opacity:1}}@keyframes late-photo{from{transform:scale(.5) rotate(-10deg);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.late-arriving,.late-delivered,.late-restored-photo{animation:none}}
+
+.mission-scene-reading .express-book-label{top:190px;background:transparent;padding:0;font-size:25px}.mission-scene-reading .express-book-label small{font-size:16px}

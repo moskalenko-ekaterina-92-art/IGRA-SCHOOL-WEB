@@ -1,0 +1,70 @@
+.crossing-scene-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.stroke-bridge-setting{position:relative}
+.bridge-themed .stroke-bridge-setting{mask-image:linear-gradient(167deg,transparent 0%,transparent 23%,#000 27%,#000 96%,transparent 100%)}
+.panda-stones .crossing-scene-background{height:100%;opacity:1}
+.panda-stones .panda-river-water{inset:28% 0 0;border-radius:45% 45% 0 0;background:repeating-linear-gradient(173deg,transparent 0 30px,#c9fff63d 32px 34px,transparent 36px 62px),linear-gradient(hsl(var(--river-hue) 65% 64% / .93),hsl(var(--river-hue) 64% 43% / .98));border-top:5px solid #fff4c2}
+.panda-stones .panda-stepping-stone{width:165px;height:105px}
+.panda-stones .panda-stepping-stone svg{width:130px;height:85px}
+.panda-stones .panda-jump-progress{z-index:7}
+.panda-stones .panda-stones-note{display:none}
+.fest-play:has(.sports-showcase)>.fest-host{display:none}
+.panda-fell .panda-river-actor{animation:river-submerge .9s ease-in forwards}
+@keyframes river-submerge{0%{transform:translate(-50%,-100%);opacity:1}70%{opacity:.5}100%{transform:translate(-50%,15%) rotate(12deg) scale(.65);opacity:0}}
+.sports-number-school{position:absolute;inset:115px 45px 94px;padding:18px 24px 12px;border:4px solid #ffe8a3;border-radius:32px;background:linear-gradient(160deg,#fffbeceF,#fff0bbf5);box-shadow:0 8px #866f3659}
+.sports-number-heading{height:75px;display:flex;align-items:center;justify-content:center;gap:16px}
+.sports-number-heading>img{height:90px;width:80px;object-fit:contain}.sports-number-heading h2{margin:0 0 6px;color:#c34485;font-size:27px}.sports-number-heading p{margin:0;font-size:18px}
+.sports-number-cards{display:grid;grid-template-columns:repeat(var(--number-cards),minmax(0,1fr));gap:20px;height:calc(100% - 110px);margin-top:8px}
+.sports-number-card{position:relative;display:flex;flex-direction:column;align-items:center;min-height:0;padding:10px 12px 12px;border:3px solid #e8bb4c;border-radius:25px;background:linear-gradient(150deg,#fffef4,#fff4c2);box-shadow:0 6px #c7a35555}
+.sports-number-medal{position:absolute;left:10px;top:10px;display:grid;place-items:center;border-radius:50%;width:40px;height:40px;background:linear-gradient(#ffed91,#f4b836);border:3px solid #fff0a7;font-size:25px;font-weight:900}
+.sports-number-card>strong{font-size:90px;line-height:1.15;color:#34552b}.sports-number-pinyin{font-size:25px;font-weight:850;color:#6c8d33}
+.sports-number-balls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));width:100%;max-width:280px;flex:1;min-height:60px;gap:4px;margin:10px 0;background:#e7efb4;border:3px solid #b9cf69;border-radius:16px;padding:6px}
+.sports-number-balls>span{display:grid;place-items:center;border-radius:50%;background:#fcffeb80;min-height:0;min-width:0}.sports-number-balls img{height:100%;width:100%;object-fit:contain;min-height:0}.sports-number-card>button{font-size:19px;padding:8px 16px;min-height:42px}.sports-number-tip{text-align:center;font-size:16px;font-weight:800;margin:12px 0 0}
+.sports-showcase{position:relative;min-height:0;height:calc(100% - 50px);display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:14px 25px;background:radial-gradient(ellipse at bottom,#a7d74c77,transparent 70%)}
+.sports-showcase-host{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0}.sports-showcase-host>img{width:145px;height:190px;object-fit:contain}.sports-showcase-host>span{font-weight:900;text-align:center;background:#fff8df;border:2px solid #e9ca76;border-radius:18px;padding:10px;font-size:18px}
+.sports-showcase-stands{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch;min-height:0}
+.fest-play .sports-showcase-pick{display:flex;flex-direction:column;align-items:center;justify-content:end;min-width:0;min-height:0;padding:14px 6px 5px;border:3px solid #fff3a9;border-radius:110px 110px 25px 25px;background:linear-gradient(#fffce67d,#dff58bab);box-shadow:0 6px #8a8d3855;transition:transform .2s}
+.sports-showcase-item{display:flex;align-items:center;justify-content:center;flex:1;width:100%;min-height:0}.sports-showcase-item>img{width:100%;height:100%;max-height:220px;object-fit:contain;filter:drop-shadow(0 10px 4px #6c69264d)}
+.sports-pedestal{display:grid;place-items:center;width:100%;height:48px;flex-shrink:0;border-radius:50% 50% 14px 14px;background:linear-gradient(#fff498,#e7b335);border:3px solid #ffefa9;box-shadow:0 7px #bc8b2c;font-size:24px;font-weight:900}.sports-showcase-pick.arrived{border-color:#a2ce36;background:#e8ffab}.sports-showcase-pick:hover:not(:disabled){transform:translateY(-5px)}
+@media(prefers-reduced-motion:reduce){.panda-fell .panda-river-actor{animation:none;opacity:0}}
+
+/* Every completed jump keeps its stone. The next pair advances along one river. */
+.fest-play .panda-stepping-stone{width:108px!important;height:83px!important;padding:8px;box-sizing:border-box}
+.panda-stones .panda-stepping-stone svg{width:82px;height:60px;max-width:100%}
+.panda-stones .panda-river-actor{width:76px;height:106px}
+.panda-stepping-stone.passed{pointer-events:none;display:grid;place-items:center;background:linear-gradient(#e8f4ba,#b5ce93);border-color:#8da966;opacity:1}
+.panda-stepping-stone.passed span{font-size:25px;color:#597c43;opacity:.65}
+.panda-stones .panda-stepping-stone b{font-size:32px;line-height:1.1;white-space:nowrap}
+.panda-stones .panda-stepping-stone small{font-size:14px;line-height:1.15}
+.panda-stones .panda-river-bank.start{left:-11%}.panda-stones .panda-river-bank.finish{right:-10%}
+
+/* The complete crossing stays on screen; answer cards keep readable symbols. */
+.lg-game:has(.panda-stones.full-crossing) .fest-play{inset:0 0 66px}
+.lg-game:has(.panda-stones.full-crossing) .lg-controls .lg-counter{display:none}
+.panda-stones.full-crossing{background:none;border:0;box-shadow:none;overflow:visible}
+.full-crossing .crossing-toolbar{position:absolute;inset:0 0 auto;min-height:92px;display:grid;grid-template-columns:minmax(0,1fr) 310px 150px;align-items:center;gap:15px;padding:8px 14px;box-sizing:border-box;background:#fff9ddef;border:3px solid #efcf79;border-radius:24px;z-index:8}
+.crossing-question{min-width:0;text-align:center;color:#315535}
+.crossing-question>small{display:block;font-size:13px;font-weight:900;letter-spacing:1px;color:#c44987;margin-bottom:4px}
+.crossing-question>strong{display:block;font-size:22px;line-height:1.15}
+.crossing-question .panda-word-audio{font-size:17px;padding:4px 15px;margin:5px 0 0}
+.crossing-answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;height:73px}
+.fest-play .crossing-answer{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 10px;border:3px solid #e5bb56;border-radius:18px;background:linear-gradient(#fff8d0,#f9dd87);box-shadow:0 5px #b6893f;color:#315535}
+.crossing-answer svg{height:60px;width:115px;max-width:100%}
+.crossing-answer>b{font-size:30px;line-height:1.1;white-space:nowrap}.crossing-answer>small{font-size:16px}
+.panda-stones.full-crossing .panda-jump-progress{position:static;padding:5px;background:none;box-shadow:none;text-align:center;border-radius:0;white-space:normal}
+.full-crossing .panda-jump-progress>strong{display:block;font-size:28px;line-height:1.1}.full-crossing .panda-jump-progress>span{display:block;font-size:16px}.full-crossing .panda-jump-progress>small{display:block;font-size:13px;margin-top:4px;color:#688234}
+.full-crossing .crossing-waterfield{position:absolute;inset:105px 0 0;box-sizing:border-box;border:6px solid #ecd27c;border-radius:36px;background:#18bdc9 url('/IGRA-SCHOOL-WEB/mechanics-art/pond-water-v2.png.webp') center/cover no-repeat;box-shadow:inset 0 0 25px #087c9277,0 7px #ad862c55;overflow:visible}
+.crossing-route-line{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.crossing-route-line polyline{fill:none;stroke:#fff6bb;stroke-width:3;stroke-dasharray:6 5;stroke-linejoin:round;opacity:.8}
+.crossing-route-line .crossing-route-done{stroke:#e2ff79;stroke-width:5;stroke-dasharray:none;opacity:1}
+.fest-play .panda-stones.full-crossing .crossing-route-stone{width:var(--route-stone-width)!important;height:64px!important;transform:translate(-50%,-50%);padding:8px 8px 17px;pointer-events:none}
+.full-crossing .crossing-route-stone>span{font-size:22px;font-weight:900;color:#405c32;opacity:1;text-shadow:0 1px #fffce0}
+.full-crossing .crossing-route-stone.passed{filter:drop-shadow(0 0 5px #c8ff3b)}
+.full-crossing .crossing-route-stone.passed>span{color:#446f36;opacity:1}
+.full-crossing .crossing-route-stone.current>span{position:absolute;right:0;bottom:0;width:26px;height:26px;border-radius:50%;background:#f9ffc4;border:2px solid #a1bd41;font-size:17px}
+.full-crossing .crossing-route-stone.next{filter:drop-shadow(0 0 8px #f4ff78)}
+.full-crossing .crossing-pier{position:absolute;width:70px;height:65px;transform:translate(-50%,-35%);border:4px solid #f7d878;border-bottom:9px solid #9f642d;border-radius:12px;background:repeating-linear-gradient(0deg,#d39a4b 0 16px,#99622c 17px 19px);box-shadow:0 4px #147f9266;z-index:2}
+.crossing-pier>b{position:absolute;left:50%;top:100%;transform:translateX(-50%);border-radius:10px;padding:2px 7px;background:#fff7cf;font-size:15px;white-space:nowrap;color:#36562c}
+.panda-stones.full-crossing .panda-river-actor{width:64px;height:86px;transform:translate(-50%,-100%);object-fit:contain;z-index:5}
+.panda-stones.full-crossing .panda-river-fox{position:absolute;right:auto;bottom:auto;width:58px;height:82px;transform:translate(-50%,-100%);object-fit:contain;z-index:4}
+.lg-game:has(.panda-stones.full-crossing) .fest-result-banner{top:100px;left:30%;right:30%;z-index:10;pointer-events:none;min-height:0}
+.full-crossing .river-splash{font-size:55px;pointer-events:none}

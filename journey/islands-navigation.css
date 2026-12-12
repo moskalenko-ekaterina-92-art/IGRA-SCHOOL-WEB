@@ -1,0 +1,33 @@
+/* Shared navigation stays reachable above lessons, games and their dialogs. */
+#islands-home {
+  position: absolute;
+  z-index: 90;
+  left: 22px;
+  top: 15px;
+  width: 124px;
+  min-height: 77px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 5px;
+  border: 3px solid #fffedb;
+  border-bottom: 5px solid #91b733;
+  border-radius: 23px;
+  background: linear-gradient(#ffffed, #edffae);
+  box-shadow: 0 5px 14px #42681c35;
+  color: #34562a;
+  font-weight: 900;
+  line-height: 1;
+  pointer-events: auto;
+}
+#islands-home .home-logo { font-size: 28px; letter-spacing: 1px; }
+#islands-home .home-logo span:nth-child(1) { color: #d9be00; }
+#islands-home .home-logo span:nth-child(2) { color: #ffa815; }
+#islands-home .home-logo span:nth-child(3) { color: #78b900; }
+#islands-home .home-logo span:nth-child(4) { color: #e1478e; }
+#islands-home .home-label { font-size: 18px; white-space: nowrap; }
+#islands-home:hover { background: linear-gradient(#fffff6, #dfff7b); }
+#islands-home:active { border-bottom-width: 3px; }
+#islands-home[hidden] { display: none; }

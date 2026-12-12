@@ -1,0 +1,15 @@
+:root{
+ --igra-font-ui:'Segoe UI',Arial,sans-serif;
+ --igra-font-zh:'Microsoft YaHei','Noto Sans SC',sans-serif;
+ --igra-ink:#29482b;
+ --igra-paper:#fff9db;
+ --igra-edge:#efc56d;
+ --igra-lime:#b7e900;
+ --igra-pink:#ff3b9c;
+ --igra-yellow:#ffe000;
+ --igra-coral:#ff765f;
+ --igra-space:8px;
+ --igra-control-height:65px;
+ --igra-touch-mobile:83px;
+ --igra-dialog-corners:23px 23px 23px 4px;
+}

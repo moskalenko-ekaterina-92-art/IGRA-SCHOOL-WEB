@@ -1,0 +1,43 @@
+{
+  "created": "2026-12-06",
+  "mode": "built-in image_gen.imagegen",
+  "purpose": "IGRA lesson 9 vocabulary illustrations",
+  "references": [
+    "assets/lesson09/birthday-bunny.webp",
+    "assets/lesson09/birthday-bunny-happy.webp"
+  ],
+  "items": [
+    {
+      "id": "birthday-day-v2",
+      "prompt": "Use case: illustration-story. Asset: large landscape vocabulary scene for IGRA Chinese lesson teaching BIRTHDAY as an occasion, not cake. Use the attached bunny reference as exact character identity: cream fur, amber eyes, large pink ears, coral-orange short overalls with green straps and gold buttons, gold shoes, little pink polka-dot party hat with raspberry. Show this SAME bunny as the birthday child standing delighted at the center of a magical garden birthday celebration. Two happy animal friends, a small squirrel in yellow coat and a friendly panda, are handing beautifully wrapped gifts directly to the bunny. Festive pink and lime balloons and bunting above, confetti, a tidy semicircle of presents, sunlit flower garden, honey-gold and pink fairytale garden pavilion far behind. The obvious visual action is friends congratulating this bunny on a special day. NO cake, NO food, NO birthday numbers, NO text or writing anywhere. Bright premium glossy dimensional 3D cartoon matching reference, rich warm sunshine, saturated emerald leaves and pink flowers, appealing large expressive characters. Landscape 3:2, medium close scene with complete characters, all feet and ears inside frame with generous edge padding. Scene readable at small display; gifts and faces uncluttered.",
+      "path": "assets/lesson09/birthday-day-v2.png",
+      "transparent_background": false,
+      "inspected": true,
+      "dimensions": "1536x1024"
+    },
+    {
+      "id": "here-v2",
+      "prompt": "Use case: illustration-story. Asset: large landscape vocabulary illustration teaching HERE (这里), a position next to the speaker. Use the attached bunny as exact identity: cream fur, amber eyes, coral-orange overalls with green straps, gold shoes, pink polka-dot birthday hat. ONE bunny stands large in the close foreground, looks warmly at the viewer and points clearly STRAIGHT DOWN to a bright golden circular paving stone touching the bunny’s own feet. A small pink present sits on this exact paving stone right beside the bunny. Emphasize the speaking bunny and THIS PLACE immediately beside it. Behind is a visibly long receding garden path leading to a small distant flower-covered gate, so close versus far is obvious. No other characters, no speech balloons, no text, no letters, no arrows, no numbers. Bright polished premium 3D cartoon fairytale game art, emerald foliage, pink blossoms, honey-gold stone, clear uncluttered foreground. Landscape 3:2, complete bunny ears and feet and close gift inside the frame with padding. The downward pointing hand and ground location must be unmistakable.",
+      "path": "assets/lesson09/here-v2.png",
+      "transparent_background": false,
+      "inspected": true,
+      "dimensions": "1536x1024"
+    },
+    {
+      "id": "where-v2",
+      "prompt": "Use case: illustration-story. Asset type: educational vocabulary scene for WHERE (哪里), asking about the unknown location of something. Input references define exact bunny identity: cream bunny with amber eyes, large pink ears, orange overalls green straps, gold shoes, pink polka-dot raspberry party hat. This SAME bunny is searching a magical birthday garden. Show medium close FULL BODY bunny on the left, with puzzled questioning expression, one hand shading its eyes while looking around and the other hand open in a questioning gesture. On the right are THREE distinct possible hiding places: a tall ornate gift box, a flowering shrub, and a small arched garden door. ALL THREE are CLOSED / obscured. NO friend visible and NO gift revealed. A single large golden question mark floats naturally above the three possible places, indicating unknown WHERE, not what. The bunny must be looking toward these possible locations. Saturated warm glossy premium 3D cartoon matching reference, sunlit emerald garden, honey-gold stone and pink flowers, clear readable composition, large character and large hiding places, not busy. Landscape 3:2, complete ears and feet fully in frame with margin. No writing, no letters, no Chinese, no numbers; only the one question-mark symbol.",
+      "path": "assets/lesson09/where-v2.png",
+      "transparent_background": false,
+      "inspected": true,
+      "dimensions": "1536x1024"
+    },
+    {
+      "id": "know-v2",
+      "prompt": "Use case: illustration-story. Asset type: educational vocabulary illustration KNOW / UNDERSTAND (知道) within a birthday garden search story. Input references define exact bunny identity: cream fur, amber eyes, large pink ears, coral-orange overalls with green straps, gold shoes, pink polka-dot raspberry party hat. This SAME bunny has DISCOVERED where the birthday gift is hidden and can now show the viewer. Show large full-body bunny on the left with confident delighted knowing expression, one index finger raised beside its face in an aha gesture and the other arm clearly pointing toward the now OPEN little arched garden cabinet on the right. Inside this open cabinet a bright pink gift tied with a golden bow is VERY clearly visible. Above bunny a simple small glowing golden lightbulb represents understanding. Important action: bunny KNOWS the answer and shows the known location. No searching uncertainty, no question marks, no teacher, no classroom. Bright premium glossy dimensional 3D fairytale game art, warm sunlight, emerald foliage, pink flowers, honey-gold cabinet and path. Landscape 3:2, medium close, full bunny including ears and feet and entire cabinet/gift inside frame with margins, uncluttered. No text, no labels, no letters, no numbers.",
+      "path": "assets/lesson09/know-v2.png",
+      "transparent_background": false,
+      "inspected": true,
+      "dimensions": "1536x1024"
+    }
+  ]
+}

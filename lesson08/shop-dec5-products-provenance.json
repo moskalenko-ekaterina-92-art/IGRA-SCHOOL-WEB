@@ -1,0 +1,117 @@
+{
+  "created": "2026-12-05",
+  "purpose": "Seven coherent 3D fairy-tale school shop vocabulary products for IGRA lesson 8",
+  "mode": "built-in image generation",
+  "tool": "image_gen.imagegen",
+  "transparent_background": true,
+  "reference_style_files": [
+    "assets/lesson08/shop-computer-v1.png",
+    "assets/lesson08/shop-tablet-v1.png"
+  ],
+  "inspection": "Each output visually inspected. RGBA alpha confirmed, complete product silhouette present; transparent safe margins, disc hole and eyeglass lens centers alpha 0.",
+  "items": [
+    {
+      "id": "paper",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson08/shop-paper-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: single product vocabulary cutout for IGRA children's magical school-supplies shop. Match a polished vivid 3D animated-movie prop style: lush saturated teal and emerald enamel, warm luminous gold trim, occasional magenta jewel highlights, softly rounded substantial forms and carefully rendered materials. High-quality finished game art, clear recognizable everyday object, not an icon or flat vector. ONE main product only, no labels, no text, no numbers, no branding, no watermarks, no hands, no people, no added unrelated props. Entire silhouette completely visible within frame, centered, object occupies about 75% of canvas in its long direction with at least 10% truly transparent safe margin on every side. Genuine alpha-transparent background, no colored backdrop or glow haze, no floor. Soft warm studio lighting and tiny restrained contact shading on the object itself. The product is three plain loose WHITE PAPER SHEETS slightly fanned in a shallow three-quarter view. Each clearly a separate thin rectangular sheet, with crisp edges and one gently lifted corner, clean blank surfaces. Do not make a book, notebook, pad, parchment scroll, frame or folder. White paper must dominate; very subtle warm ivory shadows and reflective edge light match the magical product style without making the sheets golden. No ruled lines or markings.",
+      "mode": "generate",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-aa4fc7fb-0e73-494e-b11a-f4f9f730844f.png",
+      "edits": [],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-aa4fc7fb-0e73-494e-b11a-f4f9f730844f.png"
+    },
+    {
+      "id": "disc",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson08/shop-disc-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: single product vocabulary cutout for IGRA children's magical school-supplies shop. Match a polished vivid 3D animated-movie prop style: lush saturated teal and emerald enamel, warm luminous gold trim, occasional magenta jewel highlights, softly rounded substantial forms and carefully rendered materials. High-quality finished game art, clear recognizable everyday object, not an icon or flat vector. ONE main product only, no labels, no text, no numbers, no branding, no watermarks, no hands, no people, no added unrelated props. Entire silhouette completely visible within frame, centered, object occupies about 75% of canvas in its long direction with at least 10% truly transparent safe margin on every side. Genuine alpha-transparent background, no colored backdrop or glow haze, no floor. Soft warm studio lighting and tiny restrained contact shading on the object itself. The product is ONE optical CD/DVD disc seen nearly front-on in slight three-quarter tilt, circular with clearly visible hole in its center, reflective pearly silver surface showing vivid turquoise, pink and golden rainbow light, slim clean circular edge and tiny gold detail around central transparent ring. The disc must look unmistakably like a CD, not a coin, plate or jewelry. No case, label, musical note, or stand.",
+      "mode": "generate",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-4d7e57d1-7df1-49ab-a9f9-3ce25c7c29a2.png",
+      "edits": [
+        {
+          "prompt": "Use case: background-extraction. Edit target is the supplied existing product cutout. Make a clean production-ready PNG on a TRUE ALPHA TRANSPARENT background. Keep the product, camera angle, design, vivid 3D materials and every complete silhouette edge unchanged. Only remove background contamination. No visible backdrop, glow, fog, haze, checkerboard or ground shadow outside the object. Clean antialiased cutout edges. Leave transparent safe margins, never crop. Preserve the exact shimmering optical disc and its slim gold edging. Make the small central spindle HOLE completely transparent as a true hole, while retaining the surrounding transparent-plastic circular hub. Completely remove all soft gold/teal glow haze outside the circular disc.",
+          "reference_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-4d7e57d1-7df1-49ab-a9f9-3ce25c7c29a2.png",
+          "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-e456092f-5ad8-4ec0-a707-bdc30ca1e9f8.png",
+          "mode": "edit",
+          "transparent_background": true
+        }
+      ],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-e456092f-5ad8-4ec0-a707-bdc30ca1e9f8.png"
+    },
+    {
+      "id": "picture",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson08/shop-picture-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: single product vocabulary cutout for IGRA children's magical school-supplies shop. Match a polished vivid 3D animated-movie prop style: lush saturated teal and emerald enamel, warm luminous gold trim, occasional magenta jewel highlights, softly rounded substantial forms and carefully rendered materials. High-quality finished game art, clear recognizable everyday object, not an icon or flat vector. ONE main product only, no labels, no text, no numbers, no branding, no watermarks, no hands, no people, no added unrelated props. Entire silhouette completely visible within frame, centered, object occupies about 75% of canvas in its long direction with at least 10% truly transparent safe margin on every side. Genuine alpha-transparent background, no colored backdrop or glow haze, no floor. Soft warm studio lighting and tiny restrained contact shading on the object itself. The product is ONE framed PAINTED LANDSCAPE PICTURE. Ornate rounded emerald-and-gold frame with a tiny magenta jewel detail, inside a clearly hand-painted colorful landscape: blooming pink tree beside a bright turquoise river, little golden footbridge, green hills and soft clouds. Visible expressive brush-stroke texture inside painting makes it distinct from a photograph. Frame displayed nearly front-on with a gentle three-quarter angle, all four complete corners visible. No people, no easel, no camera.",
+      "mode": "generate",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-3db06894-fa0d-4d89-a55c-39dac53fda27.png",
+      "edits": [],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-3db06894-fa0d-4d89-a55c-39dac53fda27.png"
+    },
+    {
+      "id": "photo",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson08/shop-photo-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: single product vocabulary cutout for IGRA children's magical school-supplies shop. Match a polished vivid 3D animated-movie prop style: lush saturated teal and emerald enamel, warm luminous gold trim, occasional magenta jewel highlights, softly rounded substantial forms and carefully rendered materials. High-quality finished game art, clear recognizable everyday object, not an icon or flat vector. ONE main product only, no labels, no text, no numbers, no branding, no watermarks, no hands, no people, no added unrelated props. Entire silhouette completely visible within frame, centered, object occupies about 75% of canvas in its long direction with at least 10% truly transparent safe margin on every side. Genuine alpha-transparent background, no colored backdrop or glow haze, no floor. Soft warm studio lighting and tiny restrained contact shading on the object itself. The product is ONE printed INSTANT PHOTOGRAPH, not a framed painting: smooth glossy photographic print with a clean wide ivory-white border and larger blank white strip at bottom, slightly tilted clockwise. The photograph clearly shows three cute school-age animal friends — a cream cat, a panda, and a white rabbit — posing together, smiling at the camera in a sunny flower garden. Plush dimensional animated-movie faces and natural depth of field, clear photographic lighting, NO painting brush strokes. Tiny emerald and gold corner tab detail only, no ornate frame. No text. Entire photo rectangle and all four corners visible.",
+      "mode": "generate",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-9ddd8a99-a3d1-4a88-8ac3-802b7f2a1362.png",
+      "edits": [
+        {
+          "prompt": "Use case: background-extraction. Edit target is the supplied existing product cutout. Make a clean production-ready PNG on a TRUE ALPHA TRANSPARENT background. Keep the product, camera angle, design, vivid 3D materials and every complete silhouette edge unchanged. Only remove background contamination. No visible backdrop, glow, fog, haze, checkerboard or ground shadow outside the object. Clean antialiased cutout edges. Leave transparent safe margins, never crop. Preserve the exact printed photo of three animal friends, white rectangular print border, gold/emerald corner tabs and composition. Remove ALL stray white paint-like fringe, flecks and glow outside the clean outer print edges. Keep the photo itself opaque and fully unchanged.",
+          "reference_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-9ddd8a99-a3d1-4a88-8ac3-802b7f2a1362.png",
+          "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-c0ff3f40-7cea-40e8-b117-1e508a80a18a.png",
+          "mode": "edit",
+          "transparent_background": true
+        }
+      ],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-c0ff3f40-7cea-40e8-b117-1e508a80a18a.png"
+    },
+    {
+      "id": "phone",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson08/shop-phone-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: single product vocabulary cutout for IGRA children's magical school-supplies shop. Match a polished vivid 3D animated-movie prop style: lush saturated teal and emerald enamel, warm luminous gold trim, occasional magenta jewel highlights, softly rounded substantial forms and carefully rendered materials. High-quality finished game art, clear recognizable everyday object, not an icon or flat vector. ONE main product only, no labels, no text, no numbers, no branding, no watermarks, no hands, no people, no added unrelated props. Entire silhouette completely visible within frame, centered, object occupies about 75% of canvas in its long direction with at least 10% truly transparent safe margin on every side. Genuine alpha-transparent background, no colored backdrop or glow haze, no floor. Soft warm studio lighting and tiny restrained contact shading on the object itself. The product is ONE contemporary SMARTPHONE, narrow tall portrait touchscreen, gently angled to show thin emerald teal metal side, smooth gold protective rim and tiny top camera lens, bottom edge visible. Lit screen with bright blue-to-turquoise gradient and a small neat set of colorful glossy rounded app icons (speech bubble, camera, music note, green phone handset) without letters or numerals. Clearly a modern mobile phone, not a tablet, remote control, landline, toy handset or old keypad phone. Screen and complete outer silhouette intact.",
+      "mode": "generate",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-023ad22a-14f8-45fd-8f98-78c004e8000f.png",
+      "edits": [
+        {
+          "prompt": "Use case: background-extraction. Edit target is the supplied existing product cutout. Make a clean production-ready PNG on a TRUE ALPHA TRANSPARENT background. Keep the product, camera angle, design, vivid 3D materials and every complete silhouette edge unchanged. Only remove background contamination. No visible backdrop, glow, fog, haze, checkerboard or ground shadow outside the object. Clean antialiased cutout edges. Leave transparent safe margins, never crop. Preserve the exact complete emerald gold smartphone, screen icons and colors. Completely remove all gold/teal blurred glow haze outside the phone silhouette.",
+          "reference_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-023ad22a-14f8-45fd-8f98-78c004e8000f.png",
+          "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-e221bf24-1a89-4d44-b464-aaf663d0108e.png",
+          "mode": "edit",
+          "transparent_background": true
+        }
+      ],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-e221bf24-1a89-4d44-b464-aaf663d0108e.png"
+    },
+    {
+      "id": "glasses",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson08/shop-glasses-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: single product vocabulary cutout for IGRA children's magical school-supplies shop. Match a polished vivid 3D animated-movie prop style: lush saturated teal and emerald enamel, warm luminous gold trim, occasional magenta jewel highlights, softly rounded substantial forms and carefully rendered materials. High-quality finished game art, clear recognizable everyday object, not an icon or flat vector. ONE main product only, no labels, no text, no numbers, no branding, no watermarks, no hands, no people, no added unrelated props. Entire silhouette completely visible within frame, centered, object occupies about 75% of canvas in its long direction with at least 10% truly transparent safe margin on every side. Genuine alpha-transparent background, no colored backdrop or glow haze, no floor. Soft warm studio lighting and tiny restrained contact shading on the object itself. The product is ONE pair of ordinary wearable EYEGLASSES, two transparent clear lenses in softly rounded rectangular emerald-teal frames with fine warm gold accents; both gold temple arms unfold behind, visible curved earpieces. Familiar everyday reading glasses, no sunglasses tint, no monocle, no costume, no face. Slight three-quarter view keeps both lens openings fully visible, refined polished 3D materials, no huge jewels. All arms and rim edges wholly inside the image.",
+      "mode": "generate",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-afbb584e-3a53-4ef7-98b8-cde8e1bc889b.png",
+      "edits": [
+        {
+          "prompt": "Use case: background-extraction. Edit target is the supplied existing product cutout. Make a clean production-ready PNG on a TRUE ALPHA TRANSPARENT background. Keep the product, camera angle, design, vivid 3D materials and every complete silhouette edge unchanged. Only remove background contamination. No visible backdrop, glow, fog, haze, checkerboard or ground shadow outside the object. Clean antialiased cutout edges. Leave transparent safe margins, never crop. Preserve the exact emerald-and-gold eyeglasses and both intact curved temple arms. Completely remove ALL white background and gray checkered pattern around the glasses. Make both lenses genuinely transparent, only a few faint curved surface highlights, so the app's background can show through them. No opaque white fills inside the lenses.",
+          "reference_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-afbb584e-3a53-4ef7-98b8-cde8e1bc889b.png",
+          "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-a93af7e4-6056-4027-a986-f2b8aec695ea.png",
+          "mode": "edit",
+          "transparent_background": true
+        }
+      ],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-a93af7e4-6056-4027-a986-f2b8aec695ea.png"
+    },
+    {
+      "id": "folder",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson08/shop-folder-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: single product vocabulary cutout for IGRA children's magical school-supplies shop. Match a polished vivid 3D animated-movie prop style: lush saturated teal and emerald enamel, warm luminous gold trim, occasional magenta jewel highlights, softly rounded substantial forms and carefully rendered materials. High-quality finished game art, clear recognizable everyday object, not an icon or flat vector. ONE main product only, no labels, no text, no numbers, no branding, no watermarks, no hands, no people, no added unrelated props. Entire silhouette completely visible within frame, centered, object occupies about 75% of canvas in its long direction with at least 10% truly transparent safe margin on every side. Genuine alpha-transparent background, no colored backdrop or glow haze, no floor. Soft warm studio lighting and tiny restrained contact shading on the object itself. The product is ONE recognizable DOCUMENT FILE FOLDER, opened slightly to reveal a neat set of clean loose white paper sheets inside. Emerald teal stiff cover, rounded gold reinforced lower corners, visible folder tab at top with a small magenta tab accent, open front flap leaning forward, beautiful understated gold edging. Not a briefcase, handbag, notebook, book or ring binder. The paper sheets must be visibly loose and the folder's upper tab obvious. No writing, logo, lettering, ruling or symbols.",
+      "mode": "generate",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-1c321893-8518-449a-97a3-47516e467ec2.png",
+      "edits": [
+        {
+          "prompt": "Use case: background-extraction. Edit target is the supplied existing product cutout. Make a clean production-ready PNG on a TRUE ALPHA TRANSPARENT background. Keep the product, camera angle, design, vivid 3D materials and every complete silhouette edge unchanged. Only remove background contamination. No visible backdrop, glow, fog, haze, checkerboard or ground shadow outside the object. Clean antialiased cutout edges. Leave transparent safe margins, never crop. Preserve the exact emerald document folder, magenta tab, gold edging and white papers. Completely remove all soft gold/teal blurred glow haze outside the folder silhouette.",
+          "reference_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-1c321893-8518-449a-97a3-47516e467ec2.png",
+          "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-9dfb1c7b-3179-43f5-8d36-af00ad1de5ff.png",
+          "mode": "edit",
+          "transparent_background": true
+        }
+      ],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-9dfb1c7b-3179-43f5-8d36-af00ad1de5ff.png"
+    }
+  ]
+}

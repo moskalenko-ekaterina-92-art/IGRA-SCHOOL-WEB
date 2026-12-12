@@ -1,0 +1,95 @@
+/* Readable language editions inside both the large lesson scene and game cards. */
+.language-edition{height:100%;width:100%;margin:0!important;display:flex;align-items:center;justify-content:center;padding:12px;box-sizing:border-box}
+.language-cover{position:relative;box-sizing:border-box;width:82%;height:92%;max-width:360px;min-height:0;padding:22px 20px 24px 40px;display:flex;flex-direction:column;align-items:center;justify-content:space-around;gap:5px;text-align:center;color:#fff9d8;background:linear-gradient(110deg,#ffffff25,transparent 20%),var(--book-color);border:6px solid #edc56b;border-radius:12px 27px 27px 12px;box-shadow:9px 10px 0 #f7e8b6,13px 14px 0 #bf883e,inset 0 0 0 3px #fff4b166;transform:rotate(-5deg)}
+.book-spine{position:absolute;left:8%;top:0;bottom:0;width:4px;background:#ffe09366}.language-cover small{font-size:12px;font-weight:800;letter-spacing:1px}.language-cover strong{font-size:31px;line-height:1.15}.book-emblem{font-size:55px;line-height:1;color:#ffe389}.book-native{font-size:30px;font-weight:800}.book-pronunciation{font-size:23px}.book-ribbon{position:absolute;top:-7px;right:12%;width:20px;height:38px;background:#ffdd60;clip-path:polygon(0 0,100% 0,100% 100%,50% 75%,0 100%)}
+[data-step*="L7"] .adv-word-stage{bottom:auto;max-height:400px}
+[data-step*="L7"] .lg-dialogue-choices .og-illustration{height:205px;overflow:visible}
+[data-step*="L7"] .lg-dialogue-choices .meaning-scene{height:100%;max-height:100%;margin:0}
+[data-step*="L7"] .lg-dialogue-choices .meaning-art{height:100%;max-height:100%;overflow:visible}
+[data-step*="L7"] .lg-dialogue-choices .meaning-art>img{max-width:100%;max-height:100%;object-fit:contain}
+.og-illustration .language-cover{max-width:175px;padding:12px 13px 12px 23px;border-width:3px;gap:3px;box-shadow:5px 6px 0 #f7e8b6,7px 8px 0 #bf883e}
+.og-illustration .language-cover strong{font-size:21px}.og-illustration .language-cover small{font-size:9px;letter-spacing:0}.og-illustration .book-emblem{font-size:38px}.og-illustration .book-native{font-size:21px}.og-illustration .book-pronunciation{font-size:16px}
+/* The label sits inside the one sign already painted in the mole sprite. */
+.l7-single-sign .py-runner{width:178px;height:153px}.l7-single-sign .py-runner>img:first-child{width:178px;height:153px}
+.l7-single-sign .py-word{left:17px!important;bottom:8px;width:145px;height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0;background:none;border:0;box-shadow:none;border-radius:0}
+.l7-single-sign .py-word .cr-han{font-size:28px;line-height:1}.l7-single-sign .py-word .cr-pin{font-size:15px;line-height:1.1}
+.l7-single-sign .ex-mole-label{left:12%;width:76%;bottom:7%;border:0;border-radius:0;background:none;box-shadow:none;padding:0}
+/* Feet stay on the upper surface; the word is below it on the platform face. */
+.jump-window .jump-hero{margin-top:0;width:86px;height:110px;z-index:8}
+.jump-window .jump-hero img{object-position:center bottom}
+.jump-window .jump-other-row.future{display:none}
+[data-step*="L7"] .jump-island .jump-word{z-index:6;background:#fff9d9;border:2px solid #debc58;border-radius:17px;padding:4px 8px}
+.panda-stepping-stone b{font-size:34px;line-height:1.1}.panda-stepping-stone small{display:block;font-size:18px;line-height:1.2}
+
+.flowing-catch .fest-range{background:linear-gradient(#9cdda044,#fff2b572);border:4px solid #ebca70;border-radius:35px}
+.flowing-catch .fest-target{animation:l7-fall 5.5s calc(var(--fall-lane)*-1.7s) infinite ease-in-out}
+.flowing-catch .fest-target:disabled,.flowing-catch.is-paused .fest-target,.flowing-catch.has-feedback .fest-target{animation-play-state:paused}
+.flowing-catch .lg-controls [data-do="lg-ack"]{display:none}.flowing-catch .fest-result-banner{pointer-events:none}
+@keyframes l7-fall{0%,100%{transform:translateY(-24px) rotate(-3deg)}50%{transform:translateY(56px) rotate(3deg)}}
+.l7-styled-train .lg-train{left:230px!important;right:40px!important;width:auto!important;top:155px!important;height:130px;display:flex;justify-content:center;align-items:flex-end;gap:12px;padding:0 20px 24px 200px;border-bottom:12px ridge #dfaf43;background:repeating-linear-gradient(90deg,transparent 0 24px,#94673c 24px 33px,transparent 33px 51px) bottom/100% 17px no-repeat}
+.l7-styled-train .l7-locomotive{position:absolute;left:0;bottom:15px;width:215px;height:145px;object-fit:contain;object-position:right bottom}
+.l7-styled-train .lg-slot{position:relative;flex:0 1 175px;width:160px!important;max-width:175px!important;min-width:100px!important;height:95px!important;box-sizing:border-box;border:5px solid #edbf56!important;border-radius:25px 25px 13px 13px!important;background:linear-gradient(#ffefaa,#f5b956)!important;box-shadow:inset 0 0 0 4px #fff4b7,0 7px 0 #916b34}
+.l7-styled-train .lg-slot .cr-han{font-size:38px}.l7-styled-train .lg-word-pool{top:325px!important}.l7-styled-train .lg-word-pool .cr-han{font-size:35px}
+@media(prefers-reduced-motion:reduce){.flowing-catch .fest-target{animation:none}}
+
+/* Language books keep a portrait cover even inside a short listening card. */
+.scene-picture .language-edition{padding:8px 10px 13px}
+.scene-picture .language-cover{width:125px;max-width:90%;height:100%;max-height:165px;padding:8px 10px 8px 17px;border-width:3px;gap:2px;transform:rotate(-3deg);box-shadow:4px 4px 0 #f7e8b6,6px 6px 0 #bf883e}
+.scene-picture .language-cover small,.scene-picture .book-emblem{display:none}
+.scene-picture .language-cover strong{font-size:19px}.scene-picture .book-native{font-size:20px}.scene-picture .book-pronunciation{font-size:14px}.scene-picture .book-ribbon{height:18px;width:10px}
+[data-step*="L7"] .scene-easel .scene-sign-slot{min-height:65px;height:65px;flex:0 0 65px}
+/* The character lands below the word, leaving the current and next rows readable. */
+.jump-window .jump-word{z-index:6}
+.flat-object-examples{margin:0;display:flex;flex-direction:column;justify-content:center;height:100%;gap:22px;text-align:center}
+.flat-object-examples>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.flat-object-examples article{min-width:0;padding:12px 8px 15px;background:#fff9dc;border:3px solid #f1ce65;border-radius:23px;box-shadow:0 6px #b88c3855}
+.flat-object-examples article>b{display:block;font-size:20px;margin-top:12px}
+.flat-object-art{height:175px;display:flex;align-items:center;justify-content:center}
+.flat-object-art>img{width:100%;height:100%;object-fit:contain}
+.illustrated-photo{position:relative;box-sizing:border-box;flex-shrink:1;width:240px;max-width:90%;height:290px;max-height:90%;padding:12px 12px 8px;background:#fffdf0;border:3px solid #e7c66c;border-radius:8px;box-shadow:7px 8px 0 #a9854855;display:flex;flex-direction:column;gap:5px;transform:rotate(-4deg)}
+.photo-window{position:relative;flex:1;min-height:0;overflow:hidden;border:2px solid #8cb554;background:linear-gradient(#99e8fc 0 60%,#a5d855 60%);border-radius:3px}
+.photo-window>img{position:static!important;width:100%!important;height:100%!important;max-height:100%!important;max-width:100%!important;object-fit:contain!important}
+.illustrated-photo>span{font-size:17px;text-align:center;line-height:1.2}
+.flat-object-art .illustrated-photo{width:125px;height:160px;padding:7px;max-height:95%}.flat-object-art .illustrated-photo>span{font-size:12px}
+.illustrated-paper{position:relative;box-sizing:border-box;width:115px;height:155px;background:linear-gradient(135deg,#fff 75%,#ffeab3);border:2px solid #dbbf7c;border-radius:5px;box-shadow:7px 7px #e4c887,10px 10px #f9f3cf;transform:rotate(5deg)}
+.flat-object-examples figcaption{font-size:19px;padding:12px;background:#fff8de;border-radius:17px}
+.photo-meaning>.illustrated-photo{width:250px;height:290px;max-height:85%;margin:10px}
+.scene-picture .photo-meaning>.illustrated-photo{width:115px;height:140px;padding:6px;margin:3px;max-height:90%}
+.scene-picture .illustrated-photo>span{font-size:11px}
+.lg-final-practice .cr-pin{display:block!important;font-size:19px!important;line-height:1.2;margin-top:4px}
+.lg-final-practice .lg-slot{min-width:75px!important;width:auto!important;flex:1 1 110px;max-width:210px;min-height:100px!important;padding:10px!important}
+.lg-final-practice .lg-assembly{left:250px!important;right:20px!important;width:auto!important;gap:10px}
+.lg-final-practice .lg-slot .cr-han{font-size:33px!important}
+.lg-final-practice .lg-word-pool button{padding:9px 16px}.lg-final-practice .lg-word-pool .cr-han{font-size:32px!important}
+.lg-final-practice .repair-word .cr-han,.lg-final-practice .repair-replacement .cr-han{font-size:28px!important}
+
+/* A full-height locomotive joins the word wagons; the cards remain on the track. */
+.l7-styled-train .lg-train{padding:0 235px 24px 20px;justify-content:flex-end}
+.l7-styled-train .l7-locomotive{left:auto;right:0;bottom:16px;width:230px;height:175px;overflow:hidden}
+.l7-styled-train .l7-locomotive>img{position:absolute;right:0;bottom:0;width:550px;height:175px;max-width:none;object-fit:contain}
+section.l7-styled-train .lg-assembly.lg-train .lg-slot{background:linear-gradient(#fff0b4,#efb14d)!important;color:#315736}
+.scene-gallery .scene-easel .scene-meaning{box-sizing:border-box;height:28px;min-height:28px;margin:2px 0 3px;padding:3px 5px;font-size:17px;line-height:1.2}
+.scene-gallery .scene-easel .scene-sign-slot{box-sizing:border-box;height:60px;min-height:60px;flex:0 0 60px;display:flex;align-items:center;justify-content:center;gap:10px}
+.scene-gallery .scene-easel .scene-sign-slot>span{font-size:28px;line-height:1}.scene-gallery .scene-easel .scene-sign-slot>small{font-size:15px}
+.scene-picture .language-cover{width:105px;height:100%;padding:9px 10px 10px 17px;justify-content:center;gap:9px}
+.scene-picture .language-cover strong{font-size:17px}.scene-picture .book-native{font-size:16px}.scene-picture .book-pronunciation{font-size:13px}
+
+.panda-stroke-clue:has(.panda-word-audio){display:flex;align-items:center;justify-content:center;gap:30px}.panda-word-audio{flex:none;font-size:20px;padding:8px 16px}
+
+/* Original cell labyrinth: green hedges, stepping cells and roaming fluffies. */
+.fluffy-maze-game .ca-maze{left:300px;top:80px;width:750px;height:342px}
+.fluffy-maze-game .ca-maze-floor{background:#b0d875;border-color:#94bc45}
+.fluffy-maze-game button.ca-path{position:absolute; background:linear-gradient(135deg,#e5f7aa,#b5da76);border-color:#a6c65c!important}
+.fluffy-maze-game .ca-path.reachable{border-color:#fff9d0!important}
+.fluffy-maze-game .ca-pad{left:10px;top:80px;width:220px}
+.fluffy-maze-game .ca-pad p{font-size:16px;background:#fff8dbeF;border-radius:14px;padding:8px}
+.fluffy-maze-game .ca-maze-controls{left:300px;top:436px;gap:8px;width:750px}
+.fluffy-maze-game .ca-maze-controls small{display:none}
+.fluffy-maze-game .ca-maze-controls button{font-size:19px;min-height:42px;padding:5px 20px}
+.fluffy-maze-clue{position:absolute;left:300px;right:25px;top:5px;display:flex;align-items:center;justify-content:center;gap:18px;background:#fff9dc;border:3px solid #f3d778;border-radius:22px;padding:9px;font-size:19px;font-weight:800}
+.fluffy-maze-clue button{font-size:19px;min-height:42px;padding:6px 14px;white-space:nowrap}
+.fluffy-maze-clue b{font-size:16px;white-space:nowrap}
+.fluffy-maze-host{position:absolute;left:30px;top:280px;width:150px;height:175px;object-fit:contain}
+.fluffy-maze-game .ca-toast{left:300px;top:5px;width:750px;z-index:12;min-height:62px;box-sizing:border-box;font-size:21px}
+.fluffy-maze-game .ca-toast button{font-size:19px;min-height:40px;padding:6px 15px;margin-left:12px}
+.fluffy-maze-game .ca-maze-goals>div{background:linear-gradient(#f5ffd8,#d6ee9f)}

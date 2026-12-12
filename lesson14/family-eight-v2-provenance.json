@@ -1,0 +1,346 @@
+{
+  "created_at": "2026-12-06",
+  "task": "IGRA Lesson14 eight human family members",
+  "final_path": "D:/IGRA-private-review-dec1/assets/lesson14/family-eight-v2.png",
+  "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-18fa77b7-5e90-4e1a-b56f-98964e3e40fe.png",
+  "tool_mode": "built-in image_gen only",
+  "reference_images_inspected": [
+    "D:/IGRA-private-review-dec1/assets/lesson14/human-family.png",
+    "D:/IGRA-private-review-dec1/assets/lesson15/family-group-v2.png"
+  ],
+  "reference_use": "First reference used for human family identity/colors; second inspected for IGRA craft and generational cues. No animal characters included.",
+  "calls": [
+    {
+      "intent": "generate",
+      "prompt": "Use case: illustration-story.\nAsset type: a transparent PNG atlas for IGRA children's family-vocabulary lesson. EXACTLY EIGHT HUMAN family members, eight separate full-body character cutouts arranged in a precise 2-row by 4-column invisible grid. This is one visually coherent multigenerational human family, with warm light-to-medium skin, brown eyes and shared friendly facial resemblance. NO ANIMALS. No lettering or labels.\n\nCRITICAL GRID AND ORDER:\nTop row, left to right:\n1. GRANDPA: unmistakably elderly man, silver-gray hair, short gray moustache, round gold-rimmed glasses, warm mustard cable-knit cardigan over a cream shirt, neat green trousers, brown shoes.\n2. GRANDMA: unmistakably elderly woman, silver-gray hair in a tidy bun, gentle smile lines, small glasses, bright lime knitted cardigan over a magenta dress, teal shoes, small pearl earrings.\n3. DAD: mature adult father around 38, dark-brown swept hair, teal rolled-sleeve button shirt, navy trousers with brown belt, teal-and-white casual shoes. His appearance echoes the recognizable IGRA human father.\n4. MOM: mature adult mother around 36, shoulder-length wavy dark-brown hair, vivid pink dress with short puffed sleeves and waist belt, gold round earrings, pink low-heeled shoes. Her appearance echoes the recognizable IGRA human mother.\n\nBottom row, left to right:\n5. OLDER BROTHER: a teenage boy around 15, clearly older and taller than the toddler boy, slim teenage build, dark-brown tousled hair, warm yellow T-shirt under an open blue casual jacket, dark jeans and blue-white sneakers.\n6. YOUNGER BROTHER: a toddler boy around 3, visibly much shorter with toddler proportions, short dark-brown hair, bright orange T-shirt with plain blue short overalls, small colorful sneakers. Empty hands, standing independently.\n7. OLDER SISTER: a teenage girl around 14, clearly older and taller than the toddler girl, dark-brown shoulder-length hair with a small purple clip, lavender blouse, navy knee-length skirt and lavender sneakers.\n8. YOUNGER SISTER: a toddler girl around 3, visibly much shorter with toddler proportions, dark-brown pigtails with lime bows, vivid lime dress with small waist bow, white socks and lime shoes.\n\nExact composition: landscape 3:2 canvas. Four equal columns with centers at x=12.5%, 37.5%, 62.5%, 87.5%. Two equal-height rows. Every complete character lies strictly inside its own 25%-wide by 50%-high cell, with generous transparent gap between neighboring silhouettes. Top-row figures stand with feet around y=46%; top-row heads no higher than y=4%. Bottom-row figures all have feet around y=95%; teenage heads around y=55%, toddler heads around y=67%. Younger children therefore appear naturally smaller while the row baseline matches. These positions and the listed order are essential for later individual cropping.\nAll eight people face forward with warm joyful smiles and relaxed hands close to their own bodies. Full bodies, all heads, hair, hands and both shoes entirely visible. No contact, no overlapping figures, no connected shadows, no furniture, no props. No figure crosses a cell boundary or the row dividing line. Do not draw the grid or boxes.\n\nStyle: beautiful bright polished richly textured 3D storybook IGRA character art; round appealing faces, expressive large glossy eyes, finely sculpted hair, tasteful woven clothing and stitching, colorful yet coordinated teal/pink/lime/gold palette, soft dimensional studio lighting. Age differences must be visibly obvious. Adults look like adults and teens look like teens.\nBackground: REAL transparent RGBA alpha background, with fully zero-opacity spaces between and outside all eight silhouettes. No gradient, clouds, scenery, glow, floor, shadow, border, watermark, labels, letters, numbers, country flags or logos. Exactly eight human figures total.",
+      "transparent_background": true,
+      "source_output": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-6bc6dff1-3656-4bf4-a9a4-139594cff2ce.png"
+    },
+    {
+      "intent": "precise-object-edit / grid spacing",
+      "prompt": "Use case: precise-object-edit.\nPreserve all EXACTLY EIGHT human family members from this image, their individual identities, facial expressions, clothing, colors, age differences, order and polished 3D IGRA style. Make ONLY a sprite-sheet spacing correction.\nRetain the same landscape canvas with an invisible 2-row by 4-column grid and the same family order: top grandpa, grandma, dad, mom; bottom teenage older brother, toddler younger brother, teenage older sister, toddler younger sister.\nUniformly reduce EACH individual person's size by about 12 percent within their own cell; keep each person's original proportions. Each cell needs completely transparent breathing room above the head and below both shoes. Top row shoe soles must end clearly above the horizontal center line, around 44 percent of total canvas height. Bottom row shoe soles around 94 percent of total canvas height. The clear middle row gap should be at least 7 percent of total canvas height. Leave at least 3 percent of the canvas height clear above the highest top-row hair and below the bottom-row shoes. Do not let any part of a person enter a neighboring cell.\nKeep the toddler boy and toddler girl visibly much shorter than their older teenage siblings. Keep all eight full bodies, heads, hands and both shoes complete. Don't add or remove anyone. Keep each figure centered within its own column. Maintain generous side gaps. No visible grid, labels, props, frames, floor, shadows, halo or scenery.\nREAL transparent alpha background and transparent spaces between all figures. All pixels outside each human silhouette should have zero opacity. The existing blurred colored RGB backdrop must not become visible; remove it. Preserve the people themselves opaque and richly textured.",
+      "referenced_image_paths": [
+        "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-6bc6dff1-3656-4bf4-a9a4-139594cff2ce.png"
+      ],
+      "transparent_background": true,
+      "source_output": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-18fa77b7-5e90-4e1a-b56f-98964e3e40fe.png"
+    }
+  ],
+  "grid": {
+    "rows": 2,
+    "columns": 4,
+    "order_top_left_to_bottom_right": [
+      "grandpa",
+      "grandma",
+      "dad",
+      "mom",
+      "olderBrother",
+      "youngerBrother",
+      "olderSister",
+      "youngerSister"
+    ],
+    "cell_width": 384,
+    "cell_height": 512,
+    "x_boundaries": [
+      0,
+      384,
+      768,
+      1152,
+      1536
+    ],
+    "y_boundaries": [
+      0,
+      512,
+      1024
+    ]
+  },
+  "members": [
+    {
+      "role": "grandpa",
+      "row": 0,
+      "column": 0,
+      "cell_xywh": [
+        0,
+        0,
+        384,
+        512
+      ],
+      "visible_alpha8_bbox_xyxy": [
+        100,
+        54,
+        292,
+        464
+      ],
+      "visible_center_xy": [
+        196.0,
+        259.0
+      ],
+      "normalized_cell_xywh": [
+        0.0,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "cell_boundary_clearance_px": [
+        100,
+        54,
+        92,
+        48
+      ]
+    },
+    {
+      "role": "grandma",
+      "row": 0,
+      "column": 1,
+      "cell_xywh": [
+        384,
+        0,
+        384,
+        512
+      ],
+      "visible_alpha8_bbox_xyxy": [
+        496,
+        59,
+        669,
+        465
+      ],
+      "visible_center_xy": [
+        582.5,
+        262.0
+      ],
+      "normalized_cell_xywh": [
+        0.25,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "cell_boundary_clearance_px": [
+        112,
+        59,
+        99,
+        47
+      ]
+    },
+    {
+      "role": "dad",
+      "row": 0,
+      "column": 2,
+      "cell_xywh": [
+        768,
+        0,
+        384,
+        512
+      ],
+      "visible_alpha8_bbox_xyxy": [
+        874,
+        49,
+        1047,
+        464
+      ],
+      "visible_center_xy": [
+        960.5,
+        256.5
+      ],
+      "normalized_cell_xywh": [
+        0.5,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "cell_boundary_clearance_px": [
+        106,
+        49,
+        105,
+        48
+      ]
+    },
+    {
+      "role": "mom",
+      "row": 0,
+      "column": 3,
+      "cell_xywh": [
+        1152,
+        0,
+        384,
+        512
+      ],
+      "visible_alpha8_bbox_xyxy": [
+        1264,
+        63,
+        1440,
+        465
+      ],
+      "visible_center_xy": [
+        1352.0,
+        264.0
+      ],
+      "normalized_cell_xywh": [
+        0.75,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "cell_boundary_clearance_px": [
+        112,
+        63,
+        96,
+        47
+      ]
+    },
+    {
+      "role": "olderBrother",
+      "row": 1,
+      "column": 0,
+      "cell_xywh": [
+        0,
+        512,
+        384,
+        512
+      ],
+      "visible_alpha8_bbox_xyxy": [
+        130,
+        560,
+        276,
+        958
+      ],
+      "visible_center_xy": [
+        203.0,
+        759.0
+      ],
+      "normalized_cell_xywh": [
+        0.0,
+        0.5,
+        0.25,
+        0.5
+      ],
+      "cell_boundary_clearance_px": [
+        130,
+        48,
+        108,
+        66
+      ]
+    },
+    {
+      "role": "youngerBrother",
+      "row": 1,
+      "column": 1,
+      "cell_xywh": [
+        384,
+        512,
+        384,
+        512
+      ],
+      "visible_alpha8_bbox_xyxy": [
+        517,
+        672,
+        651,
+        957
+      ],
+      "visible_center_xy": [
+        584.0,
+        814.5
+      ],
+      "normalized_cell_xywh": [
+        0.25,
+        0.5,
+        0.25,
+        0.5
+      ],
+      "cell_boundary_clearance_px": [
+        133,
+        160,
+        117,
+        67
+      ]
+    },
+    {
+      "role": "olderSister",
+      "row": 1,
+      "column": 2,
+      "cell_xywh": [
+        768,
+        512,
+        384,
+        512
+      ],
+      "visible_alpha8_bbox_xyxy": [
+        885,
+        568,
+        1031,
+        958
+      ],
+      "visible_center_xy": [
+        958.0,
+        763.0
+      ],
+      "normalized_cell_xywh": [
+        0.5,
+        0.5,
+        0.25,
+        0.5
+      ],
+      "cell_boundary_clearance_px": [
+        117,
+        56,
+        121,
+        66
+      ]
+    },
+    {
+      "role": "youngerSister",
+      "row": 1,
+      "column": 3,
+      "cell_xywh": [
+        1152,
+        512,
+        384,
+        512
+      ],
+      "visible_alpha8_bbox_xyxy": [
+        1266,
+        670,
+        1433,
+        957
+      ],
+      "visible_center_xy": [
+        1349.5,
+        813.5
+      ],
+      "normalized_cell_xywh": [
+        0.75,
+        0.5,
+        0.25,
+        0.5
+      ],
+      "cell_boundary_clearance_px": [
+        114,
+        158,
+        103,
+        67
+      ]
+    }
+  ],
+  "validation": {
+    "visual": "Inspected all eight complete human figures. Top: gray-haired grandpa with glasses, gray-bun grandma, teal-shirt dad, pink-dress mom. Bottom: older teenage brother, short toddler brother, older teenage sister, short toddler sister. Each stays within own grid cell; heads, hands and both shoes visible. No labels, flags or borders. Ages and younger/older sibling height contrast clear.",
+    "transparency_note": "RGBA alpha determines transparency. The generated-image preview may reveal hidden RGB color fields; external and inter-cell alpha values are validated separately.",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "bytes": 1898800,
+    "transparent_pixel_fraction": 0.7128,
+    "alpha_on_grid_midpoints": {
+      "(384, 256)": 0,
+      "(768, 256)": 0,
+      "(1152, 256)": 0,
+      "(384, 768)": 0,
+      "(768, 768)": 0,
+      "(1152, 768)": 0,
+      "(192, 512)": 0,
+      "(576, 512)": 0,
+      "(960, 512)": 0,
+      "(1344, 512)": 0
+    }
+  }
+}

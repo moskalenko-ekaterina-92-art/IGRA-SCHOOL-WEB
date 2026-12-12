@@ -1,0 +1,75 @@
+{
+  "created": "2026-12-05",
+  "purpose": "Six consistent cultural book cover props for IGRA lesson7 Language Club",
+  "mode": "built-in",
+  "tool": "image_gen.imagegen",
+  "transparent_background": true,
+  "items": [
+    {
+      "id": "chinese",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson07/club-book-chinese-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: transparent cutout teaching prop for a bright richly illustrated IGRA children's language-club game. ONE SINGLE closed upright fairy-tale hardback book, portrait proportions, mild three-quarter turn showing narrow LEFT spine, very broad front cover, full thick cream page block and all four corners visible, centered with generous transparent margin. Highly polished dimensional 3D animated-movie style, rounded chunky edges, jewel-colored embossed leather, exquisite warm golden edging and corner ornaments, small silk bookmark. Front cover has an unmistakable raised miniature ornamental scene, not a flat stock icon. No text, no letters, no digits, no logos, no people, no flags, no ground plane, no background. Transparent outside the object with natural antialiased edges. Book silhouette entirely intact, no crop. Consistent soft warm studio illumination, joyful premium children's fairy-tale game art. Jade green leather with red spine and gold embossed BAMBOO leaves framing an elegant traditional Chinese pavilion and red lantern motifs on front cover. Rich emerald, vermilion and warm gold.",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-37babb06-2206-431d-9694-33e0aa852cf8.png",
+      "edits": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit target: the supplied single transparent fairy-tale book prop. Keep exactly the same book, ornate cover scene, colors, materials and near-front three-quarter camera angle. Only fix framing: pull back the camera so the complete book occupies 75% of image height and 65% of width, centered with at least 12% EMPTY TRANSPARENT MARGIN above and below. Reconstruct the complete top-back rounded golden book corner where it meets the old image edge. No part may touch any image boundary. Preserve all cover detail, spine, pages and bookmark. No new text or symbols. Keep a truly transparent background.",
+          "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-b65ae34b-d4c1-4e95-a707-212c78027d4e.png",
+          "reference_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-37babb06-2206-431d-9694-33e0aa852cf8.png"
+        }
+      ],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-b65ae34b-d4c1-4e95-a707-212c78027d4e.png"
+    },
+    {
+      "id": "french",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson07/club-book-french-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: transparent cutout teaching prop for a bright richly illustrated IGRA children's language-club game. ONE SINGLE closed upright fairy-tale hardback book, portrait proportions, mild three-quarter turn showing narrow LEFT spine, very broad front cover, full thick cream page block and all four corners visible, centered with generous transparent margin. Highly polished dimensional 3D animated-movie style, rounded chunky edges, jewel-colored embossed leather, exquisite warm golden edging and corner ornaments, small silk bookmark. Front cover has an unmistakable raised miniature ornamental scene, not a flat stock icon. No text, no letters, no digits, no logos, no people, no flags, no ground plane, no background. Transparent outside the object with natural antialiased edges. Book silhouette entirely intact, no crop. Consistent soft warm studio illumination, joyful premium children's fairy-tale game art. Royal blue leather with deep sapphire spine and warm gold embossed EIFFEL TOWER, graceful purple iris flowers and delicate Parisian ornamental vines on front cover. Rich royal blue, violet and gold.",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-044babe7-b233-4534-85f8-55df0e756ea1.png",
+      "edits": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit target: the supplied single transparent fairy-tale book prop. Keep exactly the same book, ornate cover scene, colors, materials and near-front three-quarter camera angle. Only fix framing: pull back the camera so the complete book occupies 75% of image height and 65% of width, centered with at least 12% EMPTY TRANSPARENT MARGIN above and below. Reconstruct the complete top-back rounded golden book corner where it meets the old image edge. No part may touch any image boundary. Preserve all cover detail, spine, pages and bookmark. No new text or symbols. Keep a truly transparent background.",
+          "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-359ac523-564c-4e1f-9fde-dea05889ca88.png",
+          "reference_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-044babe7-b233-4534-85f8-55df0e756ea1.png"
+        }
+      ],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-359ac523-564c-4e1f-9fde-dea05889ca88.png"
+    },
+    {
+      "id": "english",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson07/club-book-english-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: transparent cutout teaching prop for a bright richly illustrated IGRA children's language-club game. ONE SINGLE closed upright fairy-tale hardback book, portrait proportions, mild three-quarter turn showing narrow LEFT spine, very broad front cover, full thick cream page block and all four corners visible, centered with generous transparent margin. Highly polished dimensional 3D animated-movie style, rounded chunky edges, jewel-colored embossed leather, exquisite warm golden edging and corner ornaments, small silk bookmark. Front cover has an unmistakable raised miniature ornamental scene, not a flat stock icon. No text, no letters, no digits, no logos, no people, no flags, no ground plane, no background. Transparent outside the object with natural antialiased edges. Book silhouette entirely intact, no crop. Consistent soft warm studio illumination, joyful premium children's fairy-tale game art. Deep violet leather with teal spine and warm gold embossed BIG BEN clock tower, red and pink English roses, decorative curling leaves on front cover. Rich purple, turquoise and gold.",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-0446b9c5-652f-4030-a29b-b21c246c4260.png",
+      "edits": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit target: the supplied single transparent fairy-tale book prop. Keep exactly the same book, ornate cover scene, colors, materials and near-front three-quarter camera angle. Only fix framing: pull back the camera so the complete book occupies 75% of image height and 65% of width, centered with at least 12% EMPTY TRANSPARENT MARGIN above and below. Reconstruct the complete top-back rounded golden book corner where it meets the old image edge. No part may touch any image boundary. Preserve all cover detail, spine, pages and bookmark. No new text or symbols. Keep a truly transparent background.",
+          "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-a5063253-9b2e-4442-9e1e-906ae7089ea1.png",
+          "reference_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-0446b9c5-652f-4030-a29b-b21c246c4260.png"
+        }
+      ],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-a5063253-9b2e-4442-9e1e-906ae7089ea1.png"
+    },
+    {
+      "id": "japanese",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson07/club-book-japanese-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: transparent cutout teaching prop for a bright richly illustrated IGRA children's language-club game. ONE SINGLE closed upright fairy-tale hardback book, portrait proportions, mild three-quarter turn showing narrow LEFT spine, very broad front cover, full thick cream page block and all four corners visible, centered with generous transparent margin. Highly polished dimensional 3D animated-movie style, rounded chunky edges, jewel-colored embossed leather, exquisite warm golden edging and corner ornaments, small silk bookmark. Front cover has an unmistakable raised miniature ornamental scene, not a flat stock icon. No text, no letters, no digits, no logos, no people, no flags, no ground plane, no background. Transparent outside the object with natural antialiased edges. Book silhouette entirely intact, no crop. Consistent soft warm studio illumination, joyful premium children's fairy-tale game art.  IMPORTANT FRAMING: the entire book occupies only 75% of the image height and 65% of width, with at least 12% EMPTY TRANSPARENT MARGIN ABOVE AND BELOW. Show the complete top-back golden corner; do not let any part touch image boundaries.Coral pink leather with crimson spine and warm gold embossed snow-capped MOUNT FUJI, pink sakura cherry blossom branches and a small Japanese garden bridge on front cover. Rich coral, cherry pink, ruby and gold.",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-4cb390e8-5a3a-42ac-b382-7cd5cd2bb44f.png",
+      "edits": [],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-4cb390e8-5a3a-42ac-b382-7cd5cd2bb44f.png"
+    },
+    {
+      "id": "spanish",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson07/club-book-spanish-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: transparent cutout teaching prop for a bright richly illustrated IGRA children's language-club game. ONE SINGLE closed upright fairy-tale hardback book, portrait proportions, mild three-quarter turn showing narrow LEFT spine, very broad front cover, full thick cream page block and all four corners visible, centered with generous transparent margin. Highly polished dimensional 3D animated-movie style, rounded chunky edges, jewel-colored embossed leather, exquisite warm golden edging and corner ornaments, small silk bookmark. Front cover has an unmistakable raised miniature ornamental scene, not a flat stock icon. No text, no letters, no digits, no logos, no people, no flags, no ground plane, no background. Transparent outside the object with natural antialiased edges. Book silhouette entirely intact, no crop. Consistent soft warm studio illumination, joyful premium children's fairy-tale game art.  IMPORTANT FRAMING: the entire book occupies only 75% of the image height and 65% of width, with at least 12% EMPTY TRANSPARENT MARGIN ABOVE AND BELOW. Show the complete top-back golden corner; do not let any part touch image boundaries.Warm orange leather with scarlet spine and warm gold embossed beautiful Spanish tiled courtyard arches, a decorative open flamenco FAN and flowering orange tree on front cover. Rich burnt orange, vermilion, teal tile accents and gold.",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-4ec74616-4a13-4eb8-a755-d2ee494be862.png",
+      "edits": [],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-4ec74616-4a13-4eb8-a755-d2ee494be862.png"
+    },
+    {
+      "id": "russian",
+      "path": "D:/IGRA-private-review-dec1/assets/lesson07/club-book-russian-v3.png",
+      "prompt": "Use case: stylized-concept. Asset type: transparent cutout teaching prop for a bright richly illustrated IGRA children's language-club game. ONE SINGLE closed upright fairy-tale hardback book, portrait proportions, mild three-quarter turn showing narrow LEFT spine, very broad front cover, full thick cream page block and all four corners visible, centered with generous transparent margin. Highly polished dimensional 3D animated-movie style, rounded chunky edges, jewel-colored embossed leather, exquisite warm golden edging and corner ornaments, small silk bookmark. Front cover has an unmistakable raised miniature ornamental scene, not a flat stock icon. No text, no letters, no digits, no logos, no people, no flags, no ground plane, no background. Transparent outside the object with natural antialiased edges. Book silhouette entirely intact, no crop. Consistent soft warm studio illumination, joyful premium children's fairy-tale game art.  IMPORTANT FRAMING: the entire book occupies only 75% of the image height and 65% of width, with at least 12% EMPTY TRANSPARENT MARGIN ABOVE AND BELOW. Show the complete top-back golden corner; do not let any part touch image boundaries.Emerald green leather with ruby red spine and warm gold embossed traditional Russian FAIRY-TALE WOODEN TEREM house, white birch trees and red-blue floral folk ornaments on front cover. Rich emerald, red, sky blue and gold.",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-55831c9f-ccdb-471f-b8fa-6fba24983c58.png",
+      "edits": [],
+      "final_source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24681-3e75-73a0-9944-081d319f3dc2\\exec-55831c9f-ccdb-471f-b8fa-6fba24983c58.png"
+    }
+  ]
+}

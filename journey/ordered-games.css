@@ -1,0 +1,24 @@
+/* Only the new exercise types. Existing lesson shells, scenery and controls retain their styles. */
+:is(.studio,.learning-world) .lg-game:is(.kind-recognition,.kind-detective){inset:0 0 22px}
+:is(.kind-recognition,.kind-detective) .lg-title{left:25px;top:245px;width:230px;box-sizing:border-box;text-align:center;white-space:normal;line-height:1.15}
+:is(.kind-recognition,.kind-detective) .lg-round-prompt{left:295px;right:85px;top:250px;min-height:75px;box-sizing:border-box}
+:is(.kind-recognition,.kind-detective) :is(.lg-before,.lg-error-line){left:295px;right:85px;top:355px;min-height:60px;box-sizing:border-box}
+:is(.kind-recognition,.kind-detective) .lg-dialogue-choices{position:absolute;left:295px;right:85px;top:435px;height:190px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+:is(.kind-recognition,.kind-detective) .lg-dialogue-choices>button,.kind-recognition .lg-sound-choice{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;padding:12px;background:linear-gradient(#fffde8,#fff1b8);border:3px solid #ebc35f;border-bottom-width:8px;border-radius:30px;color:#31542e;gap:14px}
+.kind-recognition .lg-sound-choice button{font-size:21px;min-height:52px;padding:10px 15px}
+:is(.kind-recognition,.kind-detective) .lg-dialogue-choices .cr-han{font-size:40px;line-height:1.15}
+:is(.kind-recognition,.kind-detective) .lg-counter{left:25px}
+:is(.kind-recognition,.kind-detective) .lg-result{top:260px;left:280px}
+:is(.kind-recognition,.kind-detective) .lg-result-world{top:260px;right:20px;width:340px}
+.kind-detective .lg-error-line button{padding:8px 20px;min-width:85px}
+.kind-detective .lg-error-line button.selected{background:#daf98b;outline:3px solid #91b949}
+.og-illustration{width:100%;height:145px;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+.og-illustration>div,.og-illustration>figure{position:relative!important;inset:auto!important;transform:none!important;max-width:100%;max-height:100%;margin:0;display:flex;align-items:center;justify-content:center}
+.og-illustration img{position:relative!important;inset:auto!important;max-width:100%;max-height:130px!important;height:auto;object-fit:contain;transform:none!important}
+.og-illustration .cr-ru{font-size:20px;text-align:center}
+.og-illustration figcaption{font-size:16px;text-align:center}
+.kind-recognition .og-illustration{height:105px}
+.kind-recognition .og-illustration img{max-height:95px!important}
+.kind-recognition .og-illustration :is(.cr-han,.cr-pin,.cr-ru,.han,.pin,figcaption){display:none!important}
+.og-caption{font-size:18px;line-height:1.2;text-align:center}
+.og-remove-word{font-size:24px;font-weight:800}

@@ -1,0 +1,2077 @@
+{
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "purpose": "Tap visible Chinese to hear it",
+  "recordings": [
+    {
+      "text": "一个手机",
+      "file": "4e81f7ccef2303b7d2ce.mp3",
+      "speech": "一个手机"
+    },
+    {
+      "text": "一定",
+      "file": "a57fbc7663a1c92b44ca.mp3",
+      "speech": "一定"
+    },
+    {
+      "text": "一年",
+      "file": "3226061bb8a9016a528f.mp3",
+      "speech": "一年"
+    },
+    {
+      "text": "丁",
+      "file": "a523477108776640c543.mp3",
+      "speech": "丁"
+    },
+    {
+      "text": "七十",
+      "file": "7cb608f7d413ab1e43c5.mp3",
+      "speech": "七十"
+    },
+    {
+      "text": "七十一",
+      "file": "696998ebd48ba8e9423a.mp3",
+      "speech": "七十一"
+    },
+    {
+      "text": "七十七",
+      "file": "ec43b58eb0cc10fb21b6.mp3",
+      "speech": "七十七"
+    },
+    {
+      "text": "七十三",
+      "file": "5bd8d9203f689f16e91d.mp3",
+      "speech": "七十三"
+    },
+    {
+      "text": "七十九",
+      "file": "5c5fd9aa65ad550171b5.mp3",
+      "speech": "七十九"
+    },
+    {
+      "text": "七十二",
+      "file": "d5c8026995ba62751acd.mp3",
+      "speech": "七十二"
+    },
+    {
+      "text": "七十五",
+      "file": "5d70cf100aa5f387e459.mp3",
+      "speech": "七十五"
+    },
+    {
+      "text": "七十八",
+      "file": "27e994280e0c3d173c06.mp3",
+      "speech": "七十八"
+    },
+    {
+      "text": "七十六",
+      "file": "460089a18fd767218a13.mp3",
+      "speech": "七十六"
+    },
+    {
+      "text": "七十四",
+      "file": "38361aefac5b39a786cf.mp3",
+      "speech": "七十四"
+    },
+    {
+      "text": "三十",
+      "file": "a70676fba2a260e89793.mp3",
+      "speech": "三十"
+    },
+    {
+      "text": "三十一",
+      "file": "df93f417c1deeee2056c.mp3",
+      "speech": "三十一"
+    },
+    {
+      "text": "三十七",
+      "file": "4f231e479a9a3aac4651.mp3",
+      "speech": "三十七"
+    },
+    {
+      "text": "三十三",
+      "file": "e1447d0e02b86af74470.mp3",
+      "speech": "三十三"
+    },
+    {
+      "text": "三十九",
+      "file": "7b0b97a622fca679317b.mp3",
+      "speech": "三十九"
+    },
+    {
+      "text": "三十五",
+      "file": "adc7d6d8c5ca19cde839.mp3",
+      "speech": "三十五"
+    },
+    {
+      "text": "三十八",
+      "file": "8d829c653d8fec9cfff3.mp3",
+      "speech": "三十八"
+    },
+    {
+      "text": "三十六",
+      "file": "0a16b41faa0a2e6ada26.mp3",
+      "speech": "三十六"
+    },
+    {
+      "text": "三十四",
+      "file": "c36def1b57825b05d01b.mp3",
+      "speech": "三十四"
+    },
+    {
+      "text": "三张中文光盘",
+      "file": "c54ee55e168ec060093b.mp3",
+      "speech": "三张中文光盘"
+    },
+    {
+      "text": "三点水",
+      "file": "46ff68e804baaef5eb9e.mp3",
+      "speech": "三点水"
+    },
+    {
+      "text": "下",
+      "file": "13c12b064b635e069c22.mp3",
+      "speech": "下"
+    },
+    {
+      "text": "不喜欢",
+      "file": "e06217a18ce16d6ba513.mp3",
+      "speech": "不喜欢"
+    },
+    {
+      "text": "不学",
+      "file": "28e25fffb53266fe8a14.mp3",
+      "speech": "不学"
+    },
+    {
+      "text": "与",
+      "file": "de1d5dd076fb7a704745.mp3",
+      "speech": "与"
+    },
+    {
+      "text": "专",
+      "file": "ec9bbc8139d8bdd13d52.mp3",
+      "speech": "专"
+    },
+    {
+      "text": "两张纸",
+      "file": "2cd21c5c793f25e6cbe8.mp3",
+      "speech": "两张纸"
+    },
+    {
+      "text": "两支笔",
+      "file": "0b3dcff40b472d13d5c4.mp3",
+      "speech": "两支笔"
+    },
+    {
+      "text": "中国从",
+      "file": "a93216689927ed1f9cb3.mp3",
+      "speech": "中国从"
+    },
+    {
+      "text": "丸",
+      "file": "f1724fcf5adc753171b2.mp3",
+      "speech": "丸"
+    },
+    {
+      "text": "主",
+      "file": "9e32fa2b4f94bff5fa69.mp3",
+      "speech": "主"
+    },
+    {
+      "text": "丽",
+      "file": "aeb302ec4dcbd7766a2b.mp3",
+      "speech": "丽"
+    },
+    {
+      "text": "举",
+      "file": "b3d215f03a881dd2e594.mp3",
+      "speech": "举"
+    },
+    {
+      "text": "乃",
+      "file": "5d2dd4af1caadb471030.mp3",
+      "speech": "乃"
+    },
+    {
+      "text": "么",
+      "file": "073339935f0c9b3c3458.mp3",
+      "speech": "么"
+    },
+    {
+      "text": "乐",
+      "file": "d1ef5540c76623c2b821.mp3",
+      "speech": "乐"
+    },
+    {
+      "text": "乒",
+      "file": "c204d7da3da1d7a13e27.mp3",
+      "speech": "乒"
+    },
+    {
+      "text": "乓",
+      "file": "09a43600019c9af09f3e.mp3",
+      "speech": "乓"
+    },
+    {
+      "text": "九十",
+      "file": "01f49f0de58f52636c4c.mp3",
+      "speech": "九十"
+    },
+    {
+      "text": "九十一",
+      "file": "cd7a4ef7cbafc82f2ae9.mp3",
+      "speech": "九十一"
+    },
+    {
+      "text": "九十七",
+      "file": "9537ab403931ccc0141e.mp3",
+      "speech": "九十七"
+    },
+    {
+      "text": "九十三",
+      "file": "fe4a14c317edf7df7743.mp3",
+      "speech": "九十三"
+    },
+    {
+      "text": "九十二",
+      "file": "1efa74cedcb1228c0931.mp3",
+      "speech": "九十二"
+    },
+    {
+      "text": "九十五",
+      "file": "74fb82a5811d3f481dec.mp3",
+      "speech": "九十五"
+    },
+    {
+      "text": "九十八",
+      "file": "c4a61c09e618a25a295b.mp3",
+      "speech": "九十八"
+    },
+    {
+      "text": "九十六",
+      "file": "6d86a0c6a72d64fabd8d.mp3",
+      "speech": "九十六"
+    },
+    {
+      "text": "九十四",
+      "file": "1ace8b6c089bdb7ede4c.mp3",
+      "speech": "九十四"
+    },
+    {
+      "text": "二十七",
+      "file": "903ca45a58ef77dc43c2.mp3",
+      "speech": "二十七"
+    },
+    {
+      "text": "二十九",
+      "file": "7f23a496e1eb859e042c.mp3",
+      "speech": "二十九"
+    },
+    {
+      "text": "二十五",
+      "file": "3b3d13876cb9398f07d0.mp3",
+      "speech": "二十五"
+    },
+    {
+      "text": "二十八",
+      "file": "3769279ebc02dc98782d.mp3",
+      "speech": "二十八"
+    },
+    {
+      "text": "二十六",
+      "file": "edc30d933f2ede735baa.mp3",
+      "speech": "二十六"
+    },
+    {
+      "text": "云",
+      "file": "32d42b97294a13655f4c.mp3",
+      "speech": "云"
+    },
+    {
+      "text": "五十",
+      "file": "7c848f5005f0ee861691.mp3",
+      "speech": "五十"
+    },
+    {
+      "text": "五十一",
+      "file": "d13be28d0684dfc723af.mp3",
+      "speech": "五十一"
+    },
+    {
+      "text": "五十七",
+      "file": "caa7793d9dac1c763252.mp3",
+      "speech": "五十七"
+    },
+    {
+      "text": "五十三",
+      "file": "bd2ee3aa6e1e6bf22089.mp3",
+      "speech": "五十三"
+    },
+    {
+      "text": "五十九",
+      "file": "602763d4f49536b4231a.mp3",
+      "speech": "五十九"
+    },
+    {
+      "text": "五十二",
+      "file": "f52f034b549f2b0bb4a5.mp3",
+      "speech": "五十二"
+    },
+    {
+      "text": "五十五",
+      "file": "80b0807cebcde125d08b.mp3",
+      "speech": "五十五"
+    },
+    {
+      "text": "五十八",
+      "file": "c6a9903cb5d79f9073dd.mp3",
+      "speech": "五十八"
+    },
+    {
+      "text": "五十六",
+      "file": "839f93a7749b55ca0775.mp3",
+      "speech": "五十六"
+    },
+    {
+      "text": "五十四",
+      "file": "7314d5d4ebb7ceb80f5e.mp3",
+      "speech": "五十四"
+    },
+    {
+      "text": "亚",
+      "file": "1a4ab026a8ed4a2f49a2.mp3",
+      "speech": "亚"
+    },
+    {
+      "text": "亮",
+      "file": "d680f3d3343c4b966928.mp3",
+      "speech": "亮"
+    },
+    {
+      "text": "亻",
+      "file": "0019f5f6d6c0c97d5d21.mp3",
+      "speech": "亻"
+    },
+    {
+      "text": "什",
+      "file": "25a137c95e0e7fab5495.mp3",
+      "speech": "神"
+    },
+    {
+      "text": "今",
+      "file": "7bafa8a1f2dc627d3825.mp3",
+      "speech": "今"
+    },
+    {
+      "text": "从中国",
+      "file": "e70d8439300eafca26d0.mp3",
+      "speech": "从中国"
+    },
+    {
+      "text": "他们是你的同学吗",
+      "file": "30e4899517c8287a9268.mp3",
+      "speech": "他们是你的同学吗"
+    },
+    {
+      "text": "他们是我的同学",
+      "file": "012a74ef9eb5e315571e.mp3",
+      "speech": "他们是我的同学"
+    },
+    {
+      "text": "他们都学汉语",
+      "file": "18308b58b7dc534e45d7.mp3",
+      "speech": "他们都学汉语"
+    },
+    {
+      "text": "他在这里",
+      "file": "c8a6108573dd2dc9088e.mp3",
+      "speech": "他在这里"
+    },
+    {
+      "text": "他很高兴",
+      "file": "6cd2cfd3e2f39f27a4e0.mp3",
+      "speech": "他很高兴"
+    },
+    {
+      "text": "他打",
+      "file": "d34f5a0b7797f0991798.mp3",
+      "speech": "他打"
+    },
+    {
+      "text": "他打羽毛球",
+      "file": "e267c0383b57f99e7171.mp3",
+      "speech": "他打羽毛球"
+    },
+    {
+      "text": "他是",
+      "file": "89dcbb7ec7762d790887.mp3",
+      "speech": "他是"
+    },
+    {
+      "text": "他是我的好朋友",
+      "file": "6686ed6064de2e3a170a.mp3",
+      "speech": "他是我的好朋友"
+    },
+    {
+      "text": "他的包",
+      "file": "d03007d568826e0eab17.mp3",
+      "speech": "他的包"
+    },
+    {
+      "text": "他的文具盒",
+      "file": "7b11ff1eeac246652d12.mp3",
+      "speech": "他的文具盒"
+    },
+    {
+      "text": "他的朋友",
+      "file": "efd59707ebb01969d97c.mp3",
+      "speech": "他的朋友"
+    },
+    {
+      "text": "他跟爸爸在一起",
+      "file": "89500a0e24a049db9a14.mp3",
+      "speech": "他跟爸爸在一起"
+    },
+    {
+      "text": "件",
+      "file": "7c00255577088ec97073.mp3",
+      "speech": "件"
+    },
+    {
+      "text": "份比萨饼",
+      "file": "6bc21d32488345173a19.mp3",
+      "speech": "份比萨饼"
+    },
+    {
+      "text": "传",
+      "file": "48005f079c5280d8dc66.mp3",
+      "speech": "传"
+    },
+    {
+      "text": "你住在哪儿",
+      "file": "1ff2eab7d19d1b606cec.mp3",
+      "speech": "你住在哪儿"
+    },
+    {
+      "text": "你几岁你",
+      "file": "6b2df7fbe6d9d0048a1a.mp3",
+      "speech": "你几岁你"
+    },
+    {
+      "text": "你多大你",
+      "file": "01acc1d29795de095fcb.mp3",
+      "speech": "你多大你"
+    },
+    {
+      "text": "你找什么",
+      "file": "a0601f6aa2c6959af280.mp3",
+      "speech": "你找什么"
+    },
+    {
+      "text": "你是哪国人",
+      "file": "0357400a7489e7431820.mp3",
+      "speech": "你是哪国人"
+    },
+    {
+      "text": "你有书包吗",
+      "file": "95b0cf960c4395190748.mp3",
+      "speech": "你有书包吗"
+    },
+    {
+      "text": "你有好朋友吗",
+      "file": "620aaee1d6382031ea5b.mp3",
+      "speech": "你有好朋友吗"
+    },
+    {
+      "text": "你有眼镜吗",
+      "file": "6dcdb4cec6f91007c2e5.mp3",
+      "speech": "你有眼镜吗"
+    },
+    {
+      "text": "你的文具盒",
+      "file": "c3e162adcd1ca0464bf2.mp3",
+      "speech": "你的文具盒"
+    },
+    {
+      "text": "你的文具盒在这里",
+      "file": "847d8808932ec8878881.mp3",
+      "speech": "你的文具盒在这里"
+    },
+    {
+      "text": "俄",
+      "file": "67f48def088cda5cc5e8.mp3",
+      "speech": "俄"
+    },
+    {
+      "text": "做",
+      "file": "94f5404441e8c480117d.mp3",
+      "speech": "做"
+    },
+    {
+      "text": "儿",
+      "file": "1ed5efc3dc59b2e50fd9.mp3",
+      "speech": "儿"
+    },
+    {
+      "text": "元",
+      "file": "7f77f23af7b0dcc87b5e.mp3",
+      "speech": "元"
+    },
+    {
+      "text": "光",
+      "file": "bf728630db0bf67cd361.mp3",
+      "speech": "光"
+    },
+    {
+      "text": "克",
+      "file": "747bf31c6621e9293951.mp3",
+      "speech": "克"
+    },
+    {
+      "text": "兕",
+      "file": "a453acabd104484b133f.mp3",
+      "speech": "兕"
+    },
+    {
+      "text": "八十",
+      "file": "8469292dc47161404245.mp3",
+      "speech": "八十"
+    },
+    {
+      "text": "八十一",
+      "file": "6e429977a416613aa57a.mp3",
+      "speech": "八十一"
+    },
+    {
+      "text": "八十七",
+      "file": "b5e449c83529c5a30053.mp3",
+      "speech": "八十七"
+    },
+    {
+      "text": "八十三",
+      "file": "794730c5d413696edeb3.mp3",
+      "speech": "八十三"
+    },
+    {
+      "text": "八十九",
+      "file": "d2ce5f4ae55a38fac423.mp3",
+      "speech": "八十九"
+    },
+    {
+      "text": "八十二",
+      "file": "d6a16174029946789d86.mp3",
+      "speech": "八十二"
+    },
+    {
+      "text": "八十五",
+      "file": "6476050320e4a69e3ab5.mp3",
+      "speech": "八十五"
+    },
+    {
+      "text": "八十八",
+      "file": "77558e9282132fa39114.mp3",
+      "speech": "八十八"
+    },
+    {
+      "text": "八十六",
+      "file": "ad1fc056648aa6a365d1.mp3",
+      "speech": "八十六"
+    },
+    {
+      "text": "八十四",
+      "file": "158318d50f1e02d553fb.mp3",
+      "speech": "八十四"
+    },
+    {
+      "text": "八岁",
+      "file": "357e97f449a1f8cc0195.mp3",
+      "speech": "八岁"
+    },
+    {
+      "text": "公",
+      "file": "9b67720a9243f02a96b1.mp3",
+      "speech": "公"
+    },
+    {
+      "text": "六十",
+      "file": "55138c1a1ab8119bb653.mp3",
+      "speech": "六十"
+    },
+    {
+      "text": "六十一",
+      "file": "404420533f91118b5775.mp3",
+      "speech": "六十一"
+    },
+    {
+      "text": "六十三",
+      "file": "82bc6cba0d3c0f193417.mp3",
+      "speech": "六十三"
+    },
+    {
+      "text": "六十九",
+      "file": "9d944a73c9cec48d8277.mp3",
+      "speech": "六十九"
+    },
+    {
+      "text": "六十二",
+      "file": "03b5f93250d95ff23609.mp3",
+      "speech": "六十二"
+    },
+    {
+      "text": "六十五",
+      "file": "20ee8c75e71044a6b4c7.mp3",
+      "speech": "六十五"
+    },
+    {
+      "text": "六十八",
+      "file": "613fafb2ed150a6b8c88.mp3",
+      "speech": "六十八"
+    },
+    {
+      "text": "六十四",
+      "file": "70e1743c0e84454df077.mp3",
+      "speech": "六十四"
+    },
+    {
+      "text": "六岁",
+      "file": "062df47a6077a50447ad.mp3",
+      "speech": "六岁"
+    },
+    {
+      "text": "兴",
+      "file": "ad90d4ffca76ccfaa643.mp3",
+      "speech": "兴"
+    },
+    {
+      "text": "具",
+      "file": "f2cb95fe3372c26b33a2.mp3",
+      "speech": "具"
+    },
+    {
+      "text": "写",
+      "file": "eecaf7bb139f9c37a82f.mp3",
+      "speech": "写"
+    },
+    {
+      "text": "几岁",
+      "file": "9e5ac1667cbc999039cb.mp3",
+      "speech": "几岁"
+    },
+    {
+      "text": "凤",
+      "file": "768f53da8f2948b2c1d4.mp3",
+      "speech": "凤"
+    },
+    {
+      "text": "凶",
+      "file": "864b614233b1dedee564.mp3",
+      "speech": "凶"
+    },
+    {
+      "text": "凹",
+      "file": "934ce5883419ea34878e.mp3",
+      "speech": "凹"
+    },
+    {
+      "text": "列",
+      "file": "c06d21404eee51cbe937.mp3",
+      "speech": "列"
+    },
+    {
+      "text": "列娜",
+      "file": "aa68dae48c56a9f680a9.mp3",
+      "speech": "列娜"
+    },
+    {
+      "text": "力",
+      "file": "5c179fce17ab8bb79e12.mp3",
+      "speech": "力"
+    },
+    {
+      "text": "动",
+      "file": "c9defc59a5f35c341eb1.mp3",
+      "speech": "动"
+    },
+    {
+      "text": "勺",
+      "file": "e7210d0efe2a55c2c93c.mp3",
+      "speech": "勺"
+    },
+    {
+      "text": "区",
+      "file": "be9a84e045e6046afe2b.mp3",
+      "speech": "区"
+    },
+    {
+      "text": "医",
+      "file": "de396510bb75ff7370e6.mp3",
+      "speech": "医"
+    },
+    {
+      "text": "十一",
+      "file": "41cbc3e287cbeb558153.mp3",
+      "speech": "十一"
+    },
+    {
+      "text": "十七",
+      "file": "9e27d43472e7138f608c.mp3",
+      "speech": "十七"
+    },
+    {
+      "text": "十九",
+      "file": "9340996fc6c404c0ff85.mp3",
+      "speech": "十九"
+    },
+    {
+      "text": "十五",
+      "file": "2f740e1769682233943b.mp3",
+      "speech": "十五"
+    },
+    {
+      "text": "十八",
+      "file": "078c45851449bef08411.mp3",
+      "speech": "十八"
+    },
+    {
+      "text": "十六",
+      "file": "adff0166a2f6a97a411c.mp3",
+      "speech": "十六"
+    },
+    {
+      "text": "十四岁",
+      "file": "3c4578764afae35a06e9.mp3",
+      "speech": "十四岁"
+    },
+    {
+      "text": "卧",
+      "file": "d2781220a9ca70902373.mp3",
+      "speech": "卧"
+    },
+    {
+      "text": "去",
+      "file": "99ae21ea6c39ccc19fba.mp3",
+      "speech": "去"
+    },
+    {
+      "text": "又",
+      "file": "e71ce5deab513c6df1c4.mp3",
+      "speech": "又"
+    },
+    {
+      "text": "及",
+      "file": "4c94558e96074f1de866.mp3",
+      "speech": "及"
+    },
+    {
+      "text": "友",
+      "file": "23fa6f37cdf00853bf56.mp3",
+      "speech": "友"
+    },
+    {
+      "text": "叫玛丽",
+      "file": "c6dd93f228f3a0e41fb8.mp3",
+      "speech": "叫玛丽"
+    },
+    {
+      "text": "可",
+      "file": "8b9cefa38e83e2fd5ebc.mp3",
+      "speech": "可"
+    },
+    {
+      "text": "可是他喜欢猫",
+      "file": "fb64262e86ed6ea82d8e.mp3",
+      "speech": "可是他喜欢猫"
+    },
+    {
+      "text": "右",
+      "file": "14ab1f2bce0a87771f10.mp3",
+      "speech": "右"
+    },
+    {
+      "text": "右耳旁",
+      "file": "1e43d2b54ffa616cee5f.mp3",
+      "speech": "右耳旁"
+    },
+    {
+      "text": "同",
+      "file": "4a7e9a926adb81a1034a.mp3",
+      "speech": "同"
+    },
+    {
+      "text": "名",
+      "file": "51a5d681a99c0e3bf2c6.mp3",
+      "speech": "名"
+    },
+    {
+      "text": "员",
+      "file": "9575ad7d52e03d2bd260.mp3",
+      "speech": "员"
+    },
+    {
+      "text": "哥",
+      "file": "0fab08c0aaec69cdc825.mp3",
+      "speech": "哥"
+    },
+    {
+      "text": "哪",
+      "file": "3f3e286143b3703032a4.mp3",
+      "speech": "哪"
+    },
+    {
+      "text": "哪儿",
+      "file": "1ca22981984a89e6d592.mp3",
+      "speech": "哪儿"
+    },
+    {
+      "text": "商",
+      "file": "537ee404352f15afec68.mp3",
+      "speech": "商"
+    },
+    {
+      "text": "喜",
+      "file": "73b904e3bd7aea0ea612.mp3",
+      "speech": "喜"
+    },
+    {
+      "text": "喝",
+      "file": "193632bffe7bd10527a1.mp3",
+      "speech": "喝"
+    },
+    {
+      "text": "四十七",
+      "file": "c56feabd159562ff0991.mp3",
+      "speech": "四十七"
+    },
+    {
+      "text": "四十三",
+      "file": "61341abf731b0e89cdf1.mp3",
+      "speech": "四十三"
+    },
+    {
+      "text": "四十九",
+      "file": "cd5af0a0a38988ab1015.mp3",
+      "speech": "四十九"
+    },
+    {
+      "text": "四十二",
+      "file": "233791b5812ce9fd46fc.mp3",
+      "speech": "四十二"
+    },
+    {
+      "text": "四十五",
+      "file": "ec571976f082976d38a2.mp3",
+      "speech": "四十五"
+    },
+    {
+      "text": "四十八",
+      "file": "79c5544dd96fc4cdf3b4.mp3",
+      "speech": "四十八"
+    },
+    {
+      "text": "四十六",
+      "file": "e859af5bee7363df3913.mp3",
+      "speech": "四十六"
+    },
+    {
+      "text": "四十四",
+      "file": "6b3f3fb856682badb3ce.mp3",
+      "speech": "四十四"
+    },
+    {
+      "text": "国",
+      "file": "d1566afa505af0f03b91.mp3",
+      "speech": "国"
+    },
+    {
+      "text": "在这里",
+      "file": "31325412cbd96ce98f82.mp3",
+      "speech": "在这里"
+    },
+    {
+      "text": "地",
+      "file": "bdbd41e490e2e1d08a8e.mp3",
+      "speech": "地"
+    },
+    {
+      "text": "坐",
+      "file": "4247f1a43b8230cb0a15.mp3",
+      "speech": "坐"
+    },
+    {
+      "text": "垇",
+      "file": "7b956a50f888821d3334.mp3",
+      "speech": "垇"
+    },
+    {
+      "text": "声",
+      "file": "693e132f27eb39e77593.mp3",
+      "speech": "声"
+    },
+    {
+      "text": "多",
+      "file": "1940119f0571646018c3.mp3",
+      "speech": "多"
+    },
+    {
+      "text": "多大你",
+      "file": "294f33acddf88e74a5fc.mp3",
+      "speech": "多大你"
+    },
+    {
+      "text": "头",
+      "file": "5f64ab008929fdb59efb.mp3",
+      "speech": "头"
+    },
+    {
+      "text": "夹",
+      "file": "b6356f8699cdbb380710.mp3",
+      "speech": "夹"
+    },
+    {
+      "text": "女",
+      "file": "0ab4610b9257c2985566.mp3",
+      "speech": "女"
+    },
+    {
+      "text": "奶",
+      "file": "0265b363986583b11436.mp3",
+      "speech": "奶"
+    },
+    {
+      "text": "她不学汉语",
+      "file": "dc380f7dc03680da0727.mp3",
+      "speech": "她不学汉语"
+    },
+    {
+      "text": "她也打羽毛球",
+      "file": "f2b68e6eb546d119b992.mp3",
+      "speech": "她也打羽毛球"
+    },
+    {
+      "text": "她们不是老师",
+      "file": "691618af888b3d2a29c3.mp3",
+      "speech": "她们不是老师"
+    },
+    {
+      "text": "她八岁她",
+      "file": "ced370267b97dd2beb20.mp3",
+      "speech": "她八岁她"
+    },
+    {
+      "text": "她六岁她",
+      "file": "789566ba9b4b7b2242fb.mp3",
+      "speech": "她六岁她"
+    },
+    {
+      "text": "她在那里",
+      "file": "208c50a5f006a9f655a5.mp3",
+      "speech": "她在那里"
+    },
+    {
+      "text": "她学法语",
+      "file": "e866faf83311f01a4023.mp3",
+      "speech": "她学法语"
+    },
+    {
+      "text": "她打篮球",
+      "file": "e35b3345c5361255552e.mp3",
+      "speech": "她打篮球"
+    },
+    {
+      "text": "她打羽毛球",
+      "file": "07b9a9583dc92d5f8fc3.mp3",
+      "speech": "她打羽毛球"
+    },
+    {
+      "text": "她是小学生她",
+      "file": "75eb0a46eaf16ead9777.mp3",
+      "speech": "她是小学生她"
+    },
+    {
+      "text": "她是我的同学",
+      "file": "22e97560054293c576bc.mp3",
+      "speech": "她是我的同学"
+    },
+    {
+      "text": "她是我的好朋友",
+      "file": "e2b7f6f86f82b62369d5.mp3",
+      "speech": "她是我的好朋友"
+    },
+    {
+      "text": "她是我的朋友",
+      "file": "ff1fb04901b92942cd1d.mp3",
+      "speech": "她是我的朋友"
+    },
+    {
+      "text": "她是谁",
+      "file": "6121295cfbda5043612b.mp3",
+      "speech": "她是谁"
+    },
+    {
+      "text": "妈",
+      "file": "e331d617554b0f37ab1c.mp3",
+      "speech": "妈"
+    },
+    {
+      "text": "妹",
+      "file": "219c2f148bcece1427bb.mp3",
+      "speech": "妹"
+    },
+    {
+      "text": "妹妹有我",
+      "file": "944cc94fb2ba54b9554c.mp3",
+      "speech": "妹妹有我"
+    },
+    {
+      "text": "姆",
+      "file": "ae1025b1a11b18baf559.mp3",
+      "speech": "姆"
+    },
+    {
+      "text": "姐",
+      "file": "620abcb5e9103971ac25.mp3",
+      "speech": "姐"
+    },
+    {
+      "text": "娜",
+      "file": "43c1510ad22393270332.mp3",
+      "speech": "娜"
+    },
+    {
+      "text": "子",
+      "file": "a6b71dae843e3e0aadbc.mp3",
+      "speech": "子"
+    },
+    {
+      "text": "字",
+      "file": "c55038b272b109b8bfdb.mp3",
+      "speech": "字"
+    },
+    {
+      "text": "季",
+      "file": "5b0e0492b585423645fe.mp3",
+      "speech": "季"
+    },
+    {
+      "text": "学校",
+      "file": "dc6e2aafeb9e125b69d1.mp3",
+      "speech": "学校"
+    },
+    {
+      "text": "学生小",
+      "file": "74b298f1bcb941020c00.mp3",
+      "speech": "学生小"
+    },
+    {
+      "text": "安",
+      "file": "77f34a38180f766e6363.mp3",
+      "speech": "安"
+    },
+    {
+      "text": "定",
+      "file": "a071406edf016fa0359c.mp3",
+      "speech": "定"
+    },
+    {
+      "text": "宝",
+      "file": "5f198b47d26ee4ea323a.mp3",
+      "speech": "宝"
+    },
+    {
+      "text": "小学生小",
+      "file": "6d3572c0e5c6807d306a.mp3",
+      "speech": "小学生小"
+    },
+    {
+      "text": "小学生是她",
+      "file": "52404a27415e9b65b246.mp3",
+      "speech": "小学生是她"
+    },
+    {
+      "text": "少",
+      "file": "62f99c9a0c50d790a7ab.mp3",
+      "speech": "少"
+    },
+    {
+      "text": "尼",
+      "file": "5aca7dff0289e65c4adc.mp3",
+      "speech": "尼"
+    },
+    {
+      "text": "居",
+      "file": "e6819185da27dd6dc542.mp3",
+      "speech": "居"
+    },
+    {
+      "text": "山",
+      "file": "4862540a299762b3f090.mp3",
+      "speech": "山"
+    },
+    {
+      "text": "岁八她",
+      "file": "ccb2441b5373d1d807c5.mp3",
+      "speech": "岁八她"
+    },
+    {
+      "text": "岁六她",
+      "file": "e8228d850b5eb6c0865c.mp3",
+      "speech": "岁六她"
+    },
+    {
+      "text": "岁几你",
+      "file": "50873453e92f06be06ca.mp3",
+      "speech": "岁几你"
+    },
+    {
+      "text": "岁十二我",
+      "file": "b1c1832247bef518966b.mp3",
+      "speech": "岁十二我"
+    },
+    {
+      "text": "岁十四我",
+      "file": "ac8b0f3eb6a07d13d2db.mp3",
+      "speech": "岁十四我"
+    },
+    {
+      "text": "左",
+      "file": "e2e0c454e5d531864390.mp3",
+      "speech": "左"
+    },
+    {
+      "text": "左字头",
+      "file": "24da2b04537cb502ad34.mp3",
+      "speech": "左字头"
+    },
+    {
+      "text": "巧",
+      "file": "3069c6bd1e93d4873c72.mp3",
+      "speech": "巧"
+    },
+    {
+      "text": "己",
+      "file": "9a9b9d3bbef44ebe4a58.mp3",
+      "speech": "己"
+    },
+    {
+      "text": "师",
+      "file": "8bc706d8f6d1838a93cd.mp3",
+      "speech": "师"
+    },
+    {
+      "text": "平",
+      "file": "2527ecf9122b145bdd68.mp3",
+      "speech": "平"
+    },
+    {
+      "text": "年",
+      "file": "62ef900a8f5d5bff6407.mp3",
+      "speech": "年"
+    },
+    {
+      "text": "店",
+      "file": "aaded36a83022ef18af2.mp3",
+      "speech": "店"
+    },
+    {
+      "text": "延",
+      "file": "d143662f22a0b0f67375.mp3",
+      "speech": "延"
+    },
+    {
+      "text": "建",
+      "file": "bbfd39f3cc657767563c.mp3",
+      "speech": "建"
+    },
+    {
+      "text": "弟",
+      "file": "f1d9eb390e4a841ea5ff.mp3",
+      "speech": "弟"
+    },
+    {
+      "text": "弯",
+      "file": "d534a1f08af204d5dd16.mp3",
+      "speech": "弯"
+    },
+    {
+      "text": "心",
+      "file": "082c4ae74277798e4e6b.mp3",
+      "speech": "心"
+    },
+    {
+      "text": "快",
+      "file": "2846d630557545178ae2.mp3",
+      "speech": "快"
+    },
+    {
+      "text": "思",
+      "file": "756c86276bcc8b4682db.mp3",
+      "speech": "思"
+    },
+    {
+      "text": "您要什么",
+      "file": "64e9ac6b5d221c609894.mp3",
+      "speech": "您要什么"
+    },
+    {
+      "text": "想",
+      "file": "df0d25193874aa175b5c.mp3",
+      "speech": "想"
+    },
+    {
+      "text": "意",
+      "file": "09e7575fcfcb2c336b67.mp3",
+      "speech": "意"
+    },
+    {
+      "text": "戈",
+      "file": "86a64d012958dfe56601.mp3",
+      "speech": "戈"
+    },
+    {
+      "text": "成",
+      "file": "55466f4976ec50afbd4f.mp3",
+      "speech": "成"
+    },
+    {
+      "text": "我从",
+      "file": "32ea0a0631b87eb3996c.mp3",
+      "speech": "我从"
+    },
+    {
+      "text": "我们在一起",
+      "file": "78a0144e252c54cfec0c.mp3",
+      "speech": "我们在一起"
+    },
+    {
+      "text": "我们学汉语",
+      "file": "c1f38bfb18148ced1daa.mp3",
+      "speech": "我们学汉语"
+    },
+    {
+      "text": "我们的包",
+      "file": "b8da504fca488c53a796.mp3",
+      "speech": "我们的包"
+    },
+    {
+      "text": "我们的校长",
+      "file": "ee2dc2c75e7e3f2c69f8.mp3",
+      "speech": "我们的校长"
+    },
+    {
+      "text": "我十二岁我",
+      "file": "3860d74753db25ebe7f0.mp3",
+      "speech": "我十二岁我"
+    },
+    {
+      "text": "我十四岁我",
+      "file": "f1d8b88d87a338649666.mp3",
+      "speech": "我十四岁我"
+    },
+    {
+      "text": "我叫",
+      "file": "16109ca424bfceb78ac1.mp3",
+      "speech": "我叫"
+    },
+    {
+      "text": "我喜欢",
+      "file": "9a5387409a78a579b5e1.mp3",
+      "speech": "我喜欢"
+    },
+    {
+      "text": "我家有四",
+      "file": "68286203dc376e0df1fb.mp3",
+      "speech": "我家有四"
+    },
+    {
+      "text": "我找我的中文光盘",
+      "file": "cd77d929de9c40754e1a.mp3",
+      "speech": "我找我的中文光盘"
+    },
+    {
+      "text": "我找我的文具盒",
+      "file": "51977db485a646f779a5.mp3",
+      "speech": "我找我的文具盒"
+    },
+    {
+      "text": "我找我的钱包",
+      "file": "3913de54eadf06bf5fdf.mp3",
+      "speech": "我找我的钱包"
+    },
+    {
+      "text": "我是中学生",
+      "file": "b19353410b2232e5ba8e.mp3",
+      "speech": "我是中学生"
+    },
+    {
+      "text": "我有",
+      "file": "59cbe38d1c6f504edf6b.mp3",
+      "speech": "我有"
+    },
+    {
+      "text": "我有好朋友",
+      "file": "c9aa0a041116a58f30b7.mp3",
+      "speech": "我有好朋友"
+    },
+    {
+      "text": "我有妹妹我",
+      "file": "0953b49ad7b128263039.mp3",
+      "speech": "我有妹妹我"
+    },
+    {
+      "text": "我没有",
+      "file": "e5de78c05183831e1ca0.mp3",
+      "speech": "我没有"
+    },
+    {
+      "text": "我没有眼镜",
+      "file": "3eb82e1fcc679f7b6e42.mp3",
+      "speech": "我没有眼镜"
+    },
+    {
+      "text": "我的家",
+      "file": "ea191e4d8486ab9cb905.mp3",
+      "speech": "我的家"
+    },
+    {
+      "text": "我的文具盒在哪里",
+      "file": "e1f213705de1d3846926.mp3",
+      "speech": "我的文具盒在哪里"
+    },
+    {
+      "text": "我的笔",
+      "file": "a4c999d5901731e40ad4.mp3",
+      "speech": "我的笔"
+    },
+    {
+      "text": "我跟爸爸一起吃蛋糕",
+      "file": "9f0d6191a777bb36eb2f.mp3",
+      "speech": "我跟爸爸一起吃蛋糕"
+    },
+    {
+      "text": "手",
+      "file": "48e3a023f89979771bf7.mp3",
+      "speech": "手"
+    },
+    {
+      "text": "手放下",
+      "file": "d0ad89efe76515892d95.mp3",
+      "speech": "手放下"
+    },
+    {
+      "text": "扌",
+      "file": "e96550659c1c8a5bb5b8.mp3",
+      "speech": "扌"
+    },
+    {
+      "text": "折",
+      "file": "0aa288d59e657710e602.mp3",
+      "speech": "折"
+    },
+    {
+      "text": "提手旁",
+      "file": "b229abc1b5bd91ed4faf.mp3",
+      "speech": "提手旁"
+    },
+    {
+      "text": "摆",
+      "file": "33fb88ae2f41a8ea41ba.mp3",
+      "speech": "摆"
+    },
+    {
+      "text": "支",
+      "file": "bd73499ce772affbed99.mp3",
+      "speech": "支"
+    },
+    {
+      "text": "放",
+      "file": "50272827b8e2c1bd6b10.mp3",
+      "speech": "放"
+    },
+    {
+      "text": "教",
+      "file": "4da93783684232663ae1.mp3",
+      "speech": "叫"
+    },
+    {
+      "text": "文",
+      "file": "3677ef77b1574d162d7c.mp3",
+      "speech": "文"
+    },
+    {
+      "text": "斜",
+      "file": "2a36884e2075f12400c5.mp3",
+      "speech": "斜"
+    },
+    {
+      "text": "斯",
+      "file": "3d60b9ec1012cd9b5ada.mp3",
+      "speech": "斯"
+    },
+    {
+      "text": "旁",
+      "file": "b98694cf18b7d129654e.mp3",
+      "speech": "旁"
+    },
+    {
+      "text": "月",
+      "file": "1625179badc027f0d0a2.mp3",
+      "speech": "月"
+    },
+    {
+      "text": "有没有",
+      "file": "ba166c7bc196a297a40a.mp3",
+      "speech": "有没有"
+    },
+    {
+      "text": "有眼镜",
+      "file": "ae04e1bdb2df99352f22.mp3",
+      "speech": "有眼镜"
+    },
+    {
+      "text": "朋友们在一起",
+      "file": "e6c403e5c062ebf82b6c.mp3",
+      "speech": "朋友们在一起"
+    },
+    {
+      "text": "木",
+      "file": "9213ab05890bafa22324.mp3",
+      "speech": "木"
+    },
+    {
+      "text": "本",
+      "file": "83831c3f910cf940c661.mp3",
+      "speech": "本"
+    },
+    {
+      "text": "朵",
+      "file": "0da9a35a4beee14eff46.mp3",
+      "speech": "朵"
+    },
+    {
+      "text": "机",
+      "file": "145676361e978970aae9.mp3",
+      "speech": "机"
+    },
+    {
+      "text": "板",
+      "file": "714f2cde21ade0eb5ea6.mp3",
+      "speech": "板"
+    },
+    {
+      "text": "林",
+      "file": "0cff3c9b1cdea5254ca3.mp3",
+      "speech": "林"
+    },
+    {
+      "text": "柏",
+      "file": "b5e1e720fe06673977df.mp3",
+      "speech": "柏"
+    },
+    {
+      "text": "标",
+      "file": "57ac8c8b9e26bfc1f70d.mp3",
+      "speech": "标"
+    },
+    {
+      "text": "树",
+      "file": "635643d28367e5e06a55.mp3",
+      "speech": "树"
+    },
+    {
+      "text": "榄",
+      "file": "e0421d2d0d5ea05cc736.mp3",
+      "speech": "榄"
+    },
+    {
+      "text": "橄",
+      "file": "034efddf0e1af9148841.mp3",
+      "speech": "橄"
+    },
+    {
+      "text": "欢",
+      "file": "07d9319db6ae0314fa1e.mp3",
+      "speech": "欢"
+    },
+    {
+      "text": "比",
+      "file": "ab158a8483c3b86ea459.mp3",
+      "speech": "比"
+    },
+    {
+      "text": "比萨",
+      "file": "29313f6e399b1c40ea88.mp3",
+      "speech": "比萨"
+    },
+    {
+      "text": "毛",
+      "file": "99a8f4358612d50b9c5e.mp3",
+      "speech": "毛"
+    },
+    {
+      "text": "水",
+      "file": "327b54d04f71f2126114.mp3",
+      "speech": "水"
+    },
+    {
+      "text": "氵",
+      "file": "02d24bd53a6bcbe86dd7.mp3",
+      "speech": "氵"
+    },
+    {
+      "text": "汉",
+      "file": "80fa989e688472cd956d.mp3",
+      "speech": "汉"
+    },
+    {
+      "text": "汤",
+      "file": "37fe121b6b013d9c50e6.mp3",
+      "speech": "汤"
+    },
+    {
+      "text": "沙",
+      "file": "676ad8a9f62ef7fa2723.mp3",
+      "speech": "沙"
+    },
+    {
+      "text": "法",
+      "file": "c82e0431b4e531f59928.mp3",
+      "speech": "法"
+    },
+    {
+      "text": "注",
+      "file": "7d053f4bf3af5496181d.mp3",
+      "speech": "注"
+    },
+    {
+      "text": "泳",
+      "file": "f9a3556490d4176acf2e.mp3",
+      "speech": "泳"
+    },
+    {
+      "text": "游",
+      "file": "251e86cb3aceffc7bec5.mp3",
+      "speech": "游"
+    },
+    {
+      "text": "漂",
+      "file": "10d000ae035b2a9cdaa7.mp3",
+      "speech": "漂"
+    },
+    {
+      "text": "照",
+      "file": "d6578de029fac6b423d0.mp3",
+      "speech": "照"
+    },
+    {
+      "text": "熊",
+      "file": "ce576aa808acaf39eaad.mp3",
+      "speech": "熊"
+    },
+    {
+      "text": "父",
+      "file": "ca4c64d9ae27fa4a3aed.mp3",
+      "speech": "父"
+    },
+    {
+      "text": "爷",
+      "file": "d20e1289115e0b3887ff.mp3",
+      "speech": "爷"
+    },
+    {
+      "text": "爸",
+      "file": "e601bb9113eb5e573f08.mp3",
+      "speech": "爸"
+    },
+    {
+      "text": "片",
+      "file": "43991cbbf5ea0e838ee5.mp3",
+      "speech": "片"
+    },
+    {
+      "text": "牙",
+      "file": "4977b12bc74eb4e4d563.mp3",
+      "speech": "牙"
+    },
+    {
+      "text": "狐",
+      "file": "26d1004014c15e198bb5.mp3",
+      "speech": "狐"
+    },
+    {
+      "text": "王",
+      "file": "3399a0e651ad104cd1f5.mp3",
+      "speech": "王"
+    },
+    {
+      "text": "玛",
+      "file": "efeb507ad14621601d60.mp3",
+      "speech": "玛"
+    },
+    {
+      "text": "班",
+      "file": "12bd3e7d2bee2bbc6948.mp3",
+      "speech": "班"
+    },
+    {
+      "text": "生日快乐",
+      "file": "dd6fbf763c74f1ae81b4.mp3",
+      "speech": "生日快乐"
+    },
+    {
+      "text": "用",
+      "file": "04e45efb3be890e7442f.mp3",
+      "speech": "用"
+    },
+    {
+      "text": "田",
+      "file": "c313bfaa8f635a30a8c8.mp3",
+      "speech": "田"
+    },
+    {
+      "text": "电",
+      "file": "1763e47d08de8d810761.mp3",
+      "speech": "电"
+    },
+    {
+      "text": "画",
+      "file": "de9f18b00a5686117993.mp3",
+      "speech": "画"
+    },
+    {
+      "text": "白",
+      "file": "3366645622a780903cf8.mp3",
+      "speech": "白"
+    },
+    {
+      "text": "的书",
+      "file": "36e0e95fa485eb973735.mp3",
+      "speech": "的书"
+    },
+    {
+      "text": "盒",
+      "file": "fb1eb0e5561e8d2ef2de.mp3",
+      "speech": "盒"
+    },
+    {
+      "text": "盘",
+      "file": "12f46a49c48b5a7f116e.mp3",
+      "speech": "盘"
+    },
+    {
+      "text": "眼",
+      "file": "393ee0b5797efaa42b10.mp3",
+      "speech": "眼"
+    },
+    {
+      "text": "知",
+      "file": "142a111bdbd817ad0e2b.mp3",
+      "speech": "知"
+    },
+    {
+      "text": "码",
+      "file": "a5dfb24fa9042cd69d8b.mp3",
+      "speech": "码"
+    },
+    {
+      "text": "秀",
+      "file": "6b069d74725e911ac176.mp3",
+      "speech": "秀"
+    },
+    {
+      "text": "第",
+      "file": "af50a0fe2a50a3d15556.mp3",
+      "speech": "第"
+    },
+    {
+      "text": "篮",
+      "file": "95fa44275b363ed1f291.mp3",
+      "speech": "篮"
+    },
+    {
+      "text": "米",
+      "file": "1aac8b956f808df562f0.mp3",
+      "speech": "米"
+    },
+    {
+      "text": "糕",
+      "file": "cb953a2258283ce204bc.mp3",
+      "speech": "糕"
+    },
+    {
+      "text": "罗",
+      "file": "1932990c7655e6365cd6.mp3",
+      "speech": "罗"
+    },
+    {
+      "text": "羽",
+      "file": "d88c3023292cc2c7fa93.mp3",
+      "speech": "羽"
+    },
+    {
+      "text": "羽毛",
+      "file": "8bc127eb5b16590d6887.mp3",
+      "speech": "羽毛"
+    },
+    {
+      "text": "翻",
+      "file": "f343adaf431e262e0ae5.mp3",
+      "speech": "翻"
+    },
+    {
+      "text": "老",
+      "file": "f91f5faf747033148d6c.mp3",
+      "speech": "老"
+    },
+    {
+      "text": "耳",
+      "file": "6448195cd7a60caa9c77.mp3",
+      "speech": "耳"
+    },
+    {
+      "text": "脑",
+      "file": "dcfcd4e52845fbe333fc.mp3",
+      "speech": "脑"
+    },
+    {
+      "text": "良",
+      "file": "5f5fab4f61c494d628b0.mp3",
+      "speech": "良"
+    },
+    {
+      "text": "艾",
+      "file": "dbff19cf487cb2182979.mp3",
+      "speech": "艾"
+    },
+    {
+      "text": "英",
+      "file": "9789714317c127a353d0.mp3",
+      "speech": "英"
+    },
+    {
+      "text": "茶",
+      "file": "7e005ba311f86fa76eb0.mp3",
+      "speech": "茶"
+    },
+    {
+      "text": "萨",
+      "file": "3d8f910c30b7e861751d.mp3",
+      "speech": "萨"
+    },
+    {
+      "text": "蛋",
+      "file": "edebdbaab63d7f389bb7.mp3",
+      "speech": "蛋"
+    },
+    {
+      "text": "街",
+      "file": "261c23b558433a27e947.mp3",
+      "speech": "街"
+    },
+    {
+      "text": "衣",
+      "file": "59186bd4029c1c9fc729.mp3",
+      "speech": "衣"
+    },
+    {
+      "text": "西",
+      "file": "b9f0c815459caa83d43d.mp3",
+      "speech": "西"
+    },
+    {
+      "text": "言",
+      "file": "884e97995130b8b96677.mp3",
+      "speech": "言"
+    },
+    {
+      "text": "言字旁",
+      "file": "e8810406866a079778f0.mp3",
+      "speech": "言字旁"
+    },
+    {
+      "text": "讠",
+      "file": "7574ed584fe4b466ab4c.mp3",
+      "speech": "讠"
+    },
+    {
+      "text": "计",
+      "file": "5f36719601441e1d55f3.mp3",
+      "speech": "计"
+    },
+    {
+      "text": "认",
+      "file": "c84960e8b922f64553a5.mp3",
+      "speech": "认"
+    },
+    {
+      "text": "记",
+      "file": "7ae2a98598e082639575.mp3",
+      "speech": "记"
+    },
+    {
+      "text": "设",
+      "file": "26bf722f22d0c7627ab6.mp3",
+      "speech": "设"
+    },
+    {
+      "text": "话",
+      "file": "036f78112677606f4286.mp3",
+      "speech": "话"
+    },
+    {
+      "text": "语",
+      "file": "759e16b81f75e6389761.mp3",
+      "speech": "语"
+    },
+    {
+      "text": "请",
+      "file": "88d5840fab773af6bd7f.mp3",
+      "speech": "请"
+    },
+    {
+      "text": "请举手",
+      "file": "78d166ebd4b406f4bbf7.mp3",
+      "speech": "请举手"
+    },
+    {
+      "text": "请听我说",
+      "file": "3dbf6c6814d5d68da731.mp3",
+      "speech": "请听我说"
+    },
+    {
+      "text": "请喝茶",
+      "file": "a30942c54a561cb78664.mp3",
+      "speech": "请喝茶"
+    },
+    {
+      "text": "请坐",
+      "file": "f60d976a91507856bc57.mp3",
+      "speech": "请坐"
+    },
+    {
+      "text": "请安静",
+      "file": "123d5b25167432e6ef69.mp3",
+      "speech": "请安静"
+    },
+    {
+      "text": "请注意",
+      "file": "6e06872053c92014ccaf.mp3",
+      "speech": "请注意"
+    },
+    {
+      "text": "请翻到第九页",
+      "file": "d4c323c477e6fb978ce3.mp3",
+      "speech": "请翻到第九页"
+    },
+    {
+      "text": "请进",
+      "file": "5a4b8fe50d4311bd2eab.mp3",
+      "speech": "请进"
+    },
+    {
+      "text": "谁是你的好朋友",
+      "file": "342abcdab8692a2695c8.mp3",
+      "speech": "谁是你的好朋友"
+    },
+    {
+      "text": "起",
+      "file": "3f3ed24bab3fc1887840.mp3",
+      "speech": "起"
+    },
+    {
+      "text": "足",
+      "file": "5b76d055140807c39687.mp3",
+      "speech": "足"
+    },
+    {
+      "text": "转",
+      "file": "9482d0359c167ae85837.mp3",
+      "speech": "转"
+    },
+    {
+      "text": "迎",
+      "file": "b64c73f8ddb78e0549ee.mp3",
+      "speech": "迎"
+    },
+    {
+      "text": "运",
+      "file": "e1d53dca3d4bca2ff109.mp3",
+      "speech": "运"
+    },
+    {
+      "text": "还有",
+      "file": "83eec76b39115f381051.mp3",
+      "speech": "还有"
+    },
+    {
+      "text": "这是书",
+      "file": "cd292fdad8d665145ca6.mp3",
+      "speech": "这是书"
+    },
+    {
+      "text": "这是他的光盘",
+      "file": "5d172f3c67f28113f842.mp3",
+      "speech": "这是他的光盘"
+    },
+    {
+      "text": "这是我的电话号码",
+      "file": "976c89cd5d9e91e3f701.mp3",
+      "speech": "这是我的电话号码"
+    },
+    {
+      "text": "这是笔",
+      "file": "b994c165c04a28e8de29.mp3",
+      "speech": "这是笔"
+    },
+    {
+      "text": "这是谁的光盘",
+      "file": "2350a4f48e5207efb918.mp3",
+      "speech": "这是谁的光盘"
+    },
+    {
+      "text": "这是谁的电话号码",
+      "file": "20e1fe92807035c836df.mp3",
+      "speech": "这是谁的电话号码"
+    },
+    {
+      "text": "这是钱",
+      "file": "8ea7bb3992caf5eaad81.mp3",
+      "speech": "这是钱"
+    },
+    {
+      "text": "这是钱包",
+      "file": "a56cf6ebb0d40c65d75e.mp3",
+      "speech": "这是钱包"
+    },
+    {
+      "text": "这是铅笔",
+      "file": "49d618c57b0fdaaa6215.mp3",
+      "speech": "这是铅笔"
+    },
+    {
+      "text": "进",
+      "file": "83a8fd743b82c1eab17a.mp3",
+      "speech": "进"
+    },
+    {
+      "text": "道",
+      "file": "00a9d5bd97c269b44f95.mp3",
+      "speech": "道"
+    },
+    {
+      "text": "邻",
+      "file": "3fffab76a2e46cbed65e.mp3",
+      "speech": "邻"
+    },
+    {
+      "text": "酉",
+      "file": "1989fd7167aa8e9bf207.mp3",
+      "speech": "酉"
+    },
+    {
+      "text": "里",
+      "file": "79f43de6e3bc9fd5eb81.mp3",
+      "speech": "里"
+    },
+    {
+      "text": "钩",
+      "file": "88c5b782163aa43ca091.mp3",
+      "speech": "钩"
+    },
+    {
+      "text": "铅",
+      "file": "2eda6a61ca0e150d6159.mp3",
+      "speech": "铅"
+    },
+    {
+      "text": "镜",
+      "file": "601e41f3ade62c014c13.mp3",
+      "speech": "镜"
+    },
+    {
+      "text": "门",
+      "file": "a407325e0081cb7db786.mp3",
+      "speech": "门"
+    },
+    {
+      "text": "问",
+      "file": "4628c0e06f4b378d3399.mp3",
+      "speech": "问"
+    },
+    {
+      "text": "阝",
+      "file": "34e4565ffb6f7a41d5e9.mp3",
+      "speech": "阝"
+    },
+    {
+      "text": "队",
+      "file": "010d2dd940a42e942bf5.mp3",
+      "speech": "队"
+    },
+    {
+      "text": "阳",
+      "file": "65e20c27a154dfe12117.mp3",
+      "speech": "阳"
+    },
+    {
+      "text": "陈",
+      "file": "c3a05bd5933256c17775.mp3",
+      "speech": "陈"
+    },
+    {
+      "text": "静",
+      "file": "84aa88b0c3c4b91c9493.mp3",
+      "speech": "静"
+    },
+    {
+      "text": "音",
+      "file": "bec69dd92eb838233785.mp3",
+      "speech": "音"
+    },
+    {
+      "text": "页",
+      "file": "d24d3c99460c7e3aca18.mp3",
+      "speech": "页"
+    },
+    {
+      "text": "风",
+      "file": "be65bd5518aedced9763.mp3",
+      "speech": "风"
+    },
+    {
+      "text": "飞",
+      "file": "270102d52eac1caeffc5.mp3",
+      "speech": "飞"
+    },
+    {
+      "text": "饭",
+      "file": "f9fb8bcb87a58ef14e96.mp3",
+      "speech": "饭"
+    },
+    {
+      "text": "饼",
+      "file": "b6eb17aed0a541bd3e88.mp3",
+      "speech": "饼"
+    },
+    {
+      "text": "马上到",
+      "file": "a8eb2b3f6cb96eddc9d2.mp3",
+      "speech": "马上到"
+    },
+    {
+      "text": "高",
+      "file": "b1c27820fec23edbd70c.mp3",
+      "speech": "高"
+    },
+    {
+      "text": "鸟",
+      "file": "02d9cb10ca808b8abbfc.mp3",
+      "speech": "鸟"
+    },
+    {
+      "text": "𠂇",
+      "file": "3b0664074ca4d43fd80c.mp3",
+      "speech": "𠂇"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "asset": "D:/IGRA-private-review-dec1/assets/lesson14/big-small-dogs-v2.png",
+      "source": "C:/Users/Kate/.codex/generated_images/01a249bb-3041-7bc3-892f-cba4a186dc57/exec-c7f35008-e991-4250-83ba-e497bad62a76.png",
+      "prompt": "Use case: illustration-story. Create a polished bright 3D cartoon educational comparison for IGRA Chinese children game, matching the rounded glossy furry golden dog in reference. Exactly TWO golden retriever dogs, same friendly breed and design, in same upright seated pose, aligned on the SAME BASELINE. The dog on the LEFT is VERY LARGE adult dog, occupies about 70% of height and 55% width; the dog on the RIGHT is a MUCH SMALLER puppy, only 30% of the large dog's height. Make difference immediately unmistakable. Warm golden fur, turquoise collars with small gold heart medallions, green/brown glossy eyes. Show entire bodies, ears, tails, paws, no cropping and no body overlap. Flat orthographic front-three-quarter view, no forced perspective: both dogs are at exactly the same distance from camera. Spacious wide 3:2 composition. Transparent background. No ground, grass, frame, labels, numbers, writing, letters, arrows, extra animals, humans or scenery. Keep clear gap between dogs. This is a direct visual for big versus small, not a photo of a dog and a cat.",
+      "reference": [
+        "assets/lesson14/pets.png"
+      ]
+    },
+    {
+      "asset": "D:/IGRA-private-review-dec1/assets/lesson15/family-group-v2.png",
+      "source": "C:/Users/Kate/.codex/generated_images/01a249bb-3041-7bc3-892f-cba4a186dc57/exec-29117cd5-27a4-4481-8204-627679a38ca5.png",
+      "prompt": "Use case: illustration-story. Build a cohesive family group for an IGRA Chinese lesson using supplied individual character references as identity and outfit anchors. Exactly FIVE anthropomorphic deer family members, standing side by side in one row full body on common baseline, separated enough to target each head with a software arrow. Left-to-right: grandfather with white moustache, round gold glasses, yellow cardigan and lime trousers; grandmother with white bun and pink flower, gold glasses, pink dress and lime cardigan; adult father-doctor with brown hair, dark round glasses, white coat, turquoise shirt, lime trousers and pink stethoscope; school-age girl Iskorka in turquoise overalls, yellow neckerchief and pink flower; much younger brother with small antlers, turquoise short overalls, yellow shirt, holding multicolor ball. Preserve original character identities/colors and friendly expressive polished 3D cartoon style. Grandparents and dad similar adult height; Iskorka about 70% adult height; little brother about 48% adult height so age relation is unmistakable. Happy warm family portrait, facing camera, natural arm poses. Wide 16:9 group, full bodies with hooves visible, ample space above tallest antlers and 5% side margin. Transparent background, no colored glow backdrop. No text, letters, captions, frame, arrows, furniture, scenery, or extra characters. Software will add labels/arrows.",
+      "reference": [
+        "assets/lesson15/grandpa.png",
+        "assets/lesson15/grandma.png",
+        "assets/lesson15/doctor.png",
+        "assets/lesson15/hero.png",
+        "assets/lesson15/brother.png"
+      ]
+    }
+  ]
+}

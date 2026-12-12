@@ -1,0 +1,72 @@
+/* Keep the grammar reminder inside the card, above the navigation. */
+[data-step="DEC6-L11-age-answer"] .late-teaching{inset:115px 28px 94px;padding:14px 24px;display:flex;flex-direction:column}
+[data-step="DEC6-L11-age-answer"] .late-teaching>h2{margin:0 0 3px}
+[data-step="DEC6-L11-age-answer"] .late-teaching>p{margin:4px 0 9px}
+[data-step="DEC6-L11-age-answer"] .late-model-cards{flex:1;min-height:0}
+[data-step="DEC6-L11-age-answer"] .late-model-cards article{padding:8px 12px}
+[data-step="DEC6-L11-age-answer"] .late-model-main{min-height:0;grid-template-columns:125px minmax(0,1fr)}
+[data-step="DEC6-L11-age-answer"] .late-model-main>img{width:125px;height:185px}
+[data-step="DEC6-L11-age-answer"] .late-model-line{display:grid;grid-template-columns:1fr auto;column-gap:8px;margin-bottom:9px}
+[data-step="DEC6-L11-age-answer"] .late-model-line strong{font-size:28px}
+[data-step="DEC6-L11-age-answer"] .late-model-line :is(strong,span,small){grid-column:1}
+[data-step="DEC6-L11-age-answer"] .late-model-line button{grid-column:2;grid-row:1/4;align-self:center;max-width:100px;white-space:normal}
+[data-step="DEC6-L11-age-answer"] .late-teaching .late-model-note{flex-shrink:0;font-size:18px;line-height:1.3;padding:9px 15px;background:#e9f6c3;border-radius:15px;margin:9px 0 0}
+
+.guest-welcome{inset:112px 45px 112px}
+.guest-welcome-copy{padding:15px 24px}
+.guest-welcome-copy h2{font-size:32px;margin:2px 0 6px}
+.guest-welcome-copy p{font-size:21px;line-height:1.3}
+.guest-arrivals{height:300px;bottom:0;gap:12px;background:linear-gradient(transparent 86%,#f5d492 87% 95%,#ba833c 96%);border-radius:45% 45% 24px 24px}
+.guest-arrivals>.guest-portrait{width:165px;height:250px;align-self:flex-end;margin-bottom:44px}
+.guest-arrivals>div{width:210px;height:300px}
+.guest-arrivals>div>.guest-portrait{position:absolute;width:210px;height:270px;bottom:36px}
+.guest-arrivals>div>span{bottom:0;white-space:nowrap;font-size:20px;padding:5px 10px}
+.guest-arrivals .guest-flag{width:48px;height:32px}
+.guest-portrait{display:block;object-fit:contain;overflow:hidden;filter:drop-shadow(0 5px 3px #61483122)}
+
+.foreign-country-art.country-landmark,.guest-word-scene{position:relative;width:100%;height:100%;border:4px ridge #efd079;border-radius:26px;overflow:hidden;box-sizing:border-box;background:#fff8db}
+.foreign-country-art.country-landmark>img,.guest-word-scene>img{position:static!important;display:block;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important;filter:none!important}
+.foreign-country-art.country-landmark>.guest-flag{bottom:12px;left:12px;width:100px;height:67px;box-shadow:0 3px 8px #543c2255;border:3px solid #fff9d6}
+.guest-origin-marker{position:absolute;left:5%;top:5%;padding:6px 12px;border:2px solid #e4b95a;border-radius:16px;background:#fff9dc;font-size:20px;font-weight:800}
+.adv-word .meaning-art:has(.country-landmark),.adv-word .meaning-art:has(.guest-word-scene){height:285px;flex:none}
+.adv-writing-image .country-landmark>.guest-flag,.adv-display-item .country-landmark>.guest-flag{width:45px;height:30px;bottom:4px;left:4px}
+.adv-writing-image .guest-origin-marker,.adv-display-item .guest-origin-marker{display:none}
+
+/* Soft cloud platforms replace dark holes throughout this lesson's game. */
+.story-arcade[data-arcade-world="harbor"] .ex-mole-board{top:290px!important;height:300px!important;grid-template-rows:repeat(2,145px)!important;gap:10px 6px!important}
+.story-arcade[data-arcade-world="harbor"] .ex-mole-hole{height:145px!important;border-radius:0;overflow:hidden!important}
+.story-arcade[data-arcade-world="harbor"] .ex-hole-shadow{width:210px!important;height:82px!important;bottom:0!important;border:0!important;border-radius:0!important;background:url('/IGRA-SCHOOL-WEB/lesson12/cloud-platform.png.webp') center bottom/100% 100% no-repeat!important;box-shadow:none!important}
+.story-arcade[data-arcade-world="harbor"] .ex-hole-rim{display:none!important}
+.story-arcade[data-arcade-world="harbor"] .ex-mole{z-index:1}
+.story-arcade[data-arcade-world="harbor"] .ex-mole-label{background:#fffceb;border-color:#d5b567;bottom:7px!important}
+
+.guest-friendship{position:absolute;inset:122px 32px 108px;display:grid;grid-template-columns:350px 1fr;gap:22px;align-items:center}
+.guest-friendship>div{padding:25px;background:#fff9ddf5;border:4px solid #edd28a;border-radius:30px}
+.guest-friendship small{font-size:15px;color:#ac3e73;font-weight:800}
+.guest-friendship h2{font-size:37px;line-height:1.08;color:#c3427d;margin:16px 0}
+.guest-friendship p{font-size:22px;line-height:1.4;margin:14px 0}
+.guest-friendship strong{font-size:20px;display:block;border-top:2px dashed #ddbc63;padding-top:14px}
+.guest-friendship>img{width:auto;max-width:100%;height:470px;justify-self:center;object-fit:contain;border:5px ridge #f5d37d;border-radius:32px;box-sizing:border-box;box-shadow:0 8px 0 #a8793d44}
+
+/* Speaker portraits and phrases have separate, stable areas. */
+.lg-game:has(.guest-cast) :is(.lg-title,.lg-round-prompt){display:none!important}
+.fest-play:has(.guest-cast){top:12px!important}
+.guest-cast{position:relative;grid-template-columns:1.15fr 1fr;gap:20px;padding-top:44px;box-sizing:border-box}
+.guest-cast-guide{position:absolute;top:0;left:0;right:0;background:#fff9dd;border:2px solid #e6c26c;border-radius:18px;text-align:center;font-size:19px;line-height:1.2;margin:0;padding:7px 12px}
+.guest-cast .harbor-cast-actors{gap:14px;min-height:0}
+.guest-cast .harbor-cast-actors>button{border-radius:27px!important;opacity:1!important}
+.guest-cast .harbor-cast-actors>button:disabled{cursor:default}
+.guest-cast .harbor-cast-actors h3{font-size:22px;top:10px}
+.guest-cast .harbor-cast-actors>button>.guest-portrait{position:absolute;left:20%;width:60%;bottom:17px;height:140px;z-index:2}
+.guest-cast .harbor-cast-assigned{background:#f4fad9;border:2px solid #d8e5a6;padding:8px;min-height:45px}
+.guest-cast .harbor-cast-assigned>div+div{border-top:1px dashed #adc380;margin-top:7px;padding-top:7px}
+.guest-cast .harbor-cast-assigned strong{font-size:24px}
+.guest-cast .harbor-cast-assigned .late-pinyin{font-size:15px}
+.guest-cast .harbor-cast-assigned .guest-line-translation{font-size:14px}
+.guest-empty-reply{font-size:17px;color:#738359;font-weight:400}
+.guest-cast .harbor-cast-lines{gap:12px;justify-content:flex-start;min-height:0}
+.guest-cast .harbor-cast-lines>div{flex:1;min-height:0}
+.guest-cast .harbor-cast-lines button{height:100%;padding:10px 16px!important;border-radius:22px!important;min-height:0!important}
+.guest-cast .harbor-cast-lines button:disabled{opacity:.65}
+.guest-cast .harbor-cast-lines strong{font-size:30px}
+.guest-line-translation{display:block;font-size:17px;line-height:1.25;font-weight:400;margin-top:3px}

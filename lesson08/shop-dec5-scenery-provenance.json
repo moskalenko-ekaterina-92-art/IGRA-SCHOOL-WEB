@@ -1,0 +1,68 @@
+{
+  "created": "2026-12-05",
+  "purpose": "IGRA shop illustrated furniture, trolley, basket, and joyful farewell",
+  "items": [
+    {
+      "id": "counter",
+      "path": "assets/lesson08/shop-counter-v3.png",
+      "prompt": "Use case: illustration-story. Asset type: reusable EMPTY shop-counter sprite for IGRA children's fantasy shop, transparent cutout. Reference image gives style/materials ONLY; do NOT depict a computer. Create one WIDE polished honey-gold oak shop counter, front view with a slight view of its top. Broad perfectly clear horizontal wooden countertop, gently rounded corners, sufficient plain open top surface so separate product sprites can be placed on it. The front apron is sumptuous emerald-teal lacquer with raised golden leaf scrollwork, a small central sun medallion and subtle pink blossom corner details. Rounded golden carved legs, sturdy attractive fairy-tale shop furniture. No cupboard or wall behind. Product surface must remain absolutely EMPTY: no products, no till, no basket, no flowers standing on top. Front panel may be ornate but clear top not cluttered. Rich glossy high quality dimensional 3D cartoon art matching the reference teal/gold illustrated game aesthetic, warm light, saturated clean colours. Wide landscape about 2:1 composition. The complete counter, both legs and all edges wholly inside frame with generous transparent margin. Real transparent alpha outside furniture and between legs, no room, no floor rectangle, no white background, no text, no logo, no labels, no UI.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "reference_paths": [
+        "D:/IGRA-private-review-dec1/assets/lesson08/shop-computer-v1.png"
+      ],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-845d6fae-b2c7-42b3-b285-35064337cf89.png"
+    },
+    {
+      "id": "cart",
+      "path": "assets/lesson08/shop-cart-v3.png",
+      "prompt": "Use case: illustration-story. Asset type: EMPTY shopping-trolley game sprite, reusable transparent cutout for IGRA. Reference supplies polished emerald/teal and gold fantasy-game style ONLY; do not depict a computer. Create a beautiful clearly recognizable shopping trolley in a front three-quarter view, facing slightly toward the left. Large OPEN empty basket made of slim shiny GOLD METAL GRID bars, rich teal handle grip and small teal trim details, four little sturdy gold-and-teal wheels, no brands. The upper opening is wide and fully visible; basket intentionally spacious and EMPTY so separate illustrated purchased products can be layered behind the front wire lattice. Critical: genuinely transparent background visible THROUGH every hole in the wire basket as well as outside trolley; do not paint solid interior panels or floor-coloured fill between bars. Keep grid coarse and bars slim, not dense. Basket cavity takes most of image; no child seat obstruction. Elegant subtle gold leaf-shaped flourishes at handle attachments, playful rounded dimensional 3D cartoon style, brilliant polished materials matching reference, warm highlights. Entire handle, basket, base and wheels fully within frame with safe margins. Square composition. No products, no text, no labels, no background scenery, no floor rectangle, no shadows shaped as opaque backgrounds. Real transparent alpha cutout.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "reference_paths": [
+        "D:/IGRA-private-review-dec1/assets/lesson08/shop-computer-v1.png"
+      ],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-4fa7e586-a370-4185-aaf7-2d33cbb2f68c.png"
+    },
+    {
+      "id": "basket",
+      "path": "assets/lesson08/shop-basket-v3.png",
+      "prompt": "Use case: illustration-story. Asset type: EMPTY reusable shopping-basket sprite for IGRA children fantasy shop. Reference supplies materials and rich polished 3D teal-and-gold style ONLY. Create one large clearly recognizable handheld SHOPPING BASKET, front three-quarter view with broad open top, similar visual family to a golden/teal shopping trolley. Gold slim lattice mesh frame with emerald-teal rim and curved fold-down gold handle with teal grip. Deep but broad EMPTY basket interior, open top plainly visible, coarse gold lattice bars so separate product sprites can later be layered behind front. Critical: genuine transparency through gaps between lattice bars and outside silhouette; no solid inner backdrop. Keep handle arched behind opening so it does not obscure future goods. Rounded safe edges, a small embossed gold sun medallion on the front rim, rich luxury fairy-tale finish, no ribbons or flowers inside. Whole handle and basket comfortably inside canvas with generous transparent margins. Landscape 3:2. No products, no labels, no letters, no logos, no text, no background, no floor rectangle. Bright dimensional 3D cartoon game asset, warm golden light, saturated emerald and teal accents. Actual transparent alpha.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "reference_paths": [
+        "D:/IGRA-private-review-dec1/assets/lesson08/shop-computer-v1.png"
+      ],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-47aeac02-b988-46e1-a265-cda4972f5bea.png"
+    },
+    {
+      "id": "cabinet",
+      "path": "assets/lesson08/shop-cabinet-v3.png",
+      "prompt": "Use case: illustration-story. Asset type: reusable EMPTY shop shelving cabinet transparent sprite for IGRA fantasy shop. Reference gives rich glossy teal-and-gold 3D style only; no computer. Create one beautiful tall freestanding OPEN shelving cabinet in warm honey-gold polished oak with emerald-teal side columns, thick gold leaf edging and small emerald gem at ornate curved crown. Front-on symmetrical view with very slight view down onto shelves. Exactly THREE large broad EMPTY shelf compartments, equally sized, ample clear cream/honey wooden backboard inside each. No vertical dividers, doors, glass, drawers or tiny extra shelves. Every shelf floor visible and level so game can place product sprites onto it. Elegant carved short legs, full cabinet silhouette clearly readable. Ornament concentrated on outer frame and crown, interiors very clean and empty. Entire cabinet top, sides and all legs fully inside portrait canvas with generous transparent margin. Bright polished 3D cartoon fairy-tale game asset, subtle pink flower accents only carved into frame, warm golden light. Genuine transparent alpha outside cabinet and between feet, NO room/floor/background rectangle. No goods, books, objects, labels, signs, lettering, logos, UI or watermark.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "reference_paths": [
+        "D:/IGRA-private-review-dec1/assets/lesson08/shop-computer-v1.png"
+      ],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-43117591-1a9d-44a3-8a2b-624eeeb09116.png"
+    },
+    {
+      "id": "celebration",
+      "path": "assets/lesson08/shop-celebration-v3.png",
+      "prompt": "Use case: identity-preserve / illustration-story. Asset type: transparent happy ending character group for IGRA magical shop lesson. Preserve EXACT characters from refs: squirrel Luchik has fluffy orange fur, huge bushy curled tail, tufted ears, brown eyes, bright yellow jacket with pink buttons, lime-green scarf, beige shorts, coral sneakers; white rabbit has long pink inner ears, turquoise eyes, yellow superhero eye mask, yellow outfit/cape, visible white tummy, bare white feet. Both now extremely HAPPY, wide warm smiles, lively eyes, celebratory waving pose. They stand together behind and beside ONE large golden lattice shopping basket with teal rim matching reference3, filled with clearly recognizable school purchases: one green book with gold sun emblem, one blue notebook, one yellow pencil, one pink pencil case, and one pair of teal headphones. Purchases visibly protrude above basket rim and show their shapes; not hidden, not an abstract pile. Rabbit waves with one paw and holds basket handle with the other. Squirrel happily presents the full basket with an open paw and waves to viewer. The meaning is successful shopping and happy farewell. Entire two characters, full tails, ears, feet, basket and all purchases inside a wide landscape composition about 3:2 with safe transparent margins. Rich saturated polished 3D cartoon storybook rendering, soft detailed fur and warm golden lighting, tiny floating pink/gold confetti. Real transparent alpha background, no store scene, no rectangle or floor slab, no words, labels, letters, logos, watermark or speech bubbles. ONLY these two characters, no sad or worried expressions.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "reference_paths": [
+        "D:/IGRA-private-review-dec1/assets/lesson08/squirrel.webp",
+        "D:/IGRA-private-review-dec1/assets/motion-rabbit-0.webp",
+        "D:/IGRA-private-review-dec1/assets/lesson08/shop-basket-v3.png"
+      ],
+      "source_path": "C:/Users/Kate/.codex/generated_images/01a24668-d018-7093-a8e9-4e4dcc083aee/exec-fe8e7609-b6da-49f3-b2e4-34604b0da28b.png"
+    }
+  ]
+}

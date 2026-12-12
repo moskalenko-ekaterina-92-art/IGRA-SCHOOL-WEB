@@ -1,0 +1,2 @@
+export function gardenStage(ledger,id){const row=ledger?.[id+':recall'];return !row?.independent?0:Math.min(3,Math.max(1,row.level));}
+export function gardenPlant(ledger,id){const level=gardenStage(ledger,id);return `<span class="lg-garden-plant level-${level}" aria-label="${level?'Слово вспомнили самостоятельно':'Здесь может вырасти цветок'}">${level?'<img src="/IGRA-SCHOOL-WEB/art/flower.png.webp" alt="Цветок памяти">':'<i></i>'}<span class="lg-garden-pot"></span></span>`;}

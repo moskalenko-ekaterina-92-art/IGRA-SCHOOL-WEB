@@ -1,0 +1,76 @@
+/* Meanings belong to every answer option; the listening cue stays concealed. */
+.scene-gallery .scene-picture,.reading-pictures .scene-picture{position:relative;overflow:hidden;min-height:0}
+.scene-gallery .scene-picture{flex:1;min-height:95px;height:auto!important;max-height:none}
+.scene-gallery .scene-meaning,.reading-pictures .reading-meaning{display:flex;justify-content:center;align-items:center;min-height:38px;padding:5px 8px;font-size:18px;line-height:1.15;text-align:center;color:#315532;font-weight:750}
+.scene-gallery .scene-meaning{margin:2px 0 8px}
+.scene-picture figure{margin:0}.scene-picture .meaning-art{position:relative;width:100%;overflow:hidden}
+.scene-picture .meaning-art :is(.meaning-speaker,.meaning-one,.meaning-many,.meaning-very,.meaning-new){height:100%;max-height:100%;flex-direction:row;min-width:0}
+.scene-picture .meaning-art :is(.meaning-speaker,.meaning-one,.meaning-many)>img{height:100%!important;max-height:100%!important;width:auto;object-fit:contain}
+.scene-picture .meaning-art .meaning-many{flex:2}.scene-picture .meaning-art .meaning-many>img{max-width:32%}
+.scene-easel .scene-picture .meaning-art>img{position:static;max-width:40%;height:100%;max-height:100%;object-fit:contain}
+.scene-picture .meaning-art:has(.meaning-school-desk)>img{height:88%!important;max-height:88%!important}
+.scene-picture .meaning-school-desk{height:54%;bottom:0}
+.scene-picture .meaning-art>img:only-child{max-width:95%}
+.scene-picture .meaning-greeting-group{min-width:0;width:70%}
+.scene-picture .meaning-greeting-group img{max-width:33%;height:105px;object-fit:contain}
+.scene-picture .meaning-greeting-speaker{min-width:0;width:25%}
+.scene-picture .meaning-greeting-speaker img{max-width:100%;height:120px;object-fit:contain}
+.lg-round-prompt,.cr-dialogue{animation:none!important}
+.lg-dialogue-choices .lg-reply-choice>button{background:#fff8db!important;opacity:1!important}
+/* Keep each story object between the two characters, clear of their faces. */
+.adv-story-cast .mission-object{left:44%;width:26%;height:180px;bottom:10px}
+.adv-story-cast .adv-main-hero{left:0;width:38%}
+.adv-story-cast .adv-friend{width:27%}
+.adv-story-cast .mission-object .mission-bridge{left:0;right:0}
+.adv-story-cast .mission-object .mission-water{left:0;right:0}
+.mission-object .mission-stamp{font-size:15px;line-height:1.15}
+/* Overhead pond: pads, ripples and the frog share a scrolling world plane. */
+.lg-game:has(.frog-pond) .fest-play{inset:74px 0 58px}
+.lg-game:has(.frog-pond) .fest-host{display:none}
+.lg-game:has(.frog-pond) .fest-action-area{inset:0 15px 0 15px}
+.lg-game:has(.frog-pond) .lg-round-prompt{top:0!important;min-height:46px;display:flex;align-items:center;justify-content:center;gap:18px;padding:5px 24px!important}
+.lg-game:has(.frog-pond) .lg-round-prompt>div{flex-shrink:0}
+.lg-game:has(.frog-pond) .lg-round-prompt>b{font-size:19px}
+.frog-pond{position:absolute;inset:0;isolation:isolate;border:6px solid #e9d483;border-radius:28px;overflow:hidden;background:radial-gradient(ellipse at 45% 30%,#78ecdc,#39c6ce 65%,#1aa2ba);box-shadow:inset 0 0 35px #26708f44,0 6px #8b94385c}
+.frog-world{position:absolute;inset:0;transform:translateY(0)}
+.frog-advanced .frog-world{animation:frog-camera-forward var(--frog-camera-ms) cubic-bezier(.25,.65,.3,1) 120ms both}
+@keyframes frog-camera-forward{from{transform:translateY(calc(-1 * var(--frog-row-step)))}to{transform:translateY(0)}}
+.frog-water-row{position:absolute;left:0;width:100%;height:38%;pointer-events:none;opacity:.6}
+.frog-water-row>svg{width:100%;height:100%;transform:scaleX(var(--water-flip));fill:none;stroke:#c9fff4;stroke-width:3;stroke-linecap:round}
+.frog-water-row path+path{stroke-width:5;opacity:.7}
+.frog-bank{position:absolute;left:-2%;width:104%;height:114%;z-index:1;background:radial-gradient(ellipse at 60% 80%,#d7ef75,#91c94d);border-bottom:12px solid #f4d28a;border-radius:0 0 35% 23% / 0 0 14% 9%;box-shadow:0 10px 0 #70c8b559;color:#db539b}
+.frog-bank>span{position:absolute;right:5%;bottom:25px;color:#315532;font-size:18px;font-weight:850;background:#fff7d6;padding:6px 14px;border-radius:14px}
+.frog-bank>i{position:absolute;bottom:12px;left:12%;font-style:normal;font-size:45px;text-shadow:2px 3px #b44a7966}.frog-bank>i:nth-of-type(2){left:35%;bottom:25px}.frog-bank>i:nth-of-type(3){left:65%;bottom:7px}.frog-bank>i:nth-of-type(4){left:89%;bottom:70px}
+.frog-distance{position:absolute;right:12px;top:10px;z-index:7;background:#fff8dfed;padding:7px 13px;border:2px solid #f3df8f;border-radius:15px;font-size:16px;font-weight:800;display:flex;flex-direction:column;gap:4px;box-shadow:0 3px #23849733}
+.frog-distance progress{width:140px;height:10px;accent-color:#72ae33}
+.frog-forward{position:absolute;left:12px;top:10px;z-index:7;border-radius:12px;background:#eaffd4ed;color:#335d39;padding:7px 12px;font-size:15px;font-weight:800;pointer-events:none}
+.lily-leaf{fill:#97cf40;stroke:#538d31;stroke-width:3}
+.lily-rim{fill:none;stroke:#dbf285;stroke-width:3;stroke-linecap:round;opacity:.8}
+.lily-veins{fill:none;stroke:#6ba633;stroke-width:1.8;opacity:.7}
+.frog-scenery-lily,.frog-edge-lily,.fest-play .frog-lily{position:absolute!important;width:136px;height:136px;transform:translate(-50%,-50%);z-index:2;filter:drop-shadow(3px 7px 0 #237b8559)}
+.frog-scenery-lily>svg,.frog-edge-lily>svg,.frog-lily>svg{width:100%;height:100%;display:block;transform:rotate(var(--leaf-turn,0deg))}
+.frog-scenery-lily .lily-leaf,.frog-edge-lily .lily-leaf{fill:#65b666;stroke:#329371}
+.frog-scenery-lily .lily-veins,.frog-edge-lily .lily-veins{stroke:#409957}
+.frog-edge-lily{width:112px;height:112px;opacity:.95}
+.frog-lotus{position:absolute;inset:20px;display:grid;place-items:center;font-size:65px;line-height:1;color:#ff81b5;text-shadow:0 3px #cc5395,0 -3px #ffcee3;transform:rotate(var(--leaf-turn))}
+.fest-play .frog-lily{background:transparent!important;border:0!important;box-shadow:none!important;padding:0;opacity:1!important;border-radius:50%;cursor:pointer}
+.frog-lily>span{position:absolute;inset:24px 10px 18px;display:grid;place-items:center;pointer-events:none}
+.fest-play .frog-lily .cr-han{font-size:35px;line-height:1.2;color:#173d29;text-shadow:0 1px #edffc7}
+.frog-lily .cr-pin{display:none}
+.frog-lily:hover:not(:disabled) .lily-leaf{fill:#d0ed6b}
+.fest-play .frog-lily:focus-visible{outline:4px solid #fff7c1;outline-offset:3px}
+.frog-pond .frog-traveller{position:absolute;z-index:5;width:116px!important;height:116px!important;max-width:none!important;object-fit:contain;transform:translate(-50%,-50%);filter:drop-shadow(0 3px 1px #244c4a70);pointer-events:none}
+.frog-shadow{position:absolute;z-index:3;width:73px;height:77px;border-radius:50%;background:#194e42;opacity:.3;filter:blur(4px);transform:translate(-50%,-50%);pointer-events:none}
+.frog-missed .frog-lily.chosen{animation:frog-leaf-sink .8s ease-in forwards}
+.frog-missed .frog-traveller,.frog-missed .frog-shadow{animation:frog-splash .8s ease-in forwards}
+.frog-ripple{position:absolute;width:110px;height:110px;transform:translate(-50%,-50%);z-index:6;pointer-events:none}
+.frog-ripple i{position:absolute;inset:0;border:3px solid #e3fff6;border-radius:50%;animation:frog-ripple 1.2s ease-out 2 both}
+.frog-ripple i:nth-child(2){animation-delay:.2s}.frog-ripple i:nth-child(3){animation-delay:.4s}
+@keyframes frog-leaf-sink{to{transform:translate(-50%,-50%) scale(.5);opacity:0}}
+@keyframes frog-splash{to{transform:translate(-50%,-50%) scale(.4);opacity:0}}
+@keyframes frog-ripple{from{transform:scale(.2);opacity:1}to{transform:scale(1.6);opacity:0}}
+.quiet .frog-advanced .frog-world{animation:none}
+.quiet .frog-missed .frog-lily.chosen,.quiet .frog-missed .frog-traveller,.quiet .frog-missed .frog-shadow,.quiet .frog-ripple i{animation:none;opacity:.25}
+.adv-story-cast .mission-pond{left:38%;width:34%;height:150px;bottom:10px}.pond-mission-water{position:absolute;inset:20px 0 25px;border-radius:50%;background:#66cbc8;border:5px solid #b0d77e}.pond-mission-water>span{position:absolute;top:15px;width:65px;height:50px;transform:translateX(-50%)}.mission-object .pond-mission-frog{position:absolute;top:-30px;width:90px;height:90px;object-fit:contain}.mission-pond.resolved .pond-mission-water{background:#b9df70}.mission-pond .mission-stamp{bottom:-18px;font-size:14px}
+.lg-game:has(.frog-pond) .fest-result-banner{top:0;left:215px;right:15px;padding:6px 15px;min-height:0}.lg-game:has(.frog-pond) .fest-result-banner strong{font-size:21px}.lg-game:has(.frog-pond) .fest-result-banner p{font-size:15px;margin:3px}.lg-game:has(.frog-pond) .fest-result-banner .cr-label{display:inline-flex;font-size:20px}
+@media(prefers-reduced-motion:reduce){.frog-advanced .frog-world{animation:none}.frog-missed .frog-lily.chosen,.frog-missed .frog-traveller,.frog-missed .frog-shadow,.frog-ripple i{animation:none}.frog-missed .frog-lily.chosen{opacity:.2!important}}

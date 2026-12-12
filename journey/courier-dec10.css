@@ -1,0 +1,43 @@
+/* Courier conversations: a question is read before its answer. */
+.courier-pieces .fest-build-prop{display:none}
+.courier-pieces .fest-action-area{inset:0 10px 0 190px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.courier-question-first .fest-gap-line{position:static;display:flex;flex-direction:column;gap:8px;width:100%;margin:0;align-items:stretch;padding:0;background:none;box-shadow:none;border:0;flex-shrink:0}
+.courier-question-first .fest-gap-line>span{padding:8px 16px;border-radius:23px;font-size:27px;line-height:1.2;background:#fffae3;border:3px solid #eac767;box-sizing:border-box;display:block}
+.courier-question-first .fest-gap-line>span:first-child{align-self:flex-start;min-width:65%;text-align:left}
+.courier-question-first .fest-gap-line>span:first-child:before{content:'Курьер спрашивает';display:block;font-size:15px;color:#a95d25;margin-bottom:4px}
+.courier-question-first .fest-gap-line>.fest-slot{align-self:flex-end;min-width:65%;min-height:62px;height:auto;width:auto;background:#edfac5;text-align:left}
+.courier-question-first .fest-gap-line>.fest-slot:before{content:'Покупатель отвечает';display:block;font-size:15px;color:#517532;margin-bottom:4px}
+.courier-question-first .fest-piece-pool{position:static;display:flex;flex-direction:column;gap:8px;max-height:none;width:100%;padding:0;background:none;box-shadow:none;border:0}
+.courier-question-first .fest-piece-pool button{font-size:25px;min-height:44px;height:44px;padding:6px 14px;line-height:1.2;width:100%;box-sizing:border-box}
+.courier-pieces:not(.courier-question-first) .fest-context{position:static;font-size:25px;line-height:1.3;text-align:center}
+.courier-pieces:not(.courier-question-first) .fest-build-slots{position:static;display:flex;gap:8px;justify-content:center;width:100%}
+.courier-pieces:not(.courier-question-first) .fest-slot{height:68px;width:68px;min-width:0;font-size:38px}
+.courier-pieces:not(.courier-question-first) .fest-piece-pool{position:static;display:flex;justify-content:center;gap:12px;width:100%;padding:15px;box-sizing:border-box}
+.courier-pieces:not(.courier-question-first) .fest-piece-pool button{width:76px;height:76px;font-size:36px}
+.lg-game:has(.courier-pieces) .fest-result-banner{top:5px;left:220px;right:15px;padding:10px;min-height:0}
+.lg-game:has(.courier-pieces) .fest-result-banner strong{font-size:20px}
+.lg-game:has(.courier-pieces) .fest-result-banner p{font-size:17px;margin:3px}
+/* Keep the illustrated safe's natural proportions; controls have their own panel. */
+.learning-world .lg-game .fest-play:has(.courier-safe){inset:100px 0 80px}
+.courier-safe{height:100%;width:100%;grid-template-columns:340px minmax(0,1fr);gap:24px;align-items:center}
+.courier-safe .vault-body{width:340px;height:340px;max-width:none;align-self:center}
+.courier-safe .vault-art{object-fit:contain}
+.courier-safe .vault-inside,.courier-safe .vault-door{inset:28% 18% 17% 22%}
+.courier-safe .vault-inside>img{width:145px;height:105px}
+.courier-safe .vault-console{align-self:center;display:grid;grid-template-rows:26px 44px 62px 20px 112px 18px;gap:5px;height:340px;padding:10px 16px;border:3px solid #ebc969;border-radius:26px}
+.courier-safe.unlocked .vault-console{grid-template-rows:30px 1fr}
+.courier-safe .vault-progress b{font-size:19px}
+.courier-safe .vault-console>button{font-size:23px;padding:10px;min-height:48px}
+.courier-safe .vault-code{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;height:62px;min-height:62px;padding:0;margin:0;border:0;background:none;box-sizing:border-box}
+.courier-safe .vault-code>span{position:relative;min-width:0;height:61px;font-size:29px;padding:14px 3px 3px;box-sizing:border-box;display:grid;place-items:center;border-radius:12px}
+.courier-safe .vault-code small{position:absolute;top:3px;left:7px;font-size:12px;color:#65764b}
+.courier-safe .vault-code .cr-han,.courier-safe .vault-keypad .cr-han{font-size:29px!important;white-space:normal}
+.courier-safe .vault-keypad{flex:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.courier-safe .vault-keypad button{min-width:0;min-height:0;height:51px;padding:6px;line-height:1.2;font-size:29px;border-radius:15px}
+.courier-safe .courier-code-help{margin:0;font-size:16px;line-height:1.2;text-align:center}
+.courier-safe .vault-console>small{font-size:14px;text-align:center}
+.courier-safe .courier-reward{text-align:center;padding:30px 6px;color:#365b2d}
+.courier-safe .courier-reward strong{font-size:30px}
+.courier-safe .courier-reward p{font-size:23px;line-height:1.5}
+.lg-game:has(.courier-safe) .fest-result-banner{left:220px;right:15px;top:0;padding:9px 16px;min-height:0}
+.lg-game:has(.courier-safe.unlocked) .fest-result-banner{display:none}

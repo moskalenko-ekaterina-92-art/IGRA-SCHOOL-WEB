@@ -1,0 +1,12 @@
+/* Shared speaker portraits: an opaque circular cameo stays visible on every world. */
+#stage :is(.cr-dialogue .cr-portrait,.l2-dialogue .l2-portrait,.l3-dialogue .l3-portrait,.conversation .portrait,.bridge-fb-speaker .portrait,.st-director .st-speaker,.school-instruction>span){
+ box-sizing:border-box;aspect-ratio:1;height:auto!important;border-radius:50%!important;
+ background:radial-gradient(circle at 45% 35%,#fffde2 0 48%,#e9ffae 76%,#c2ed54 100%)!important;
+ border:5px solid #fff!important;outline:3px solid #fff;outline-offset:1px;
+ box-shadow:0 0 0 7px #fff,0 7px 0 7px #66553b38!important;
+ overflow:hidden;padding:5px;flex-shrink:0;
+}
+#stage :is(.cr-dialogue .cr-portrait,.l2-dialogue .l2-portrait,.l3-dialogue .l3-portrait,.conversation .portrait,.bridge-fb-speaker .portrait,.st-director .st-speaker,.school-instruction>span)>img{
+ width:100%!important;height:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;display:block;transform:none!important;
+}
+#stage .course-screen .cr-dialogue .cr-portrait{top:7px}

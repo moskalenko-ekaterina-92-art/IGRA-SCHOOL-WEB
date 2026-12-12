@@ -1,0 +1,55 @@
+import {semanticScene} from './semantic-scenes.js';
+import {shopArt} from './shop-art.js';
+import {languageBook} from './language-books.js';
+import {flatObjects,photograph} from './flat-objects.js';
+import {lateVisual} from './late-worlds.js';
+import {createNewWorlds} from './new-worlds.js';
+import {animalArt} from './animal-gallery.js';
+export function systemObject(packet,id,esc){
+ const n=packet.lesson.number,t=packet.terms[id]||{},h=t.hanzi||'',theme=packet.lesson.theme||{},im=(src,alt='')=>`<img src="${src}" alt="${esc(alt)}">`,hero=()=>im(theme.hero),friend=()=>im(theme.friend),badge=text=>`<b class="meaning-badge">${esc(text)}</b>`;
+ const book=languageBook(id,esc);if(book)return book;
+ if(id==='zhang'&&h==='张')return flatObjects();
+ if(id==='photo')return `<figure class="meaning-scene photo-meaning">${photograph()}<figcaption>Фотография</figcaption></figure>`;
+ const semantic=semanticScene(n,t,esc);if(semantic)return semantic;
+ const box=(art,caption=t.ru)=>`<figure class="meaning-scene"><div class="meaning-art">${art}</div><figcaption>${esc(caption||'')}</figcaption></figure>`;
+ const shop=shopArt(id,esc);if(shop)return box(shop);
+ if(t.phonetic||!/\p{Script=Han}/u.test(h))return box(`<span class="sound-glyph">${esc(h)}</span>`,t.ru);
+ if(id.startsWith('zod-'))return box(animalArt(id));
+ if(/^n\d+$/.test(id))return box(`<span class="number-ticket">${esc(t.ru)}</span>`,'Число');
+ if(n>=11){const late=lateVisual(n,id,esc);if(late)return `<div class="meaning-late">${late}</div>`;}
+ const direct={wallet:'/IGRA-SCHOOL-WEB/lesson05/wallet.webp',pencil:'/IGRA-SCHOOL-WEB/lesson05/pencil.webp',pen:'/IGRA-SCHOOL-WEB/lesson05/pen.webp',book:'/IGRA-SCHOOL-WEB/lesson05/book.webp',money:'/IGRA-SCHOOL-WEB/lesson05/money.webp',case:'/IGRA-SCHOOL-WEB/lesson05/case.webp',schoolbag:'/IGRA-SCHOOL-WEB/lesson07/express-green-bag.png.webp',phone:'/IGRA-SCHOOL-WEB/lesson07/phone.webp',glasses:'/IGRA-SCHOOL-WEB/lesson07/glasses.webp',dad:'/IGRA-SCHOOL-WEB/lesson07/express-dad.png.webp',coach:'/IGRA-SCHOOL-WEB/lesson06/coach.webp',birthday:'/IGRA-SCHOOL-WEB/lesson10/cake.webp',birthdayWish:'/IGRA-SCHOOL-WEB/lesson09/birthday-card.png.webp'};
+ for(const k of ['badminton','basketball','tennis','hockey','baseball','pingpong','volleyball','ball','net','ice','bat'])direct[k]='/IGRA-SCHOOL-WEB/lesson06/'+k+'.webp';
+ if(direct[id])return box(im(direct[id]));
+ const nw=createNewWorlds({esc,actor:key=>im(key==='squirrel'?'/IGRA-SCHOOL-WEB/lesson08/squirrel.webp':theme.hero),prop:key=>im(direct[key]||'/IGRA-SCHOOL-WEB/lesson05/book.webp'),label:()=>'',number:()=>n});
+ const nwObject=nw.object(id);if(nwObject)return box(nwObject);
+ const language={chinese:'Китайский',zhongwen:'Китайский',french:'Французский',english:'Английский',japanese:'Японский',spanish:'Испанский',russian:'Русский'};
+ if(language[id])return box(`<div class="language-book">${im('/IGRA-SCHOOL-WEB/lesson07/book.webp')}<b>${language[id]}</b></div>`);
+ const role={teacher:['/IGRA-SCHOOL-WEB/lesson04/owl.webp','Учитель'],principal:['/IGRA-SCHOOL-WEB/lesson04/fox.webp','Директор'],student:['/IGRA-SCHOOL-WEB/lesson04/squirrel.webp','Ученик'],pupil:['/IGRA-SCHOOL-WEB/lesson04/squirrel.webp','Школьник'],'LEX-03':['/IGRA-SCHOOL-WEB/lesson04/owl.webp','Учитель'],'LEX-04':['/IGRA-SCHOOL-WEB/lesson04/squirrel.webp','Одноклассник']};
+ if(role[id])return box(im(role[id][0])+badge(role[id][1]));
+ const groups=['我们','你们','他们','她们','们','都','大家','和','跟','一起','朋友','好朋友'];
+ if(groups.includes(h))return box(hero()+(h.includes('她')?im('/IGRA-SCHOOL-WEB/lesson02/mary-0.webp'):friend())+(['都','大家','们'].includes(h)?im('/IGRA-SCHOOL-WEB/lesson04/squirrel.webp'):'')+(['和','跟'].includes(h)?badge('+'):''));
+ if(['我','你','他','她'].includes(h))return box((h==='她'?im('/IGRA-SCHOOL-WEB/lesson02/mary-0.webp'):h==='他'?im('/IGRA-SCHOOL-WEB/lesson02/zhenya-0.webp'):hero())+badge(h==='我'?'Я':h==='你'?'Ты':h==='他'?'Он':'Она'));
+ if(['有','没有'].includes(h))return box(hero()+`<div class="held-object ${h==='没有'?'absent':''}">${im('/IGRA-SCHOOL-WEB/lesson05/pencil.webp')}</div>`);
+ if(['吗','什么','谁','谁的','哪儿','哪里','多少','几'].includes(h))return box(hero()+badge(h==='谁的'?'Чья вещь?':h==='谁'?'Кто?':h==='多少'||h==='几'?'Сколько?':'?'));
+ if(['的','我的'].includes(h))return box(hero()+'<strong class="meaning-arrow">➜</strong>'+im('/IGRA-SCHOOL-WEB/lesson05/book.webp'));
+ if(['这里','那里','这','那','在'].includes(h))return box(`<div class="distance-art">${hero()}<div class="${['那里','那'].includes(h)?'far-object':'near-object'}">${im('/IGRA-SCHOOL-WEB/lesson05/pencil.webp')}</div></div>`);
+ if(['叫','名字','姓'].includes(h))return box(hero()+badge(id==='surname'?'Чжан':'Мэри'));
+ if(['是','不','好','知道','啊','还'].includes(h))return box(`<span class="meaning-symbol">${({'是':'=','不':'×','好':'✓','知道':'!','啊':'!','还':'+'})[h]}</span>`);
+ if(['张','个','两','号码'].includes(h))return box(`<div class="count-objects">${h==='张'?'<i class="paper-sheet"></i><i class="paper-sheet"></i>':im('/IGRA-SCHOOL-WEB/lesson05/case.webp')+(h==='两'?im('/IGRA-SCHOOL-WEB/lesson05/case.webp'):'')}</div>`+badge(h==='号码'?'123':h==='两'?'2':h==='张'?'Плоские предметы':'Считаем предметы'));
+ if(['找','摆','学','打'].includes(h))return box(hero()+im(h==='打'?'/IGRA-SCHOOL-WEB/lesson06/badminton.webp':'/IGRA-SCHOOL-WEB/lesson07/book.webp')+badge(h==='找'?'?':h==='摆'?'1 → 2 → 3':h==='学'?'Учимся':'Играем'));
+ if(['祝','快乐','高兴','您好'].includes(h))return box(im('/IGRA-SCHOOL-WEB/lesson09/birthday-bunny-happy.webp')+(h==='祝'?im('/IGRA-SCHOOL-WEB/lesson09/birthday-card.png.webp'):''));
+ if(['谢谢','不客气','再见！','再见'].includes(h))return box(hero()+friend()+badge(h.startsWith('再见')?'До встречи!':h==='谢谢'?'Спасибо!':'Не за что!'));
+ // Phrase scenes use the stated situation plus visible props and counts. A Chinese answer is never drawn into its own picture.
+ let art=hero(),props=[];
+ const entities=[['铅笔','/IGRA-SCHOOL-WEB/lesson05/pencil.webp'],['钱包','/IGRA-SCHOOL-WEB/lesson05/wallet.webp'],['书包','/IGRA-SCHOOL-WEB/lesson07/express-green-bag.png.webp'],['眼镜','/IGRA-SCHOOL-WEB/lesson07/glasses.webp'],['手机','/IGRA-SCHOOL-WEB/lesson07/phone.webp'],['书','/IGRA-SCHOOL-WEB/lesson07/book.webp'],['比萨','/IGRA-SCHOOL-WEB/lesson10/pizza.webp'],['蛋糕','/IGRA-SCHOOL-WEB/lesson10/cake.webp'],['篮球','/IGRA-SCHOOL-WEB/lesson06/basketball.webp'],['羽毛球','/IGRA-SCHOOL-WEB/lesson06/badminton.webp'],['医生','/IGRA-SCHOOL-WEB/lesson15/doctor.png.webp'],['老师','/IGRA-SCHOOL-WEB/lesson04/owl.webp'],['校长','/IGRA-SCHOOL-WEB/lesson04/fox.webp'],['狗','/IGRA-SCHOOL-WEB/lesson14/pets.png.webp'],['猫','/IGRA-SCHOOL-WEB/lesson14/pets.png.webp']];
+ for(const [word,src] of entities)if(h.includes(word))props.push(im(src));
+ if(h.includes('纸'))props.push('<i class="paper-sheet"></i><i class="paper-sheet"></i>');
+ if(h.includes('光盘'))props.push('<div class="record">●</div><div class="record">●</div><div class="record">●</div>');
+ if(h.includes('家')&&n===12)props.push(im('/IGRA-SCHOOL-WEB/lesson12/fifi-house.png.webp'));
+ if(h.includes('住')&&n===13)props.push(im('/IGRA-SCHOOL-WEB/lesson13/bublik-house.png.webp'));
+ if(h.includes('岁'))props.push(badge(h.includes('十二')?'12 лет':h.includes('十四')?'14 лет':h.includes('八')?'8 лет':h.includes('六')?'6 лет':'? лет'));
+ if(h.includes('音乐'))props.push('<span class="meaning-symbol">♫</span>');
+ if(h.includes('中国')||h.includes('俄罗斯')||h.includes('法国'))props.push(badge(h.includes('俄罗斯')?'Россия':h.includes('法国')?'Франция':'Китай'));
+ if(!props.length)props.push(friend());
+ return box(art+`<div class="phrase-props ${h.includes('没有')?'absent':''}">${props.slice(0,3).join('')}</div>`);
+}

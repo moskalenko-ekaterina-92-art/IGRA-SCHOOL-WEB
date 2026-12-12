@@ -1,0 +1,33 @@
+{
+  "created": "2026-12-03",
+  "purpose": "IGRA lesson 7 language-club visitor portrait cards; dad identity preserved from club-dad-pocket-v1.png",
+  "items": [
+    {
+      "id": "dad",
+      "path": "assets/lesson07/club-visitor-dad-v2.png",
+      "prompt": "Use case: identity-preserve. Asset type: portrait photograph illustration for IGRA language-club visitor card. Create a framed bust portrait of the EXACT same father cat in the supplied reference: white fluffy fur, recognizable round face, brown eyes, small pink nose, round thin gold glasses, gray eyebrows, same emerald-turquoise jacket with gold trim. Friendly warm smile toward camera, dignified adult father, show head and upper chest, both ears fully visible, no pocket patting. Inside the portrait softly blurred sunny flower-filled library and bookshelves, no readable text. Polished high-quality bright 3D cartoon storybook art, not photographic realism. Portrait is surrounded by a rounded emerald picture frame with rich gold edging and tiny flower corner details. Entire rectangular frame visible with generous transparent margin outside; background inside frame is opaque. No labels, text, numbers, flags, speech bubbles or extra people. Keep father's identity and costume exactly as supplied.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "source_hint": "Generated images are saved to C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38 as C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38\\exec-95ad2344-648e-41a2-bae0-7d1662414b9c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "girl",
+      "path": "assets/lesson07/club-visitor-girl-v2.png",
+      "prompt": "Use case: illustration-story. Asset type: framed visitor portrait illustration for IGRA children's language club. Create a bust portrait of a friendly school-age HUMAN GIRL about 10 years old with warm brown skin, large kind brown eyes, curly dark brown hair gathered in two practical puffs, wearing an ordinary raspberry-pink cardigan over a cream T-shirt. Warm natural smile looking toward camera, relaxed age-appropriate appearance. Use same polished bright soft 3D cartoon storybook rendering and same rounded emerald frame with rich gold trim and small golden flower corners as the provided reference portrait. Inside the frame a softly blurred sunny flower-filled library with colorful books, no readable writing. Full frame comfortably visible with transparent margin outside. No flags, national clothing, national symbols or cultural stereotypes; her language is not visually indicated. One person only, no text, no labels, no watermark. This is illustrated game art, not realistic photography. Do not copy the reference cat's animal anatomy; the girl is human.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "source_hint": "Generated images are saved to C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38 as C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38\\exec-28c49e77-e381-4793-a5a9-423608ccfe0c.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    },
+    {
+      "id": "boy",
+      "path": "assets/lesson07/club-visitor-boy-v2.png",
+      "prompt": "Use case: illustration-story. Asset type: framed visitor portrait illustration for IGRA children's language club. Create a bust portrait of a friendly school-age HUMAN BOY about 10 years old with light olive skin, straight short dark brown hair with a slightly tousled fringe, large kind brown eyes, wearing an ordinary warm yellow hoodie over an emerald-green T-shirt. Warm natural smile toward camera, relaxed age-appropriate appearance. Match the polished bright soft 3D cartoon storybook rendering and the rounded emerald frame with rich gold trim and small golden flower corners of the reference portrait. Inside the frame, softly blurred sunny flower-filled library with colorful books, no readable writing. Full frame comfortably visible with transparent margin outside. No flags, national clothing, national symbols or cultural stereotypes; his language is not visually indicated. One person only, no text, no labels, no watermark. Illustrated game art, not photorealism. Distinct face from the reference girl; use only frame and art style as reference.",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "transparent_background": true,
+      "source_hint": "Generated images are saved to C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38 as C:\\Users\\Kate\\.codex\\generated_images\\01a23bef-5a9a-73d1-87f2-9f8e7b16ad38\\exec-c8709b95-df5c-4299-9222-1b2bc388ac21.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+/* Shared compact lesson chrome. The learning canvas and answer sizes stay intact. */
+#stage:not(.review-available) > header{inset:10px 22px auto;height:58px;padding:0}
+#stage:not(.review-available) > header .location-title{left:146px!important;top:0!important;transform:none!important;width:630px!important;min-height:0;height:auto;max-height:62px;padding:6px 16px!important;border-radius:17px;clip-path:none;border:1px solid #e4cd80;background:#fffbe9ed;filter:none;box-shadow:0 3px 9px #45612b15;text-align:left}
+#stage:not(.review-available) > header #chapter{display:block;font-size:12px!important;line-height:1.2;letter-spacing:.6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#stage:not(.review-available) > header #location-name{font-size:24px!important;line-height:1.15;margin:2px 0 0;letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#stage:not(.review-available) #islands-home{top:10px;min-height:80px;height:80px;padding:5px;gap:2px;border-radius:17px;border-bottom-width:3px}
+#stage:not(.review-available) #islands-home .home-logo{font-size:23px}
+#stage:not(.review-available) #islands-home .home-label{font-size:16px}
+#stage:not(.review-available) > header nav{position:absolute;left:auto;right:88px;top:0;width:338px;gap:6px;margin:0}
+#stage:not(.review-available) > header nav button{width:80px!important;min-width:80px;flex:0 0 80px;height:80px!important;min-height:80px;border-radius:17px;border-bottom-width:3px}
+#stage:not(.review-available) > header nav button svg{width:34px;height:34px}
+#stage:not(.review-available) > header nav button small{font-size:12px;line-height:1.1}
+#stage:not(.review-available) > header #fullscreen-toggle{right:0;top:0;width:80px;height:80px}
+.course-map .map-welcome{position:absolute;left:135px;right:100px;bottom:12px;height:100px;display:flex;align-items:center;gap:18px;background:#fffbe9f5;border:3px solid #fff;border-radius:30px;box-shadow:0 5px 16px #526c3330;padding:10px 24px 10px 110px;text-align:left}
+.course-map .map-welcome>img{position:absolute;left:0;bottom:0;width:110px;height:136px;object-fit:contain}
+.course-map .map-welcome p{margin:0;font-size:24px!important;line-height:1.3}
+.course-map .map-welcome strong,.course-map .map-welcome span{display:block}
+.course-map .map-welcome strong{color:#42701f;margin-bottom:4px}
+.course-map-note[hidden]{display:none}

@@ -1,0 +1,72 @@
+/* One shared type scale; meaningful scene artwork remains specific to the word. */
+.teaching-word #cast,.teaching-word .l2-world-mirror{display:none}
+.tw-discovery{position:absolute;inset:0;pointer-events:none}
+.tw-discovery button{pointer-events:auto}
+.tw-meaning{position:absolute;left:275px;top:265px;width:540px;height:350px;margin:0;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 18px 12px #43602b35)}
+.tw-meaning>div{max-width:100%;max-height:100%;width:100%;height:100%}
+.tw-meaning img{object-fit:contain;max-width:100%;max-height:100%}
+.tw-meaning-group{display:flex;align-items:flex-end;justify-content:center;gap:8px;position:relative;padding-bottom:32px}
+.tw-meaning-group>img{height:100%;width:44%;min-width:0;flex-shrink:1}
+.tw-meaning-group figcaption{position:absolute;bottom:-8px;left:0;right:0;text-align:center;border-radius:18px;background:#fff9dbef;padding:9px;font-size:19px;color:#375b36;font-weight:700}
+.tw-person{position:relative;min-width:0;height:100%;flex:1}.tw-person img{width:100%;height:100%}
+.tw-meaning-tag{position:absolute;top:8%;left:25%;border:3px solid #e5ba5b;background:#fffce9;border-radius:22px;padding:10px 17px;font-size:23px;font-weight:800;text-align:center;color:#395b32}
+.tw-person .tw-meaning-tag{top:0;left:5%;font-size:17px;width:95%}
+.tw-owned,.tw-delivered{position:absolute;left:37%;bottom:30px;width:145px;height:145px;filter:drop-shadow(0 7px 5px #704b2833)}
+.tw-owned .tw-meaning-tag{top:auto;bottom:-4px;left:-15px;width:175px;font-size:17px}
+.tw-delivered{width:140px;left:36%;bottom:50px;transform:rotate(-8deg)}
+.tw-middle{filter:drop-shadow(0 0 15px #fff6a0)}
+.tw-meaning-item{display:flex;justify-content:center;align-items:center}.tw-meaning-item img{width:85%;height:95%}
+.tw-word-bubble{position:absolute;left:850px;top:272px;width:355px;min-height:290px;padding:23px 22px;display:flex;flex-direction:column;gap:11px;align-items:center;text-align:center;background:linear-gradient(145deg,#fffef0f5,#fff0bcf7);border:3px solid #fff3af;border-bottom:7px solid #dcb455;border-radius:32px;box-shadow:0 0 26px #fff4a37a,0 12px 19px #37522230}
+.tw-word-bubble:before{content:'';position:absolute;left:-24px;top:45%;border:22px solid transparent;border-right-color:#fff9d9;border-left:0}
+.tw-word-bubble>small{font-size:12px;font-weight:900;letter-spacing:1.5px;color:#8a8134}.tw-word-bubble [lang=zh]{font-size:65px;line-height:1.1;display:block;max-width:100%;overflow-wrap:anywhere}.tw-word-bubble [class$=-pin]{font-size:25px;line-height:1.2;display:block}.tw-word-bubble [class$=-ru]{font-size:20px;line-height:1.25;display:block;overflow-wrap:anywhere}.tw-word-bubble button{margin-top:5px;min-height:42px}
+.tw-meaning .cr-prop{width:100%;height:100%;position:relative;inset:auto;display:flex;justify-content:center}.tw-meaning .cr-prop img{height:100%;width:90%;object-fit:contain}.tw-meaning .cr-group{height:100%;width:100%}.tw-meaning .cr-group>div{height:100%}.tw-meaning .cr-group img{height:100%;width:100%;object-fit:contain}
+.teaching-word .cr-pocket-rewards{display:none}.teaching-word .cr-dialogue p,.teaching-word .l3-dialogue p,.teaching-word .l4-dialogue p,.teaching-word .l5-dialogue p{font-size:21px}
+.word-mission .cr-writing-label{left:282px;width:215px}.tw-writing-meaning{position:absolute;left:25px;top:300px;width:220px;height:270px}.tw-writing-meaning img{max-width:100%;max-height:100%;object-fit:contain}.tw-writing-meaning .tw-meaning-group{height:100%;width:100%}.tw-writing-meaning figcaption{font-size:14px}.tw-writing-meaning .tw-meaning-tag{font-size:15px}.tw-writing-meaning .tw-owned,.tw-writing-meaning .tw-delivered{width:75px;height:90px;left:33%;bottom:30px}.tw-writing-meaning .tw-meaning-item{height:100%}.tw-writing-meaning .cr-prop{height:100%;width:100%}.tw-writing-meaning .cr-group{display:flex;height:100%;width:100%}.tw-writing-meaning .cr-group>div{min-width:0}
+.tw-mission-hero{position:absolute;left:70px;top:225px;width:365px;height:390px;filter:drop-shadow(0 18px 10px #41512a40)}.tw-mission-hero img{width:100%;height:100%;object-fit:contain}
+.tw-mission-result{position:absolute;left:470px;top:155px;width:700px;min-height:410px;padding:25px 35px;text-align:center;background:#fff9e3f5;border:4px solid #ffe69c;border-radius:35px;box-shadow:0 0 25px #fff79977;color:#315331}.tw-mission-result>small{font-size:17px;color:#b5487e;font-weight:800}.tw-mission-result h2{font-size:30px;margin:10px}.tw-mission-result p{font-size:21px;line-height:1.3;margin:10px 0}.tw-inscription{min-height:75px;padding:8px 20px;border:4px double #cda349;background:linear-gradient(120deg,#fff8ce,#ffde80);border-radius:15px;font:700 52px var(--igra-font-han);letter-spacing:10px}.tw-mission-result.ready .tw-inscription{animation:tw-ink-reveal .65s ease-out both}.tw-result-word{display:flex;flex-direction:column;align-items:center;gap:5px}.tw-result-word .cr-han{display:none}.tw-result-word .cr-pin{font-size:25px}.tw-result-word .cr-ru{font-size:20px}.tw-mission-next{position:absolute;bottom:30px;right:90px}.tw-mission-next button{font-size:23px;padding:17px 25px;max-width:650px}
+@keyframes tw-ink-reveal{from{opacity:.2;filter:brightness(2)}to{opacity:1;filter:brightness(1)}}
+/* Shared by every embedded writing mission: the inscription is the main word,
+   with a real font fallback (an unset shorthand variable reverted it to 16px). */
+.tw-mission-result{top:140px;padding:18px 30px;min-height:470px;max-height:480px;overflow-y:auto}
+.tw-mission-result>small{font-size:21px;font-weight:900}
+.tw-mission-result h2{font-size:30px;font-weight:900;margin:7px 0}
+.tw-mission-result .tw-inscription{font-family:var(--igra-font-hanzi,'Microsoft YaHei','Noto Sans SC',sans-serif);font-size:var(--inscription-size,82px);font-weight:900;line-height:1.15;letter-spacing:3px;min-height:112px;padding:6px 12px;overflow-wrap:anywhere}
+.tw-mission-result p{font-size:23px;font-weight:700;line-height:1.22;margin:8px 0}
+.tw-result-word .cr-pin{font-size:32px;line-height:1.15;font-weight:900;margin:0}
+.tw-result-word .cr-ru{font-size:25px;line-height:1.15;font-weight:800;margin:0}
+.tw-result-word .listen-word{font-size:22px;line-height:1.2;min-height:44px;padding:8px 17px;margin:6px 0 0}
+.quiet .tw-inscription{animation:none!important}
+/* These illustrations also appear beside the writing canvas, in a smaller space. */
+.tw-meaning .cr-language-book>span{top:30%;left:15%;right:15%}
+.tw-meaning .cr-language-book small,.tw-writing-meaning .cr-language-book small{display:none}
+.tw-meaning .cr-readers .cr-language-book{height:140px;bottom:62px}
+.tw-meaning .cr-readers .cr-language-book .cr-han{font-size:30px}
+.tw-meaning .cr-readers .cr-language-book .cr-pin{font-size:19px}
+.tw-writing-meaning .cr-readers{gap:6px}
+.tw-writing-meaning .cr-readers>div{max-width:108px}
+.tw-writing-meaning .cr-readers .cr-language-book{height:82px;bottom:55px}
+.tw-writing-meaning .cr-language-book .cr-han{font-size:19px}
+.tw-writing-meaning .cr-language-book .cr-pin{font-size:13px}
+.tw-writing-meaning .cr-inventory-world{gap:6px}
+.tw-writing-meaning .cr-inventory-world>div{gap:5px}
+.tw-writing-meaning .cr-inventory-world>div>div{height:80px;padding:5px 5px 25px;border-width:2px}
+.tw-writing-meaning .cr-inventory-world b{font-size:12px}
+.tw-writing-meaning .cr-instruction-world{height:100%}
+.tw-writing-meaning .cr-instruction-world>span{font-size:14px;text-align:center}
+.tw-writing-meaning .nw-distance{min-height:180px}
+.tw-writing-meaning .nw-distance small{font-size:12px}
+.tw-writing-meaning .nw-calendar,.tw-writing-meaning .nw-greeting-card{max-width:100%}
+.tw-meaning .tw-near-object{left:56%;width:170px;height:170px;filter:drop-shadow(0 0 13px #fff4a8)}
+.tw-writing-meaning .tw-near-object{left:55%;width:90px;height:100px}
+.tw-meaning-group>img:only-of-type{width:70%}
+.tw-meaning-group>.tw-person+img,.tw-meaning-group>img:has(+.tw-person){width:30%}
+.tw-word-bubble .cr-long{font-size:43px}
+/* Keep long definitions clear of the advance button without clipping their text. */
+.tw-word-bubble{left:830px;top:250px;width:400px;padding:16px 18px;gap:8px}
+.tw-word-bubble>small{line-height:1.2}
+.tw-word-bubble [lang=zh],.tw-word-bubble [class$=-pin],.tw-word-bubble [class$=-ru]{margin:0}
+.tw-word-bubble [class$=-pin]{overflow-wrap:anywhere}
+.tw-word-bubble [class$=-ru]{font-size:19px}
+.teaching-word :is(.l2-controls,.l3-controls,.l4-controls,.l5-controls,.cr-controls){left:280px;top:640px;width:520px}
+.teaching-word :is(.l2-controls,.l3-controls,.l4-controls,.l5-controls,.cr-controls)>button{max-width:100%;white-space:normal}
+@media(prefers-reduced-motion:reduce){.tw-inscription{animation:none!important}}

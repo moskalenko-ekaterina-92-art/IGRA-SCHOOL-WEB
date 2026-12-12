@@ -1,0 +1,23 @@
+{
+  "id": "/IGRA-SCHOOL-WEB/",
+  "name": "IGRA Школа",
+  "short_name": "IGRA Школа",
+  "lang": "ru",
+  "start_url": "/IGRA-SCHOOL-WEB/",
+  "scope": "/IGRA-SCHOOL-WEB/",
+  "display": "standalone",
+  "background_color": "#9ce02a",
+  "theme_color": "#9ce02a",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

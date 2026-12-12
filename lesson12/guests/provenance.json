@@ -1,0 +1,48 @@
+{
+  "source": "Microsoft Edge neural text-to-speech via existing edge_tts package",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-8%",
+  "teacherReviewed": false,
+  "items": [
+    {
+      "id": "fromBritain",
+      "text": "我从英国来。"
+    },
+    {
+      "id": "call",
+      "text": "叫"
+    },
+    {
+      "id": "guestName0",
+      "text": "张明"
+    },
+    {
+      "id": "guestHello0",
+      "text": "我叫张明。"
+    },
+    {
+      "id": "guestName1",
+      "text": "米沙"
+    },
+    {
+      "id": "guestHello1",
+      "text": "我叫米沙。"
+    },
+    {
+      "id": "guestName2",
+      "text": "艾玛"
+    },
+    {
+      "id": "guestHello2",
+      "text": "我叫艾玛。"
+    },
+    {
+      "id": "guestName3",
+      "text": "汤姆"
+    },
+    {
+      "id": "guestHello3",
+      "text": "我叫汤姆。"
+    }
+  ]
+}

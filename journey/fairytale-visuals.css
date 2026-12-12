@@ -1,0 +1,193 @@
+/* Shared art direction: full-sized cast, dimensional props, purposeful motion. */
+.adv-story-cast .adv-main-hero{left:0;bottom:0;width:29%;height:300px;animation:none!important;transform:none}
+.adv-story-cast .adv-friend{right:0;bottom:0;width:27%;height:285px;animation:none!important;transform:none}
+.adv-story-cast .mission-object,.adv-story-cast .adv-story-object{left:30%;bottom:0;width:41%;height:285px;animation:none!important;transform:none}
+.mission-object>img{width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 9px 5px #5d482845)}
+.adv-story-cast:has(.mission-names)>.adv-main-hero,.adv-story-cast:has(.mission-names)>.adv-friend{display:none}
+.adv-story-cast .mission-names{left:0;bottom:0;width:100%;height:350px}
+.mission-friends-cast{display:flex;align-items:end;gap:5px;height:100%}
+.mission-friends-cast figure{position:relative;margin:0;flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:end;align-items:center}
+.mission-friends-cast figure img{height:285px;width:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 9px 4px #573f3645)}
+.mission-friends-cast figcaption{flex-shrink:0;background:#fff8d8;border:2px solid #edcf76;border-radius:12px;padding:6px 10px;margin-top:7px;font-size:17px;font-weight:800;text-align:center;white-space:nowrap}
+.adv-story-cast .mission-pond{left:25%;width:48%;height:265px}
+.mission-object .pond-mission-frog{left:5%!important;top:auto;bottom:40px;width:43%;height:155px;object-fit:contain}
+.adv-story-object>span,.adv-confetti{display:none}
+.adv-ground{background:radial-gradient(ellipse,#674d2445,transparent 65%);filter:blur(6px)}
+.fest-host{bottom:0;filter:drop-shadow(0 8px 5px #56361f55)}
+.fest-host>img,.fest-host>.hero-mood{object-position:center bottom;animation:none!important;transform:none!important}
+.scene-host>img,.lg-conversation-hero{animation:none!important}
+.lg-conversation-hero{object-position:center bottom;padding-bottom:15px;box-sizing:content-box;background:url('/IGRA-SCHOOL-WEB/mechanics-art/hero-footing-v1.png.webp') center bottom/100% 64px no-repeat}
+.fest-host,.scene-host-figure{isolation:isolate}
+.fest-host::before,.scene-host-figure::before{content:'';position:absolute;left:-9%;right:-9%;bottom:-22px;height:68px;background:url('/IGRA-SCHOOL-WEB/mechanics-art/hero-footing-v1.png.webp') center/contain no-repeat;z-index:-1;pointer-events:none}
+.scene-host-figure{position:relative;width:180px;height:170px;margin-bottom:13px;display:flex;align-items:end;justify-content:center}
+.scene-host-figure>img{width:100%;height:165px;object-fit:contain;object-position:center bottom;animation:none!important}
+.scene-host-figure::before{height:55px;bottom:-17px}
+.identity-roles-scene{display:flex!important;flex-direction:column;gap:0!important;width:100%;height:100%}
+.semantic-scene .meaning-art .identity-roles-scene>img{width:100%;max-width:100%;height:calc(100% - 36px);max-height:none;object-fit:contain}
+.identity-role-labels{display:flex;width:66%;margin:0 auto;gap:7px;flex-shrink:0}
+.identity-role-labels>b{flex:1;background:#fff8d8;border:2px solid #edcf76;border-radius:11px;padding:6px 3px;text-align:center;font-size:16px;white-space:nowrap}
+.meaning-art:has(.identity-roles-scene){height:315px}
+.scene-picture .meaning-art:has(.identity-roles-scene){height:100%!important}
+.scene-picture .identity-role-labels>b{font-size:10px;padding:3px 1px;white-space:normal}
+.scene-picture .identity-role-labels{gap:2px}
+/* Three genuine glyphs next to the stroke; the pink outline is the target. */
+.adv-brush.stroke-school{inset:140px 40px 102px;padding:14px 20px;background:#fff8ddf5}
+.stroke-school h2{font-size:25px;margin:0 0 5px}
+.stroke-school>p{font-size:16px;margin:4px 0 9px;max-width:none}
+.stroke-school .adv-brush-paths{gap:16px}
+.stroke-school .stroke-study-card{padding:10px 12px 8px;border:2px solid #e7ca7a;background:linear-gradient(135deg,#fffef1,#fff2c4);box-shadow:0 4px #bf953b44}
+.stroke-school .stroke-study-card>b{font-size:17px;line-height:1.12;min-height:38px;display:flex;align-items:center;justify-content:center}
+.stroke-chinese{font-size:19px;margin:2px 0 5px}
+.stroke-context-examples{display:flex;justify-content:center;gap:6px;border-top:1px solid #e4cf91;border-bottom:1px solid #e4cf91;padding:7px 0;background:#fffef1;border-radius:12px}
+.stroke-context-examples figure{margin:0;flex:1;min-width:0;max-width:140px}
+.stroke-school .adv-brush-paths .stroke-context-glyph{width:100%;height:98px;fill:#315b3c;touch-action:auto}
+.stroke-context-glyph .context-highlight{fill:#d7488a}
+.stroke-context-examples figcaption{font-size:18px;line-height:1.1;color:#6c8034;margin-top:0}
+.stroke-school .adv-brush-paths .stroke-practice-path{height:78px;max-width:200px;margin:0 auto}
+.stroke-school .adv-brush-guide{stroke:#b8b18d;stroke-width:8;stroke-dasharray:none;opacity:.48}
+.stroke-school .adv-brush-ink{stroke:#d7488a;stroke-width:8}
+.stroke-study-controls{gap:7px;flex-wrap:nowrap}
+.stroke-study-controls button{min-height:32px;font-size:13px;padding:5px 7px;margin:0}
+.stroke-school .adv-brush-status{font-size:16px!important;margin:9px 0 0!important}
+.stroke-atlas .adv-brush-paths{max-height:330px;overflow:auto;grid-template-columns:repeat(3,1fr);padding:3px 5px 8px}
+.stroke-atlas .stroke-study-card{min-height:320px}
+/* Progress is attached to a real story object, with an honest numeric count. */
+.stroke-progress-world{height:68px;display:flex;align-items:center;gap:18px;padding:0 22px 0 8px;background:linear-gradient(110deg,#fff8d9f5,#f5edc1e8)!important;box-shadow:0 4px #ad81404d;border:2px solid #f3d88b;overflow:visible}
+.stroke-progress-world>img{height:88px;width:100px;object-fit:contain;filter:drop-shadow(0 4px 2px #87603740)}
+.stroke-progress-label{flex:1;display:flex;flex-direction:column;gap:8px;font-size:18px}
+.stroke-progress-label progress{width:100%;height:13px;accent-color:#93bf32}
+.stroke-progress-world>strong{font-size:21px;white-space:nowrap}
+.stroke-memory-lantern{height:170px;width:220px;background:url('/IGRA-SCHOOL-WEB/adventure-lantern.webp') center/contain no-repeat;border:0;box-shadow:none;border-radius:0;padding:45px 56px}
+.stroke-memory-lantern svg{height:65px;width:100%}
+/* Listening gestures replace the unrelated brown discs. */
+.scene-easel .scene-recording{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;background:none!important;border:0!important;box-shadow:none!important;border-radius:16px;width:100%;height:175px;padding:0}
+.scene-recording .listening-symbol{width:160px;height:125px;object-fit:contain}
+.scene-recording>span{padding:6px 18px;border-radius:14px;background:#ffe9a2;border:2px solid #f3d07a;font-size:18px;box-shadow:0 3px #b58b3c55}
+.scene-recording:focus-visible{outline:4px solid #d7488a}
+/* Thematic listening choices keep the same tested listen/choose behavior. */
+.fest-choice-options.themed-audio-options{gap:10px;background:none;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:1fr}
+.themed-audio-options>.audio-object-choice{position:relative;background:none!important;border:0!important;box-shadow:none!important;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:end;gap:3px;min-height:0}
+.fest-play .audio-object-play{border:0;background:none;box-shadow:none;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:end;width:100%;flex:1;min-height:0}
+.audio-object-art{position:relative;display:block;height:215px;width:100%;min-height:0}
+.fest-play .audio-object-art>img{position:relative;height:calc(100% - 22px);width:100%;max-height:none;max-width:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 5px 3px #65442955)}
+.audio-object-art::before{content:'';position:absolute;left:0;right:0;bottom:0;height:50px;background:url('/IGRA-SCHOOL-WEB/mechanics-art/hero-footing-v1.png.webp') center/contain no-repeat;pointer-events:none}
+.audio-object-art>b{position:absolute;right:25%;top:2px;width:28px;height:28px;background:#fff6d3;border:2px solid #e9ca76;border-radius:50%;font-size:18px;display:grid;place-items:center}
+.audio-object-listen{border-radius:12px;background:#fff5cf;border:2px solid #eed181;padding:5px 17px;font-size:17px}
+.fest-play .audio-object-select{padding:4px 28px;font-size:16px;min-height:32px}
+.fest-choice-cue:has(+.themed-audio-options){background:url('/IGRA-SCHOOL-WEB/adventure-scroll.webp') center/contain no-repeat;border:0;box-shadow:none}
+.fest-choice-cue:has(+.themed-audio-options) .cr-han{font-size:62px}
+/* Postal destinations are substantial illustrated boxes, sitting on one baseline. */
+.sound-post .sound-parcel{padding:0 18px;gap:12px;background:#fff8dbed;box-shadow:0 4px #bc943e55;min-height:70px}
+.sound-parcel-art{width:85px;height:75px;object-fit:contain}
+.sound-post .sound-mailboxes{top:90px;bottom:0;align-items:stretch;gap:25px}
+.fest-play .sound-mailboxes>button{position:relative;background:none!important;border:0!important;border-radius:22px;box-shadow:none!important;min-width:0;padding:0 0 35px}
+.sound-mailbox-art{position:absolute;inset:0;width:100%;height:calc(100% - 25px);object-fit:contain;filter:drop-shadow(0 8px 4px #6b432c55)}
+.sound-mailboxes button>strong{position:absolute;top:47%;left:20%;right:20%;height:23%;display:grid;place-items:center;transform:translateY(-10%)}
+.sound-mailboxes button .cr-han{font-size:31px}
+.sound-mailboxes button>span{position:absolute;bottom:0;left:10%;right:10%;background:#fff5cf;border:2px solid #eed181;border-radius:12px;padding:6px;font-size:16px;box-shadow:0 3px #b58b3c55}
+.sound-mailboxes>button:focus-visible{outline:4px solid #d7488a}
+/* The frog and every leaf share the same overhead world plane. */
+.frog-pond{background:#18bdc9 url('/IGRA-SCHOOL-WEB/mechanics-art/pond-water-v2.png.webp') center/cover no-repeat}
+.frog-lily>.lily-art,.frog-scenery-lily>.lily-art,.frog-edge-lily>.lily-art{width:100%;height:100%;object-fit:contain;transform:rotate(var(--leaf-turn,0deg));filter:drop-shadow(0 5px 2px #176e7855)}
+.frog-lily:hover:not(:disabled)>.lily-art{filter:brightness(1.14) drop-shadow(0 5px 2px #176e7855)}
+.frog-edge-lily>.frog-lotus{position:absolute;inset:16px;width:80px;height:80px;object-fit:contain;transform:none;filter:drop-shadow(0 3px 2px #26704455)}
+.frog-bank>img{position:absolute;bottom:0;left:4%;height:140px;width:170px;object-fit:contain;filter:drop-shadow(0 5px 3px #4b723f55)}
+.frog-bank>img:nth-of-type(2){left:36%;bottom:35px}.frog-bank>img:nth-of-type(3){left:75%;bottom:10px}
+.fest-bundle i>img{width:18px;height:18px;object-fit:contain}.fest-single-units i>img{width:48px;height:48px;object-fit:contain}
+@media(prefers-reduced-motion:reduce){.audio-object-art,.mission-object{animation:none!important;transition:none!important}}
+/* November 30 screenshot review: one purpose and one readable caption per scene. */
+.adv-story-cast:has(.mission-conversation)>.adv-main-hero,.adv-story-cast:has(.mission-conversation)>.adv-friend{display:none}
+.adv-story-cast .mission-conversation{left:0;bottom:0;width:100%;height:380px}
+.conversation-preview{position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:end}
+.preview-utterance{position:relative;align-self:flex-start;width:72%;margin:0 0 12px 5%;padding:14px 18px;border:3px solid #f3cf72;border-radius:32px;background:#fff9de;box-shadow:0 6px 0 #af793c35;text-align:center;box-sizing:border-box}
+.preview-utterance:after{content:'';position:absolute;bottom:-17px;left:28%;width:22px;height:22px;transform:rotate(45deg);background:#fff9de;border-right:3px solid #f3cf72;border-bottom:3px solid #f3cf72}
+.preview-utterance strong{display:block;font-size:35px;color:#315e3b;line-height:1.15}.preview-utterance span{display:block;font-size:22px;font-weight:800;color:#6f893c;margin:3px 0}.preview-utterance small{display:block;font-size:16px;line-height:1.2}
+.preview-speakers{position:relative;width:100%;height:245px;display:flex;align-items:end;justify-content:space-around;gap:50px;padding-bottom:18px;box-sizing:border-box;background:url('/IGRA-SCHOOL-WEB/mechanics-art/hero-footing-v1.png.webp') center bottom/100% 80px no-repeat}
+.preview-speakers>img,.preview-speakers>.hero-mood{width:40%;height:235px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 6px 3px #67452955)}
+.adv-story-cast:not(:has(.mission-conversation))>img.adv-main-hero,.adv-story-cast:not(:has(.mission-conversation))>img.adv-friend{padding-bottom:16px;box-sizing:content-box;background:url('/IGRA-SCHOOL-WEB/mechanics-art/hero-footing-v1.png.webp') center bottom/100% 55px no-repeat}
+.semantic-scene .meaning-art .farewell-friends{padding:0;align-items:end}
+.semantic-scene .meaning-art .farewell-friends>img{width:100%;max-width:100%;height:100%;max-height:none;object-fit:contain;object-position:center bottom;transform:none}
+.kind-missing .adv-display-case{top:0;height:250px;gap:12px;padding:12px;border-width:5px;border-bottom-width:12px;box-sizing:border-box;background:linear-gradient(125deg,#fff9daef,#d9edc6e8);box-shadow:0 9px 0 #a7713f44,inset 0 0 15px #fff7c5}
+.kind-missing .adv-display-item{padding:6px;box-sizing:border-box;background:#fffbe9f5;border:2px solid #edd087}
+.kind-missing .adv-display-item .meaning-scene{margin:0;width:100%;height:100%;display:grid;grid-template-rows:minmax(0,1fr) 54px;gap:6px}
+.kind-missing .adv-display-item .meaning-art{height:100%;min-height:0;overflow:hidden;box-sizing:border-box}
+.kind-missing .adv-display-item .meaning-art img{max-height:142px;object-position:center bottom}
+.kind-missing .adv-display-item figcaption{position:static!important;font-size:14px;line-height:1.2;display:flex;align-items:center;justify-content:center;padding:4px 6px;margin:0;box-sizing:border-box;overflow-wrap:anywhere;background:#fff4cc;border-radius:10px;min-width:0}
+.kind-missing .courtesy-scene{padding-bottom:0;gap:4px!important}
+.kind-missing .courtesy-scene>b{display:none}
+.kind-missing .gift-exchange small{font-size:11px;padding:4px}
+.kind-missing .gift-exchange span{font-size:22px}
+.kind-missing .adv-memory-instruction{bottom:-3px;margin:0;font-size:16px}
+.kind-missing .adv-restore-tiles{bottom:-8px}
+.kind-missing .adv-display-case.covered{height:235px}
+.fest-tuner .fest-action-area{display:flex;align-items:center;justify-content:center;gap:35px}
+.syllable-wheel{width:325px;height:325px;margin:0;flex-shrink:0;filter:drop-shadow(0 7px 4px #78512550)}
+.wheel-frame{position:absolute;inset:0;width:100%;height:100%;max-height:none!important;object-fit:contain;pointer-events:none}
+.wheel-disc{inset:auto;left:50%;top:44.3%;width:72%;height:72%;translate:-50% -50%;border:0;background:none;box-shadow:none;transition:none}
+.fest-play .wheel-spoke{position:absolute;left:50%;top:50%;width:85px;height:57px;min-height:0;margin:0;padding:0;border:0;background:none;box-shadow:none;border-radius:18px;transform:translate(-50%,-50%) rotate(var(--spoke)) translateY(-72px)}
+.wheel-spoke>span{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:18px;transition:none;border:2px solid transparent}
+.fest-play .wheel-spoke .cr-han{font-size:29px;line-height:1.15}.wheel-selected>span{background:#eaffb5;border-color:#9fc340;box-shadow:0 2px 4px #99712933}
+.wheel-selection{width:235px;background:#fff8dbf5;border:3px solid #ebc96e;border-radius:26px;text-align:center;padding:20px 15px;box-shadow:0 6px #bc923c45}
+.wheel-selection small{display:block;font-size:17px;font-weight:800;color:#a34a7c}.fest-play .wheel-selection .cr-han{display:block;font-size:53px;margin:10px 0}.wheel-selection>span:last-child{display:block;font-size:17px;line-height:1.35}
+.mirror-flying-word{position:absolute;z-index:80;pointer-events:none;font-size:62px!important;line-height:1.15;color:#315c3a;text-align:center;text-shadow:0 2px #fff4b6;transform-origin:center}
+.mirror-accepting img{filter:drop-shadow(0 0 16px #fff8b1)!important}
+.correct-feedback .fest-choice-cue:has(+.themed-audio-options[data-audio-theme="2"]) .cr-han{visibility:hidden}
+
+/* Exact stroke feedback, stable postcard, proportional cast and wheel. */
+.fest-glyph-main .fest-glyph path.found-stroke{fill:#d33f88!important;stroke:#a32463;stroke-width:3}
+.adv-triple-drag .adv-triple-center{transform:none!important}
+.mission-object .preview-utterance>span{position:static;inset:auto;width:auto;height:auto;transform:none;background:none;border:0;border-radius:0;box-shadow:none;padding:0}
+.fest-play.fest-tuner{left:170px;right:0;width:auto;max-width:none}
+.fest-tuner .syllable-wheel{width:300px;height:300px}
+.fest-play .wheel-spoke{position:absolute!important;transform:translate(-50%,-50%) rotate(var(--spoke)) translateY(-68px)}
+.wheel-selection{flex-shrink:0;box-sizing:border-box}
+.squirrel-pose{object-fit:contain!important;object-position:center bottom}
+svg.hero-mood{overflow:hidden;background:none!important;padding:0!important;object-fit:contain;flex-shrink:1}
+.adv-story-cast>svg.adv-main-hero{width:300px!important;height:300px!important;left:-20px}
+.adv-main-hero,.adv-friend,.fest-host>img,.lg-result-world>img,.cr-portrait>img{object-fit:contain!important;object-position:center bottom}
+svg.zodiac-animal{overflow:hidden;background:none!important;flex-shrink:1;object-fit:contain}
+
+/* Game-sized illustrations must not inherit the full-screen teaching size. */
+.fest-play .meaning-art>img:only-child{height:100%;max-height:100%;max-width:95%;object-fit:contain;min-height:0}
+.fest-choice-options{grid-template-rows:repeat(2,minmax(0,1fr))}
+.fest-choice-options>button{min-height:0;min-width:0;overflow:hidden}
+.fest-play .fest-choice-options .meaning-art{height:83px;min-height:0}
+.fest-play .fest-choice-options .meaning-art img{height:100%;max-height:83px;object-fit:contain}
+.fest-choice-options.themed-audio-options{grid-template-rows:1fr}
+
+/* Each loose tile uses exactly the same crop and size as a destination cell. */
+.fest-mosaic-tray{left:60%;right:auto;bottom:auto;width:260px;height:260px;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:14px}
+.fest-mosaic-tray>button{min-width:0;min-height:0;padding:0;aspect-ratio:1;overflow:hidden;border-radius:12px}
+.fest-mosaic-tray svg,.fest-mosaic-grid svg{display:block;overflow:hidden!important}
+.fest-mosaic-grid>button{min-height:0;min-width:0}
+
+/* The outer cast game and its inner cast must have independent layouts. */
+.fest-play.fest-cast{inset:128px 0 65px;display:block;gap:0}
+.fest-play.fest-cast>.fest-action-area{inset:0 30px 0 30px}
+.fest-cast .fest-theatre{inset:0 0 65px}
+.fest-theatre>img{object-fit:contain}
+.fest-theatre .fest-cast{inset:32px 150px 3px;display:flex;gap:100px;justify-content:space-between}
+.fest-theatre .fest-cast>button{display:flex;flex-direction:column;align-items:center;justify-content:end}
+.fest-theatre .fest-cast>button>img{height:130px;max-height:70%;width:auto}
+.fest-theatre .fest-cast b{position:static;margin-top:3px;padding:3px 10px;font-size:14px}
+.fest-theatre .fest-cast button>div{top:0;left:-25px;right:-25px;font-size:19px}
+.fest-cast .fest-dialogue-strips{bottom:0;min-height:50px}
+.fest-cast .fest-dialogue-strips .cr-han{font-size:25px}
+.fest-G092 .fest-theatre{right:42%}
+.fest-G092 .fest-theatre .fest-cast{left:15px;right:15px;gap:20px}
+
+.adv-story-cast .mission-object:has(>img[src="/IGRA-SCHOOL-WEB/lesson06/basketball.webp"]){left:42%;width:25%;height:175px;bottom:0}
+.stroke-memory-lantern{position:relative}
+.stroke-memory-lantern svg{position:absolute;left:50%;top:49%;transform:translate(-50%,-50%);width:95px;height:60px;background:#fff8d7;border-radius:16px;padding:4px}
+.fest-paint-canvas button.painted{animation:paint-reveal .5s ease-out both}
+@keyframes paint-reveal{from{filter:grayscale(1);transform:scale(.92)}to{filter:none;transform:scale(1)}}
+.fest-robot-badge{position:absolute;width:82px;height:82px;background:#fff8d9;border:4px ridge #e8be60;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px #886b3c44}
+.fest-robot-badge.chest{left:36%;top:40%}.fest-robot-badge.backpack{right:0;top:12%}
+.fest-play .fest-robot-badge .zodiac-animal{width:70px!important;height:70px!important}
+.fest-robot-badge small{position:absolute;top:100%;white-space:nowrap;font-size:12px;background:#fff7d9;padding:3px;border-radius:6px}
+.fest-config-preview.preview-57 .fest-order-label{top:auto;bottom:0;padding:6px;display:flex;gap:8px;justify-content:center;align-items:center}
+.fest-config-preview.preview-57 .fest-order-label .cr-han{font-size:27px}
+.fest-tool svg{width:105px;height:85px;display:block;filter:drop-shadow(0 4px 3px #765c3f66)}
+.tool-41{width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 33% 25%,white 10%,#edfaff 48%,#9bcddb);border:3px solid #fff;color:transparent}
+.tool-40{bottom:-6px}.range-40 .fest-target{border-radius:18px;background:linear-gradient(#fffadf,#f1cd7e)!important}
+@media(prefers-reduced-motion:reduce){.fest-paint-canvas button.painted{animation:none}}

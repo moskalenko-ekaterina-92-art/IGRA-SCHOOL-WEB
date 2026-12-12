@@ -1,0 +1,62 @@
+/* Individual, full-resolution portraits of Kiki's family. */
+.koala-meaning{width:100%;height:100%;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.koala-meaning>.meaning-art{display:flex;flex:1;min-height:0;width:100%;align-items:center;justify-content:center}
+.koala-meaning .meaning-art>img{width:100%;height:100%;max-height:100%;max-width:100%;object-fit:contain}
+.koala-meaning figcaption{flex-shrink:0;font-size:18px;max-width:95%;text-align:center;line-height:1.3;padding:6px 10px}
+.koala-count{display:flex;width:100%;height:100%;align-items:flex-end;justify-content:center;gap:3px}
+.koala-count-person{display:block;width:24%;height:100%}.koala-count-person.brother{height:85%}.koala-count-person.kiki{height:68%}.koala-count-person.youngerSister{height:53%}
+.koala-count img{width:100%;height:100%;object-fit:contain!important;max-height:none!important;max-width:none!important}
+.koala-siblings,.koala-size-pets,.koala-pet-pair,.koala-person-word,.koala-it-scene,.koala-pretty-pet{position:relative;display:flex;width:100%;height:100%;align-items:flex-end;justify-content:center;gap:12px}
+.koala-siblings>span,.koala-size-pets>span{display:flex;position:relative;flex-direction:column;width:56%;height:100%;align-items:center;justify-content:flex-end}
+.koala-siblings .koala-sibling-kiki{width:35%;height:67%}.koala-siblings.younger .koala-sibling-kiki{height:100%;width:44%}.koala-siblings.younger .koala-sibling-target{height:70%;width:42%}
+.koala-siblings img,.koala-size-pets img{width:100%;height:85%;max-height:100%!important;object-fit:contain;max-width:100%}
+.koala-siblings i,.koala-size-pets i{font-style:normal;font-size:42px;font-weight:900;line-height:1;color:#d44c84;text-shadow:0 2px #fff}
+.koala-sibling-kiki small{font-size:16px;background:#fff9dc;border-radius:10px;padding:3px 10px}
+.koala-size-pets .small-pet{height:50%;width:35%}.koala-pet-pair>img{width:45%;height:100%;object-fit:contain;max-height:none!important}.koala-pet-pair>b{align-self:center;font-size:32px}
+.koala-person-word>strong{font-size:110px;align-self:center}.koala-person-word>img{width:65%;height:100%;object-fit:contain}
+.koala-it-label{position:absolute;left:2%;top:5%;display:flex;flex-direction:column;align-items:center;z-index:2;background:#fffbe4;border:3px solid #e5c05c;border-radius:22px;padding:5px 15px;font-size:25px}
+.koala-it-label b{font-size:52px}.koala-it-label i{font-size:34px;font-style:normal;color:#d44c84}.koala-it-scene>img{width:85%;height:95%;object-fit:contain;max-height:100%!important;margin-left:15%}
+.koala-pretty-pet>img{width:90%;height:100%;object-fit:contain;max-height:100%!important}.koala-pretty-pet>span{position:absolute;right:10%;top:10%;font-size:45px;color:#e7af21}
+.koala-pet-age{position:absolute;bottom:15%;right:8%;font-size:30px;background:#fff8db;border:3px solid #d9b45c;border-radius:20px;padding:8px 15px}
+.adv-word .koala-meaning .meaning-art{height:330px;max-height:330px}.adv-writing-image .koala-meaning .meaning-art{height:110px}.adv-writing-image .koala-meaning figcaption{font-size:15px}
+.late-model-main>.koala-count{width:42%;height:170px;flex-shrink:0}
+.koala-family-intro{position:absolute;inset:110px 30px 95px;display:grid;grid-template-columns:300px 1fr;gap:22px}
+.koala-family-intro>article{border:3px solid #e4c065;border-radius:30px;background:#fff9df;padding:24px;box-shadow:0 8px 0 #c99b3f60;display:flex;flex-direction:column;justify-content:center}
+.koala-family-intro article>small{font-size:16px;letter-spacing:2px;color:#bf467e;font-weight:850}.koala-family-intro h2{font-size:29px;line-height:1.18;margin:12px 0}.koala-family-intro p{font-size:21px;line-height:1.4;margin:5px 0}
+.koala-intro-kiki{width:100%;height:150px;object-fit:contain;margin-top:10px}
+.koala-family-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:12px}
+.koala-family-gallery button{display:flex;flex-direction:column;align-items:center;padding:8px 6px;border:3px solid #edce7d;background:#fffae4e8;border-radius:22px;color:#315532;cursor:pointer;box-shadow:0 5px #bb923b70}
+.koala-family-gallery img{width:100%;height:calc(100% - 58px);object-fit:contain;min-height:0}.koala-family-gallery strong{font-size:28px;line-height:1.1}.koala-family-gallery small{font-size:15px;line-height:1.2;margin-top:5px;font-weight:750}
+/* Portrait painting, with the same reveal logic as the animal game. */
+.learning-world .lg-game .koala-painter-game,.learning-world .lg-game .koala-phone-game{inset:105px 0 64px}
+.koala-painter-game .fest-host,.koala-phone-game .fest-host{display:none}
+.koala-painter-game .fest-action-area{inset:0 14px 0 15px}
+.koala-painter{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:20px;width:100%;height:100%;align-items:center}
+.koala-easel{position:relative;width:100%;aspect-ratio:1.5;max-height:100%}.koala-easel-art{width:100%;height:100%;object-fit:contain}
+.koala-painted-person{position:absolute;left:41%;top:17%;width:49%;height:45%;display:flex;justify-content:center;align-items:center;filter:grayscale(1);opacity:.7}
+.koala-painted-person img{width:100%;height:100%;object-fit:contain}.koala-painted-person.colored{filter:grayscale(0);opacity:1;animation:koala-color-in .7s ease-out}
+.koala-paint-options{display:flex;flex-direction:column;gap:12px;background:#fffae3;border:3px solid #e9c768;border-radius:28px;padding:18px;box-sizing:border-box}.koala-paint-options h3{font-size:23px;margin:0 0 5px;text-align:center}
+.koala-paint-options button{display:flex;align-items:center;justify-content:center;gap:12px;min-height:70px;padding:10px}.koala-paint-options strong{font-size:38px}.koala-paint-options span{font-size:21px}
+@keyframes koala-color-in{from{filter:grayscale(1);opacity:.7}to{filter:grayscale(0);opacity:1}}
+/* A large landscape phone; question, answer and keyboard each have their own space. */
+.koala-phone-game .fest-action-area{inset:0 110px 0 110px}
+.koala-messenger{height:100%;box-sizing:border-box;display:grid;grid-template-rows:52px minmax(100px,1fr) 34px 57px 22px;gap:7px;border:9px solid #548f79;border-radius:35px;padding:10px 20px 8px;background:linear-gradient(145deg,#f1fff3,#e5f2ed);box-shadow:0 8px #315d50,0 15px 25px #263e3e40}
+.koala-chat-top{display:flex;gap:10px;align-items:center;border-bottom:2px solid #afd1b9;padding-bottom:6px}.koala-chat-top>img{width:46px;height:46px;object-fit:contain;border-radius:50%;background:#fff9df;border:2px solid #d5b15c}.koala-chat-top strong{font-size:21px;text-transform:capitalize}.koala-chat-top small{display:block;font-size:13px;color:#558569}.koala-chat-top>span{color:#72b436;margin-left:auto}
+.koala-chat-messages{display:flex;flex-direction:column;justify-content:space-around;gap:6px;min-height:0}.koala-chat-incoming,.koala-chat-outgoing{position:relative;box-sizing:border-box;padding:8px 15px;border-radius:20px;min-width:65%;max-width:92%;box-shadow:0 3px #3b6e4520}
+.koala-chat-incoming{align-self:flex-start;background:#fffbe8;border:2px solid #e2cf94;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.koala-chat-incoming>small{font-size:13px;width:100%;text-transform:capitalize;line-height:1}.koala-chat-incoming .cr-han{font-size:31px!important}.koala-chat-incoming>.fest-audio{font-size:17px;min-height:34px;padding:5px 10px;margin-left:auto;border-radius:15px}.koala-chat-incoming>.revision-pinyin{display:none}
+.koala-chat-outgoing{align-self:flex-end;background:#d2efad;border:2px solid #a9ca77}.koala-chat-outgoing>small{display:block;font-size:13px;color:#487036}.koala-chat-outgoing>div{font-size:34px;line-height:1.2;min-height:41px}.koala-chat-outgoing.sent{animation:koala-message-send .5s ease-out}
+.koala-chat-help{font-size:20px;font-weight:750;text-align:center;line-height:1.2;align-self:center}.koala-chat-keyboard{display:flex;gap:9px;justify-content:center}.koala-chat-keyboard>button{font-size:29px;padding:6px 16px;min-width:64px;min-height:50px;border-radius:12px}.koala-chat-keyboard>button:disabled{opacity:.45}.koala-chat-footer{font-size:15px;text-align:center;line-height:1.2}
+@keyframes koala-message-send{from{transform:translateY(12px);opacity:.4}to{transform:translateY(0);opacity:1}}
+.lg-game:has(.koala-painter-game) .fest-result-banner,.lg-game:has(.koala-phone-game) .fest-result-banner{top:0;left:220px;right:15px;padding:9px 16px;min-height:0}
+.lg-game:has(.koala-painter-game) .fest-result-banner p,.lg-game:has(.koala-phone-game) .fest-result-banner p{margin:3px;font-size:18px}
+.koala-family-intro{bottom:110px;grid-template-rows:minmax(0,1fr)}
+.koala-family-intro>article,.koala-family-gallery,.koala-family-gallery button{min-height:0}
+.koala-family-gallery{height:100%}.koala-family-gallery img{flex:1;height:0;min-height:0;width:100%}
+.koala-family-intro article{padding:20px}.koala-family-intro p{font-size:19px}.koala-intro-kiki{height:115px;min-height:0}
+.koala-painter{grid-template-columns:minmax(0,1fr) 310px;grid-template-rows:minmax(0,1fr);gap:10px}
+.koala-easel{width:auto;height:100%;min-height:0;aspect-ratio:1.5;max-width:100%;justify-self:center}
+.koala-paint-options{min-height:0;gap:10px;padding:16px}.koala-paint-options button{height:64px;min-height:0;box-sizing:border-box}
+.koala-chat-messages{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:16px}
+.koala-chat-incoming,.koala-chat-outgoing{width:100%;min-width:0;max-width:100%;align-self:center;padding:8px 12px}
+.koala-chat-incoming .cr-han{font-size:28px!important}.koala-chat-incoming>.fest-audio{margin-left:0;font-size:15px;padding:4px 10px;min-height:28px}
+.koala-chat-outgoing>div{font-size:31px}.koala-chat-help{font-size:19px}

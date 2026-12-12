@@ -1,0 +1,75 @@
+/* Readable word cards, complete picture vignettes and Panda's familiar crossing. */
+.large-word-cards .assembly-word-place .cr-han{font-size:54px!important;line-height:1.15;overflow-wrap:normal;white-space:nowrap}
+.large-word-cards .assembly-word-place>span{max-width:100%}
+.lg-game:has(.large-word-cards) .situated-word-pool .cr-han{font-size:48px!important;line-height:1.2;white-space:nowrap}
+.lg-game:has(.large-word-cards) .situated-word-pool button{min-width:96px;padding:10px 17px}
+.lg-game:has(.large-word-cards) .situated-word-pool{left:215px;gap:13px}
+.kind-missing .adv-display-case{height:210px;box-sizing:border-box;gap:16px;padding:15px;overflow:visible}
+.kind-missing .adv-display-item{padding:10px;box-sizing:border-box;min-width:0;min-height:0;overflow:visible}
+.kind-missing .adv-display-item .meaning-scene{margin:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;min-height:0;gap:6px}
+.kind-missing .adv-display-item .meaning-art{display:flex;align-items:center;justify-content:center;position:relative;width:100%;height:132px;max-height:132px;flex:1 1 132px;min-height:0;gap:6px;overflow:visible}
+.kind-missing .adv-display-item .meaning-art img{object-fit:contain;max-height:100%;max-width:100%;min-width:0}
+.kind-missing .adv-display-item figcaption{flex:0 0 auto;font-size:15px;line-height:1.2;max-width:100%;text-align:center}
+.lg-game:has(.panda-stones) .lg-title,.lg-game:has(.panda-stones) .lg-round-prompt,.fest-play:has(.panda-stones)>.fest-host{display:none}
+.lg-game:has(.panda-stones) .fest-play{inset:5px 0 100px}
+.fest-play:has(.panda-stones) .fest-action-area{inset:0 5px}
+.panda-stones{position:relative;height:100%;border:5px solid #fae4a4;border-radius:35px;overflow:hidden;background:linear-gradient(#beeb96 0 20%,#64cecb 21%,#43b6c5 82%,#9fd779 83%);box-shadow:0 8px #69935155}
+.panda-river-water{position:absolute;inset:20% 10%;background:repeating-linear-gradient(173deg,transparent 0 30px,#c9fff63d 32px 34px,transparent 36px 62px);animation:panda-river-flow 8s linear infinite}
+.panda-river-bank{position:absolute;top:37%;bottom:0;width:18%;background:linear-gradient(#a7dc59,#68a846 13%,#a0ba5e 15%,#ceba74);border:6px solid #b6df6d;border-radius:50%;box-shadow:0 7px #577e5155}
+.panda-river-bank.start{left:-9%}.panda-river-bank.finish{right:-8%}
+.panda-stroke-clue{position:absolute;top:12px;left:20%;right:20%;background:#fff9e3;border:2px solid #ecd48e;border-radius:20px;text-align:center;padding:10px 18px;z-index:4}
+.panda-stroke-clue small{display:block;font-size:12px;font-weight:900;letter-spacing:1px;color:#c8498c}.panda-stroke-clue strong{font-size:24px;line-height:1.2}
+.panda-jump-progress{position:absolute;top:15px;right:15px;border-radius:16px;background:#fff9e3;padding:10px;font-size:16px;font-weight:850;z-index:4}
+.fest-play .panda-stepping-stone{position:absolute!important;width:145px;height:95px;transform:translate(-50%,-5%);border:4px solid #b2b77d;border-bottom:10px solid #737d62;border-radius:49% 42% 44% 38%;background:linear-gradient(145deg,#f3efd3,#b5bb8d);box-shadow:0 8px 0 #218f9e55;padding:9px 12px;z-index:2}
+.panda-stepping-stone svg{width:100%;height:100%;max-height:60px}.panda-stepping-stone>span{display:block;height:100%;pointer-events:none}
+.fest-play .panda-stepping-stone:disabled{opacity:1}.fest-play .panda-stepping-stone.landed{border-color:#d7eb8b;background:linear-gradient(#fcf3c3,#c9d3a0)}
+.panda-river-actor{position:absolute;transform:translate(-50%,-100%);width:110px;height:150px;object-fit:contain;object-position:center bottom;z-index:5;filter:drop-shadow(0 5px 3px #275d5355)}
+.panda-river-fox{position:absolute;right:0;bottom:32%;height:145px;width:105px;object-fit:contain;z-index:3}
+.panda-stones-note{position:absolute;bottom:12px;left:20%;right:13%;margin:0;padding:9px 15px;border-radius:16px;background:#fff9e3ed;font-size:18px;text-align:center;font-weight:800}
+.lg-game:has(.panda-stones) .fest-result-banner{top:10px;left:20%;right:20%;padding:10px 20px;min-height:0}.lg-game:has(.panda-stones) .fest-result-banner strong{font-size:20px}.lg-game:has(.panda-stones) .fest-result-banner p{font-size:16px;margin:3px}
+@keyframes panda-river-flow{to{background-position:150px 50px}}
+@media(prefers-reduced-motion:reduce){.panda-river-water{animation:none}}
+.fest-tuner.large-wheel .syllable-wheel{width:330px;height:330px}
+.fest-tuner.large-wheel .wheel-spoke{transform:translate(-50%,-50%) rotate(var(--spoke)) translateY(-76px);width:105px;height:66px}
+.fest-tuner.large-wheel .wheel-spoke .cr-han{font-size:37px}
+.neutral-wheel .wheel-spoke>span{background:transparent;border-color:transparent;box-shadow:none}
+.wheel-question{display:block;font-size:53px;margin:10px;color:#b35188}
+.mission-object.mission-wheel{width:430px!important;height:430px!important;max-width:none!important}
+.mission-object.mission-wheel>img{width:100%;height:100%;max-height:none;object-fit:contain}
+.has-combination-safe .fest-action-area{inset:0 10px 0 180px}
+.combination-safe{display:grid;grid-template-columns:1.2fr 1fr;gap:25px;height:100%;max-height:360px;align-items:center}
+.vault-body{height:330px;position:relative;padding:15px;border:8px solid #dcb64e;border-radius:25px;background:linear-gradient(130deg,#147677,#065353);box-shadow:8px 10px #684e28, inset 0 0 0 5px #6ac9bb;perspective:900px}
+.vault-inside{position:absolute;inset:22px;background:#244d39;border-radius:16px;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#fff3a0;box-shadow:inset 0 8px 25px #14271f}
+.vault-inside>span{font-size:120px;color:#fff7d9}.vault-inside>b{font-size:24px}
+.vault-door{position:absolute;inset:12px;border:7px ridge #f4cc65;border-radius:20px;background:linear-gradient(120deg,#72c9af,#248d80 60%,#176c67);box-shadow:inset 0 0 0 4px #fff1a566, 4px 5px #284e43;transform-origin:left center;transition:transform 1s ease-in-out;backface-visibility:hidden}
+.vault-name{font-size:16px;font-weight:900;letter-spacing:3px;color:#fff7bd;text-align:center;margin:18px}
+.vault-code{display:flex;justify-content:center;gap:8px;padding:10px;margin:0 30px;background:#143c35;border:4px ridge #f0cf7a;border-radius:12px}
+.vault-code>span{display:grid;place-items:center;min-width:55px;height:55px;border-radius:5px;background:#e9f0cf;font-weight:900;font-size:33px;color:#274c37}.vault-code .cr-han{font-size:28px!important}
+.vault-dial{position:relative;width:90px;height:90px;margin:20px auto;border:9px ridge #ffe08a;border-radius:50%;background:repeating-conic-gradient(#a66d25 0 3deg,#fbe898 3deg 15deg);box-shadow:4px 5px #285548;display:grid;place-items:center}
+.vault-dial i{position:absolute;inset:12px;background:linear-gradient(145deg,#fff7c4,#d49c37);border:3px solid #f6d579;border-radius:50%}.vault-dial b{z-index:1;font-size:38px;color:#846025}
+.vault-hinge{position:absolute;left:-20px;width:25px;height:50px;border:3px solid #e4b64e;border-radius:5px;background:linear-gradient(90deg,#a9863e,#fff4b8,#b8913e)}.vault-hinge.top{top:35px}.vault-hinge.bottom{bottom:35px}
+.vault-bolts{position:absolute;right:-20px;top:50px;bottom:50px;display:flex;flex-direction:column;justify-content:space-between}.vault-bolts i{width:23px;height:17px;background:#e7cd7e;border:2px solid #947340}
+.unlocked .vault-door{transform:rotateY(-108deg)}.unlocked .vault-bolts{display:none}
+.vault-console{padding:20px;background:#fff8df;border:3px solid #e8c46b;border-radius:25px;text-align:center}.vault-console p{font-weight:850;font-size:22px;margin:17px 0}.vault-console small{display:block;font-size:14px;margin-top:16px}
+.vault-keypad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.fest-play .vault-keypad button{padding:12px 6px;border-radius:12px;background:linear-gradient(#fff6c9,#f5cb69);min-height:60px}.vault-keypad .cr-han{font-size:28px!important}
+.panda-fell .panda-river-actor{animation:river-fall .7s ease-in forwards}.river-splash{position:absolute;z-index:6;transform:translate(-50%,-25%);font-size:75px;animation:river-splash .9s ease-out both}
+@keyframes river-fall{to{transform:translate(-50%,-10%) rotate(20deg) scale(.75);opacity:.15}}
+@keyframes river-splash{0%{opacity:0;scale:.3}50%{opacity:1;scale:1.4}100%{opacity:1;scale:1}}
+@media(prefers-reduced-motion:reduce){.vault-door{transition:none}.panda-fell .panda-river-actor{animation:none;opacity:.3}.river-splash{animation:none}}
+
+.lg-game:has(.large-wheel) .lg-round-prompt{display:flex;align-items:center;justify-content:center;gap:15px;padding:12px 25px;font-size:18px}
+.fest-play.large-wheel{top:100px}
+.kind-missing .identity-roles-scene{width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;min-width:0;min-height:0}
+.kind-missing .identity-roles-scene>img{height:100%;max-height:100%;width:100%;object-fit:contain}
+.kind-missing .identity-role-labels{display:none}
+.kind-missing .meaning-speaker b,.kind-missing .meaning-many b,.kind-missing .meaning-one b{display:none}
+
+/* Keep the complete meaning illustration inside the writing card, including its captions. */
+.course-screen[data-kind="c-write"] .cr-writing-label .adv-writing-image{flex:0 0 112px;height:112px!important;min-height:112px}
+.course-screen[data-kind="c-write"] .cr-writing-label .adv-writing-image .meaning-art{height:112px!important;max-height:112px!important}
+.cr-writing-label .adv-writing-image .negation-scene{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;box-sizing:border-box;padding:6px 0}
+.cr-writing-label .adv-writing-image .negation-scene>div{height:100%;max-width:100%;min-width:0;gap:4px}
+.cr-writing-label .adv-writing-image .negation-scene img{height:60px!important;max-height:60px!important;flex:0 0 60px}
+.cr-writing-label .adv-writing-image .negation-claim strong{font-size:28px;line-height:1.1}
+.cr-writing-label .adv-writing-image .negation-claim span{font-size:14px;line-height:1.2}
+.cr-writing-label .adv-writing-image .negation-scene b{font-size:12px;line-height:1.2;text-align:center;white-space:normal}

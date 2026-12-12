@@ -1,0 +1,1 @@
+#boot button{padding:14px 24px;border-radius:18px;border:2px solid #aac94c;background:#e0f6a4;font:700 22px system-ui;color:#31552b}#boot p{max-width:80vw;text-align:center}#boot:has(button){flex-direction:column;gap:20px}

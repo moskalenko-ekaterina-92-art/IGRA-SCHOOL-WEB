@@ -1,0 +1,28 @@
+import {sceneArt} from './scene-quest-art.js';
+export function shopTeaching(t,terms,esc,listen){
+ if(!t.shopModel)return null;
+ const art=id=>sceneArt(id,esc),word=id=>`<strong lang="zh">${esc(terms[id]?.hanzi||'')}</strong><span class="sq-pinyin">${esc(terms[id]?.pinyin||'')}</span><span class="sq-translation">${esc(terms[id]?.ru||'')}</span>`;
+ const pair=(id,object,note)=>`<article><div class="shop-teach-art">${art(object)}</div><div>${word(id)}${listen(id)}<p>${note}</p></div></article>`;
+ let body='',intro=t.text,title=t.title||t.sceneTitle;
+ if(t.shopModel==='teacherBoard')body=`<div class="shop-teacher-board"><img class="shop-teacher" src="/IGRA-SCHOOL-WEB/lesson08/squirrel.webp" alt="Белочка-учительница"><div class="shop-blackboard"><h3>Число + счётное слово + предмет</h3><div>${[['本','běn','book','Книги и тетради','一本书','yì běn shū'],['支','zhī','pen','Ручки и карандаши','一支笔','yì zhī bǐ'],['张','zhāng','paper','Листы и фотографии','一张纸','yì zhāng zhǐ'],['个','gè','phone','Телефон и флешка','一个手机','yí ge shǒujī']].map(([h,p,id,rule,ex,py])=>`<article><b lang="zh">${h}</b><span>${p}</span><div>${art(id)}</div><strong>${rule}</strong><em lang="zh">${ex}</em><small>${py}</small></article>`).join('')}</div></div></div>`;
+ if(t.shopModel==='watchCounter')body=`<div class="shop-watch-counter">${art('smartwatch')}<div><strong lang="zh">一块智能手表</strong><span>yí kuài zhìnéng shǒubiǎo</span><p>одни умные часы</p><b>块 kuài — счётное слово для наручных часов.</b>${listen('want-smartwatch')}</div></div>`;
+ if(t.shopModel==='phones')body=`<div class="shop-teach-pair">${pair('telephone','telephone','Трубка и база. Этот телефон остаётся дома.')}${pair('phone','phone','Экран в ладони. Этот телефон берут с собой.')}</div><p class="shop-teach-note">电话 diànhuà — «телефон» вообще. 手机 shǒujī — именно мобильный телефон.</p>`;
+ if(t.shopModel==='two')body=`<div class="shop-two-banner">${word('twoItems')}${listen('twoItems')}</div><div class="shop-count-examples">${[['book','本','běn','две книги'],['pen','支','zhī','две ручки'],['paper','张','zhāng','два листа']].map(([id,h,p,ru])=>`<article><div>${art(id)}${art(id)}</div><strong lang="zh"><em>两</em>${h}${terms[id].hanzi}</strong><span>liǎng ${p} ${terms[id].pinyin}</span><small>${ru}</small></article>`).join('')}</div><p class="shop-teach-note">Число 2 само по себе — 二 èr. А две вещи: <b>两 + счётное слово + предмет</b>.</p>`;
+ if(t.shopModel==='classifiers')body=`<div class="shop-classifiers">${[
+  ['本','běn','Книги и тетради','book','exercisebook','两本书','liǎng běn shū','две книги','buy-6'],
+  ['支','zhī','Ручки и карандаши','pen','pencil','两支笔','liǎng zhī bǐ','две ручки','buy-9'],
+  ['张','zhāng','Плоские вещи','paper','photo','两张纸','liǎng zhāng zhǐ','два листа бумаги','buy-10'],
+  ['个','gè','Например, телефоны','phone','phone','一个手机','yí ge shǒujī','один мобильный телефон','item']
+ ].map(([h,p,rule,a,b,example,py,ru,audio])=>`<article><div class="shop-counter-name"><strong lang="zh">${h}</strong><span>${p}</span></div><h3>${rule}</h3><div class="shop-counter-examples">${art(a)}${a===b?'':art(b)}</div><b lang="zh">${example}</b><span>${py}</span><small>${ru}</small>${listen(audio)}</article>`).join('')}</div><p class="shop-teach-note">Число → <b>счётное слово</b> → предмет. 个 не заменяет все слова: для книг выбираем 本, для ручек — 支, для листов — 张.</p>`;
+ if(t.shopModel==='distance')body=shopDistance(art,`<div class="shop-distance-model-word"><b lang="zh">这本书</b><span>zhè běn shū · эта книга</span>${listen('near-book')}</div>`,`<div class="shop-distance-model-word"><b lang="zh">那本书</b><span>nà běn shū · та книга</span>${listen('far-book')}</div>`,'book');
+ if(t.shopModel==='have')body=`<div class="shop-have-model-question">${word('shop-have-phone-q')}${listen('shop-have-phone-q')}</div><div class="shop-have-model-pair"><article><div class="shop-open-inventory">${art('rabbit')}${art('phone')}</div>${word('shop-have-phone-a')}${listen('shop-have-phone-a')}<b>Телефон есть → 有</b></article><article><div class="shop-open-inventory">${art('panda')}<div class="shop-empty-place">Пусто</div></div>${word('shop-have-phone-no')}${listen('shop-have-phone-no')}<b>Телефона нет → 没有</b></article></div>`;
+ if(t.shopModel==='prices'){
+  const ids=t.model||[];intro='На бирке написана цена. Нажми на запись, послушай и сравни китайское число с цифрами.';
+  body=`<div class="shop-teach-priceboard">${ids.map((id,i)=>`<article><div class="shop-real-tag"><small>ЦЕНА · 元</small>${word(id)}${listen(id)}</div><div class="shop-mini-product">${art(['book','pen','tablet','headphones','notebook'][i%5])}</div></article>`).join('')}</div>`;
+ }
+ return `<section class="shop-teaching shop-teaching-${t.shopModel}"><h2>${esc(title)}</h2><p class="shop-teach-intro">${esc(intro)}</p>${body}</section><div class="adv-controls"><button class="primary" data-do="c-next">Далее</button></div>`;
+}
+export function shopDistance(art,near,far,item){
+ const cabinet=cls=>`<img class="shop-distance-cabinet ${cls}" src="/IGRA-SCHOOL-WEB/lesson08/shop-cabinet-v3.png.webp" alt="Шкаф с полками">`;
+ return `<div class="shop-distance-world"><div class="shop-distance-floor"></div><div class="shop-distance-person">${art('rabbit')}<b>Я говорю отсюда</b></div><div class="shop-distance-near">${cabinet('near')}${near}<span class="shop-cabinet-item">${art(item)}</span><small>Рядом со мной</small></div><div class="shop-distance-middle">${cabinet('middle')}</div><div class="shop-distance-far">${cabinet('far')}${far}<span class="shop-cabinet-item">${art(item)}</span><small>Далеко от меня</small></div></div>`;
+}

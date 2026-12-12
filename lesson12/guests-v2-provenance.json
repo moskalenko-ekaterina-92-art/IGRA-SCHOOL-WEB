@@ -1,0 +1,276 @@
+{
+  "created_at": "2026-12-06",
+  "task": "IGRA Lesson 12 international animal guests",
+  "tool_mode": "built-in image_gen: generate, transparent background cleanup, then transparent canvas padding edit; transparent_background true on every call",
+  "reference_images_inspected": [
+    "D:/IGRA-private-review-dec1/assets/lesson12/hero.png",
+    "D:/IGRA-private-review-dec1/assets/lesson11/teacher-board-v2.png"
+  ],
+  "reference_use": "Visually inspected for IGRA style; first-generation prompts described the style and did not pass reference files.",
+  "assets": [
+    {
+      "key": "china",
+      "final_path": "D:/IGRA-private-review-dec1/assets/lesson12/guest-china-v2.png",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-49d1c6f8-c2ed-4f97-adce-c911987681dd.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "intent": "generate",
+        "prompt": "Use case: illustration-story.\nAsset type: a single isolated character PNG for IGRA children's interactive lesson 12.\nStyle/medium: polished, richly textured, colorful 3D storybook character art. Match the visible IGRA reference style: expressive oversized glossy eyes, appealing rounded proportions, fine individually rendered soft fur, rich fabric weaving and embroidery, warm dimensional lighting, tidy realistic stitching and tasteful gold detailing. Very friendly school-age anthropomorphic animal, gentle cheerful smile, never an adult caricature.\nComposition: one character only, complete standing full body, both feet visible, entire head, hands, ears and tail visible. Centered, eye-level front three-quarter pose, a small welcoming wave. Square canvas with at least 8 percent clear margin around the complete silhouette. Clean compact silhouette suitable for an educational webpage character card.\nBackground: truly transparent RGBA background, isolated cutout. No environment, floor, cast shadow, pedestal, frame or decorative floating objects.\nConstraints: no text, letters, numbers, logo, watermark, flag or baked-in country icon. No extra character. National clothing is respectful and friendly; do not change facial features to caricature a nationality. Preserve true alpha transparency around all edges and inside silhouette gaps.\nSubject: a cuddly black-and-white panda cub visiting from China. Dress the panda in a beautifully fitted bright red traditional Chinese-inspired jacket, with a modest standing collar, delicate tasteful gold piping and Chinese knot closures. Soft dark trousers and small rounded black shoes. Clothing must remain readable at small size. Black round ears, softly fluffy white cheeks, warm bright eyes and an open friendly expression.",
+        "transparent_background": true,
+        "source_output": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-e51e83e0-8243-4655-ab1e-0319c57a1e36.png"
+      },
+      "correction": {
+        "tool": "image_gen.imagegen",
+        "intent": "background-extraction",
+        "prompt": "Use case: background-extraction.\nEdit target: the provided china character image.\nMake one production cutout correction: preserve this exact character, face, expression, pose, fur texture, clothing, colors, and all clothing details, but cleanly isolate it with REAL alpha transparency and ample transparent padding. Remove absolutely all pale white-gray cloudy glow, haze, background wash, colored fringe, stray pixels and drop shadow from outside the character. Do not erase white fur or light fabric belonging to the animal.\nThe COMPLETE character must occupy only the central 72 percent of the image height: add at least 14 percent completely empty transparent canvas above the highest ear or hat and below the lowest shoe. Also leave at least 10 percent transparent side margins. Show the entire ears and both shoes with room to spare. Output a centered square PNG. All background pixels must have alpha zero; preserve soft clean fur only at the silhouette edge. Never fill the background white or black or with a checkerboard. Keep the character solid and opaque. No text, flags, floor, shadow, frame, or new elements.",
+        "referenced_image_paths": [
+          "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-e51e83e0-8243-4655-ab1e-0319c57a1e36.png"
+        ],
+        "transparent_background": true
+      },
+      "validation": {
+        "visual": "Friendly full-body school-age animal; costume matches brief; feet, ears, and tail complete; no text or flags; clean transparent cutout after correction.",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_bbox": [
+          81,
+          33,
+          1182,
+          1230
+        ],
+        "solid_alpha_bbox": [
+          431,
+          290,
+          874,
+          984
+        ],
+        "transparent_pixel_fraction": 0.8719,
+        "visible_margin_fraction": [
+          0.3437,
+          0.2313,
+          0.303,
+          0.2153
+        ],
+        "bytes": 502203,
+        "eight_percent_visible_margin_pass": true,
+        "alpha8_bbox": [
+          430,
+          289,
+          875,
+          987
+        ],
+        "residual_note": "ImageGen output retains negligible alpha 1-7 speckles beyond visible silhouette; no visible cloudy background. Visible artwork has at least 21 percent vertical margin."
+      },
+      "padding_correction": {
+        "tool": "image_gen.imagegen",
+        "intent": "precise-object-edit",
+        "prompt": "Use case: precise-object-edit.\nEdit this exact transparent character PNG ONLY to add much more empty transparent canvas around it. Keep the entire character design, all facial features, expression, pose, clothing, textures and proportions absolutely unchanged. Uniformly shrink the complete character by 25 percent relative to the supplied canvas and center it. The entire silhouette from the highest ear or hat to the lowest shoe must fit in the central 60 percent of canvas height, leaving about 20 percent fully empty transparent top margin and 20 percent fully empty transparent bottom margin. The character should look noticeably smaller within the square image than in the input. Do not crop anything, do not move feet separately, do not zoom in. One full body character with both feet clearly visible. Maintain a fully opaque character and REAL transparent RGBA background with alpha zero for all pixels outside the silhouette. Remove invisible background stray pixels. No halo, floor, shadow, new content, text or frame.",
+        "referenced_image_paths": [
+          "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-88a1a0dd-28a5-4aba-8426-9adbcaf8e91b.png"
+        ],
+        "transparent_background": true
+      }
+    },
+    {
+      "key": "russia",
+      "final_path": "D:/IGRA-private-review-dec1/assets/lesson12/guest-russia-v2.png",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-8ea8a823-a162-4a74-9779-a5f1e03c1c19.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "intent": "generate",
+        "prompt": "Use case: illustration-story.\nAsset type: a single isolated character PNG for IGRA children's interactive lesson 12.\nStyle/medium: polished, richly textured, colorful 3D storybook character art. Match the visible IGRA reference style: expressive oversized glossy eyes, appealing rounded proportions, fine individually rendered soft fur, rich fabric weaving and embroidery, warm dimensional lighting, tidy realistic stitching and tasteful gold detailing. Very friendly school-age anthropomorphic animal, gentle cheerful smile, never an adult caricature.\nComposition: one character only, complete standing full body, both feet visible, entire head, hands, ears and tail visible. Centered, eye-level front three-quarter pose, a small welcoming wave. Square canvas with at least 8 percent clear margin around the complete silhouette. Clean compact silhouette suitable for an educational webpage character card.\nBackground: truly transparent RGBA background, isolated cutout. No environment, floor, cast shadow, pedestal, frame or decorative floating objects.\nConstraints: no text, letters, numbers, logo, watermark, flag or baked-in country icon. No extra character. National clothing is respectful and friendly; do not change facial features to caricature a nationality. Preserve true alpha transparency around all edges and inside silhouette gaps.\nSubject: a warm chestnut-brown bear cub visiting from Russia. Dress the bear in a cream-white traditional shirt with tasteful red geometric embroidered cuffs, collar and front trim, a vivid blue fabric sash at the waist, dark navy trousers and small soft brown boots. Rich brown fur with a lighter muzzle, round ears, warm bright eyes and an open friendly expression. Embroidery must look crafted and restrained.",
+        "transparent_background": true,
+        "source_output": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-4aefa2cc-1608-40cc-bcd2-c126fcd29bdd.png"
+      },
+      "correction": {
+        "tool": "image_gen.imagegen",
+        "intent": "background-extraction",
+        "prompt": "Use case: background-extraction.\nEdit target: the provided russia character image.\nMake one production cutout correction: preserve this exact character, face, expression, pose, fur texture, clothing, colors, and all clothing details, but cleanly isolate it with REAL alpha transparency and ample transparent padding. Remove absolutely all pale white-gray cloudy glow, haze, background wash, colored fringe, stray pixels and drop shadow from outside the character. Do not erase white fur or light fabric belonging to the animal.\nThe COMPLETE character must occupy only the central 72 percent of the image height: add at least 14 percent completely empty transparent canvas above the highest ear or hat and below the lowest shoe. Also leave at least 10 percent transparent side margins. Show the entire ears and both shoes with room to spare. Output a centered square PNG. All background pixels must have alpha zero; preserve soft clean fur only at the silhouette edge. Never fill the background white or black or with a checkerboard. Keep the character solid and opaque. No text, flags, floor, shadow, frame, or new elements.",
+        "referenced_image_paths": [
+          "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-4aefa2cc-1608-40cc-bcd2-c126fcd29bdd.png"
+        ],
+        "transparent_background": true
+      },
+      "validation": {
+        "visual": "Friendly full-body school-age animal; costume matches brief; feet, ears, and tail complete; no text or flags; clean transparent cutout after correction.",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_bbox": [
+          0,
+          87,
+          1232,
+          1230
+        ],
+        "solid_alpha_bbox": [
+          403,
+          276,
+          817,
+          986
+        ],
+        "transparent_pixel_fraction": 0.8743,
+        "visible_margin_fraction": [
+          0.3214,
+          0.2201,
+          0.3485,
+          0.2137
+        ],
+        "bytes": 535271,
+        "eight_percent_visible_margin_pass": true,
+        "alpha8_bbox": [
+          402,
+          274,
+          818,
+          987
+        ],
+        "residual_note": "ImageGen output retains negligible alpha 1-7 speckles beyond visible silhouette; no visible cloudy background. Visible artwork has at least 21 percent vertical margin."
+      },
+      "padding_correction": {
+        "tool": "image_gen.imagegen",
+        "intent": "precise-object-edit",
+        "prompt": "Use case: precise-object-edit.\nEdit this exact transparent character PNG ONLY to add much more empty transparent canvas around it. Keep the entire character design, all facial features, expression, pose, clothing, textures and proportions absolutely unchanged. Uniformly shrink the complete character by 25 percent relative to the supplied canvas and center it. The entire silhouette from the highest ear or hat to the lowest shoe must fit in the central 60 percent of canvas height, leaving about 20 percent fully empty transparent top margin and 20 percent fully empty transparent bottom margin. The character should look noticeably smaller within the square image than in the input. Do not crop anything, do not move feet separately, do not zoom in. One full body character with both feet clearly visible. Maintain a fully opaque character and REAL transparent RGBA background with alpha zero for all pixels outside the silhouette. Remove invisible background stray pixels. No halo, floor, shadow, new content, text or frame.",
+        "referenced_image_paths": [
+          "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-6a583919-a7cd-4c25-86b0-a4fef0e206d3.png"
+        ],
+        "transparent_background": true
+      }
+    },
+    {
+      "key": "france",
+      "final_path": "D:/IGRA-private-review-dec1/assets/lesson12/guest-france-v2.png",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-fcfb189c-c1b4-4cca-a2c2-f35842e88c3f.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "intent": "generate",
+        "prompt": "Use case: illustration-story.\nAsset type: a single isolated character PNG for IGRA children's interactive lesson 12.\nStyle/medium: polished, richly textured, colorful 3D storybook character art. Match the visible IGRA reference style: expressive oversized glossy eyes, appealing rounded proportions, fine individually rendered soft fur, rich fabric weaving and embroidery, warm dimensional lighting, tidy realistic stitching and tasteful gold detailing. Very friendly school-age anthropomorphic animal, gentle cheerful smile, never an adult caricature.\nComposition: one character only, complete standing full body, both feet visible, entire head, hands, ears and tail visible. Centered, eye-level front three-quarter pose, a small welcoming wave. Square canvas with at least 8 percent clear margin around the complete silhouette. Clean compact silhouette suitable for an educational webpage character card.\nBackground: truly transparent RGBA background, isolated cutout. No environment, floor, cast shadow, pedestal, frame or decorative floating objects.\nConstraints: no text, letters, numbers, logo, watermark, flag or baked-in country icon. No extra character. National clothing is respectful and friendly; do not change facial features to caricature a nationality. Preserve true alpha transparency around all edges and inside silhouette gaps.\nSubject: a friendly orange fox cub visiting from France. Dress the fox in a soft blue beret, elegant vivid red scarf and a cream-and-navy horizontally striped shirt, neat dark blue shorts and small brown shoes. Fluffy orange fur, white muzzle and chest, a beautiful fluffy white-tipped tail visibly curled beside the body, pointed ears completely visible, warm bright eyes and an open friendly expression. Tasteful small gold scarf clasp.",
+        "transparent_background": true,
+        "source_output": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-5e3615c0-009c-46e0-b315-07921f2dfc6e.png"
+      },
+      "correction": {
+        "tool": "image_gen.imagegen",
+        "intent": "background-extraction",
+        "prompt": "Use case: background-extraction.\nEdit target: the provided france character image.\nMake one production cutout correction: preserve this exact character, face, expression, pose, fur texture, clothing, colors, and all clothing details, but cleanly isolate it with REAL alpha transparency and ample transparent padding. Remove absolutely all pale white-gray cloudy glow, haze, background wash, colored fringe, stray pixels and drop shadow from outside the character. Do not erase white fur or light fabric belonging to the animal.\nThe COMPLETE character must occupy only the central 72 percent of the image height: add at least 14 percent completely empty transparent canvas above the highest ear or hat and below the lowest shoe. Also leave at least 10 percent transparent side margins. Show the entire ears and both shoes with room to spare. Output a centered square PNG. All background pixels must have alpha zero; preserve soft clean fur only at the silhouette edge. Never fill the background white or black or with a checkerboard. Keep the character solid and opaque. No text, flags, floor, shadow, frame, or new elements.",
+        "referenced_image_paths": [
+          "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-5e3615c0-009c-46e0-b315-07921f2dfc6e.png"
+        ],
+        "transparent_background": true
+      },
+      "validation": {
+        "visual": "Friendly full-body school-age animal; costume matches brief; feet, ears, and tail complete; no text or flags; clean transparent cutout after correction.",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_bbox": [
+          0,
+          25,
+          1184,
+          1236
+        ],
+        "solid_alpha_bbox": [
+          403,
+          315,
+          846,
+          971
+        ],
+        "transparent_pixel_fraction": 0.8788,
+        "visible_margin_fraction": [
+          0.3214,
+          0.2512,
+          0.3254,
+          0.2257
+        ],
+        "bytes": 480221,
+        "eight_percent_visible_margin_pass": true,
+        "alpha8_bbox": [
+          401,
+          314,
+          846,
+          972
+        ],
+        "residual_note": "ImageGen output retains negligible alpha 1-7 speckles beyond visible silhouette; no visible cloudy background. Visible artwork has at least 21 percent vertical margin."
+      },
+      "padding_correction": {
+        "tool": "image_gen.imagegen",
+        "intent": "precise-object-edit",
+        "prompt": "Use case: precise-object-edit.\nEdit this exact transparent character PNG ONLY to add much more empty transparent canvas around it. Keep the entire character design, all facial features, expression, pose, clothing, textures and proportions absolutely unchanged. Uniformly shrink the complete character by 25 percent relative to the supplied canvas and center it. The entire silhouette from the highest ear or hat to the lowest shoe must fit in the central 60 percent of canvas height, leaving about 20 percent fully empty transparent top margin and 20 percent fully empty transparent bottom margin. The character should look noticeably smaller within the square image than in the input. Do not crop anything, do not move feet separately, do not zoom in. One full body character with both feet clearly visible. Maintain a fully opaque character and REAL transparent RGBA background with alpha zero for all pixels outside the silhouette. Remove invisible background stray pixels. No halo, floor, shadow, new content, text or frame.",
+        "referenced_image_paths": [
+          "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-e58c8f56-2704-4f3d-97f6-cad305283ee5.png"
+        ],
+        "transparent_background": true
+      }
+    },
+    {
+      "key": "britain",
+      "final_path": "D:/IGRA-private-review-dec1/assets/lesson12/guest-britain-v2.png",
+      "source_path": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-9f257ef3-2fa5-4a23-98d0-77eef776cd2d.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "intent": "generate",
+        "prompt": "Use case: illustration-story.\nAsset type: a single isolated character PNG for IGRA children's interactive lesson 12.\nStyle/medium: polished, richly textured, colorful 3D storybook character art. Match the visible IGRA reference style: expressive oversized glossy eyes, appealing rounded proportions, fine individually rendered soft fur, rich fabric weaving and embroidery, warm dimensional lighting, tidy realistic stitching and tasteful gold detailing. Very friendly school-age anthropomorphic animal, gentle cheerful smile, never an adult caricature.\nComposition: one character only, complete standing full body, both feet visible, entire head, hands, ears and tail visible. Centered, eye-level front three-quarter pose, a small welcoming wave. Square canvas with at least 8 percent clear margin around the complete silhouette. Clean compact silhouette suitable for an educational webpage character card.\nBackground: truly transparent RGBA background, isolated cutout. No environment, floor, cast shadow, pedestal, frame or decorative floating objects.\nConstraints: no text, letters, numbers, logo, watermark, flag or baked-in country icon. No extra character. National clothing is respectful and friendly; do not change facial features to caricature a nationality. Preserve true alpha transparency around all edges and inside silhouette gaps.\nSubject: a friendly cream-and-tan corgi puppy visiting from the United Kingdom. Dress the corgi in a warm moss-green tweed coat with a matching waistcoat, small fitted flat cap that leaves its large ears visible, a tasteful red/green tartan scarf, tidy brown trousers and small brown boots. Gold waistcoat buttons, fine woven tweed texture. Pale cream face and chest with warm tan patches, short puppy muzzle, big upright corgi ears, warm bright eyes and an open friendly expression.",
+        "transparent_background": true,
+        "source_output": "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-47b3d7f3-4bf9-4b35-8bfd-8928325ce52a.png"
+      },
+      "correction": {
+        "tool": "image_gen.imagegen",
+        "intent": "background-extraction",
+        "prompt": "Use case: background-extraction.\nEdit target: the provided britain character image.\nMake one production cutout correction: preserve this exact character, face, expression, pose, fur texture, clothing, colors, and all clothing details, but cleanly isolate it with REAL alpha transparency and ample transparent padding. Remove absolutely all pale white-gray cloudy glow, haze, background wash, colored fringe, stray pixels and drop shadow from outside the character. Do not erase white fur or light fabric belonging to the animal.\nThe COMPLETE character must occupy only the central 72 percent of the image height: add at least 14 percent completely empty transparent canvas above the highest ear or hat and below the lowest shoe. Also leave at least 10 percent transparent side margins. Show the entire ears and both shoes with room to spare. Output a centered square PNG. All background pixels must have alpha zero; preserve soft clean fur only at the silhouette edge. Never fill the background white or black or with a checkerboard. Keep the character solid and opaque. No text, flags, floor, shadow, frame, or new elements.",
+        "referenced_image_paths": [
+          "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-47b3d7f3-4bf9-4b35-8bfd-8928325ce52a.png"
+        ],
+        "transparent_background": true
+      },
+      "validation": {
+        "visual": "Friendly full-body school-age animal; costume matches brief; feet, ears, and tail complete; no text or flags; clean transparent cutout after correction.",
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_bbox": [
+          55,
+          69,
+          1182,
+          1222
+        ],
+        "solid_alpha_bbox": [
+          393,
+          294,
+          847,
+          980
+        ],
+        "transparent_pixel_fraction": 0.8691,
+        "visible_margin_fraction": [
+          0.3134,
+          0.2344,
+          0.3246,
+          0.2185
+        ],
+        "bytes": 588867,
+        "eight_percent_visible_margin_pass": true,
+        "alpha8_bbox": [
+          392,
+          293,
+          849,
+          980
+        ],
+        "residual_note": "ImageGen output retains negligible alpha 1-7 speckles beyond visible silhouette; no visible cloudy background. Visible artwork has at least 21 percent vertical margin."
+      },
+      "padding_correction": {
+        "tool": "image_gen.imagegen",
+        "intent": "precise-object-edit",
+        "prompt": "Use case: precise-object-edit.\nEdit this exact transparent character PNG ONLY to add much more empty transparent canvas around it. Keep the entire character design, all facial features, expression, pose, clothing, textures and proportions absolutely unchanged. Uniformly shrink the complete character by 25 percent relative to the supplied canvas and center it. The entire silhouette from the highest ear or hat to the lowest shoe must fit in the central 60 percent of canvas height, leaving about 20 percent fully empty transparent top margin and 20 percent fully empty transparent bottom margin. The character should look noticeably smaller within the square image than in the input. Do not crop anything, do not move feet separately, do not zoom in. One full body character with both feet clearly visible. Maintain a fully opaque character and REAL transparent RGBA background with alpha zero for all pixels outside the silhouette. Remove invisible background stray pixels. No halo, floor, shadow, new content, text or frame.",
+        "referenced_image_paths": [
+          "C:\\Users\\Kate\\.codex\\generated_images\\01a24b44-4fd2-7080-bf6a-bb33ac5473ef\\exec-3a9efdce-56a9-48ad-972f-8fbffcf7897a.png"
+        ],
+        "transparent_background": true
+      }
+    }
+  ]
+}
