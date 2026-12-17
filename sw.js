@@ -1,4 +1,4 @@
-const ROOT=self.registration.scope,SHELL='school-hub-9463405df714d303a9'
+const ROOT=self.registration.scope,SHELL='school-hub-1b0ad8d3ec083821b2'
 const files=["awards.json","offline/code-hashes.json","index.html","game.html","portal.html","hub.js","hub.css","catalog.json","map.webp","five.webp","six.webp","chick.webp","panda.webp","icon.png","manifest.webmanifest","unpack.js","icon-512.png","badge-1.webp","badge-2.webp","badge-3.webp","badge-4.webp","badge-5.webp","badge-6.webp","badge-7.webp","badge-8.webp","badge-9.webp","badge-10.webp","badge-11.webp","badge-12.webp","badge-13.webp","badge-14.webp","badge-15.webp","awards.webp"]
 const shell=new Set(files.map(p=>new URL(p,ROOT).href))
 self.addEventListener('install',e=>e.waitUntil((async()=>{
@@ -35,6 +35,14 @@ self.addEventListener('fetch',e=>{
   if(!version)return Response.redirect(ROOT+'game.html')
   const key=grade+'/'+version+'/assets/'+decodeURIComponent(u.href.startsWith(ROOT)?u.href.slice(ROOT.length):u.pathname.slice(1))
   let b=await get(key),ext=key.split('.').pop()
+  if(!b){
+   const prior=await get('parent:'+grade+':'+version)
+   if(prior){
+    const old=key.replace('/'+version+'/','/'+prior+'/')
+    b=await get(old)
+    if(!b&&['png','jpg'].includes(ext)){b=await get(old+'.webp');ext='webp'}
+   }
+  }
   if(!b&&['png','jpg'].includes(ext)){b=await get(key+'.webp');ext='webp'}
   if(!b)return new Response('Нет такого файла',{status:404})
   const range=r.headers.get('Range')?.match(/^bytes=(\d+)-(\d*)$/)

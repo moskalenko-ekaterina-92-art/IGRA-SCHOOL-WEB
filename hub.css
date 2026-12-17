@@ -28,3 +28,7 @@ dialog::backdrop{background:#356c4e6b;backdrop-filter:blur(5px)}
 .details .links{display:flex;gap:12px;justify-content:center;margin-top:10px}.links button{box-shadow:none;border:0;background:none;padding:0 4px;color:#23624a;font-size:16px;min-height:30px;text-decoration:underline;text-underline-offset:4px}
 @media(orientation:landscape) and (max-height:520px){.details .links{margin-top:6px}.cover{height:27vh}.links button{min-height:26px}#info{font-size:13px;margin-top:9px}header{gap:6px}#update,#profile{padding:5px 12px}}
 @media(max-width:440px){#profile,#update{padding:4px 8px;min-height:34px}.details .links{gap:6px}.links button{font-size:14px}}
+
+.details .sync-chip{background:transparent;display:block;box-shadow:none;min-height:0;font:700 clamp(12px,1.36vw,17px)/1.15 system-ui;color:#1f7156;padding:3px 0;border:0;margin:6px auto 0}
+.details .sync-chip[data-state=offline]{color:#9c4c0a}
+@media(orientation:landscape) and (max-height:520px){.details .sync-chip{margin:4px auto 0;padding:0}.cover{height:23vh}}
