@@ -1,4 +1,4 @@
-const ROOT=self.registration.scope,SHELL='school-hub-cff82d9352cba6041b'
+const ROOT=self.registration.scope,SHELL='school-hub-42b1496062558dafcc'
 const files=["awards.json","offline/code-hashes.json","index.html","game.html","portal.html","hub.js","hub.css","catalog.json","map.webp","five.webp","six.webp","chick.webp","panda.webp","icon.png","manifest.webmanifest","unpack.js","icon-512.png","badge-1.webp","badge-2.webp","badge-3.webp","badge-4.webp","badge-5.webp","badge-6.webp","badge-7.webp","badge-8.webp","badge-9.webp","badge-10.webp","badge-11.webp","badge-12.webp","badge-13.webp","badge-14.webp","badge-15.webp","awards.webp"]
 const shell=new Set(files.map(p=>new URL(p,ROOT).href))
 self.addEventListener('install',e=>e.waitUntil((async()=>{
